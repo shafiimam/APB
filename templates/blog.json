@@ -1,0 +1,30 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-blog",
+      "settings": {
+        "enable_tags": true,
+        "post_limit": 6,
+        "style": "grid",
+        "blog_show_image": true,
+        "media_shape": "9999px 9999px 9999px 9999px",
+        "show_date": true,
+        "show_comments": true,
+        "show_author": false,
+        "show_excerpt": false
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

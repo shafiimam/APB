@@ -1,0 +1,49 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "type": "header",
+  "name": "t:sections.refactor_words.labels.header_group",
+  "sections": {
+    "header": {
+      "type": "header",
+      "settings": {
+        "logo_src": "shopify://shop_images/LOOP_LOGO_BLACK.svg",
+        "logo_height": 78,
+        "logo_mobile_src": "shopify://shop_images/LOOP_LOGO_BLACK.svg",
+        "logo_mobile_height": 42,
+        "logo_center_absolute": true,
+        "main_linklist": "header-menu",
+        "style": "one-row",
+        "menu_type": "classic",
+        "alignment": "left",
+        "icons_labels": "icons",
+        "icons_layout": "regular",
+        "header_custom_padding_select": false,
+        "menu_text_size": "text-size--18",
+        "menu_bold_text": false,
+        "submenu_layout": "fourth",
+        "submenu_titles": "em-item",
+        "submenu_bold_text": true,
+        "sticky_header_behavior": "always",
+        "show_search": true,
+        "show_cart": true,
+        "show_account": true,
+        "show_country_selector": true,
+        "show_locale_selector": false,
+        "color_scheme": "scheme1",
+        "disable_section_bottom_border": false,
+        "limit_inner_borders_width": true
+      }
+    }
+  },
+  "order": [
+    "header"
+  ]
+}

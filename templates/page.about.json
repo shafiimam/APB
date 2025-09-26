@@ -1,0 +1,208 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "settings": {}
+    },
+    "7f38701a-3147-4e6a-9d84-1ff1418616a8": {
+      "type": "rich-text",
+      "blocks": {
+        "template--21524937081121__7f38701a-3147-4e6a-9d84-1ff1418616a8-text-1": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>Use this text to share information about your brand with your customers.</strong></p>",
+            "text_font": "text-font--body",
+            "text_size": "text-size--80",
+            "mobile_text_size": "1",
+            "text_line_height": "text-line-height--custom-small",
+            "seo_h_tag": "h2"
+          }
+        },
+        "ca179465-6adc-4865-8631-0e6eb3b48953": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Introduce your business, tell your story, or highlight what makes your products unique. This is a great place to help new visitors understand your values and what they can expect from your store.</p>",
+            "text_font": "text-font--body",
+            "text_size": "text-size--30",
+            "mobile_text_size": "1",
+            "text_line_height": "text-line-height--default",
+            "seo_h_tag": "span"
+          }
+        },
+        "1842e01d-971a-4f37-9646-eff9b9ccd0a6": {
+          "type": "button",
+          "settings": {
+            "button_label": "Find out more",
+            "link": "",
+            "target": true,
+            "button_style": "outline",
+            "button_size": "button--regular",
+            "button_hover": "-arrow"
+          }
+        },
+        "36081eef-7053-4feb-8c52-5a8df2eb81c8": {
+          "type": "empty",
+          "settings": {
+            "height": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--21524937081121__7f38701a-3147-4e6a-9d84-1ff1418616a8-text-1",
+        "ca179465-6adc-4865-8631-0e6eb3b48953",
+        "1842e01d-971a-4f37-9646-eff9b9ccd0a6",
+        "36081eef-7053-4feb-8c52-5a8df2eb81c8"
+      ],
+      "settings": {
+        "heading": "",
+        "seo_h_tag": "h2",
+        "disable_section_title_border": false,
+        "image_aspect_ratio": "1.77777",
+        "image_position": "top",
+        "image_position_mobile": "above",
+        "image_crop": false,
+        "image_overlap": false,
+        "image_overlay": "rgba(0,0,0,0)",
+        "media_shape": "none",
+        "remove_media_border_radius": false,
+        "text_alignment": "horizontal-left align-content--vertical-top",
+        "spacing": 24,
+        "gutter": "grid-padding",
+        "width": "70",
+        "color_scheme": "",
+        "disable_section_bottom_border": false,
+        "color_scheme_card": "",
+        "disable_border": true,
+        "remove_border_radius": true,
+        "remove_padding": true,
+        "add_border": true,
+        "hide_block_if": false
+      }
+    },
+    "f1fb2bfb-7a54-4a1a-b9cb-2f2576ec3631": {
+      "type": "rich-text",
+      "blocks": {
+        "template--21524937081121__f1fb2bfb-7a54-4a1a-b9cb-2f2576ec3631-text-1": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>Share your brand story, values, or what makes your products special.</strong></p>",
+            "text_font": "text-font--body",
+            "text_size": "text-size--80",
+            "mobile_text_size": "1",
+            "text_line_height": "text-line-height--custom-small",
+            "seo_h_tag": "h2"
+          }
+        }
+      },
+      "block_order": [
+        "template--21524937081121__f1fb2bfb-7a54-4a1a-b9cb-2f2576ec3631-text-1"
+      ],
+      "settings": {
+        "heading": "",
+        "seo_h_tag": "h2",
+        "disable_section_title_border": false,
+        "image_aspect_ratio": "1",
+        "image_position": "top no-image",
+        "image_position_mobile": "above",
+        "image_crop": false,
+        "image_overlap": false,
+        "image_overlay": "rgba(0,0,0,0)",
+        "media_shape": "none",
+        "remove_media_border_radius": false,
+        "text_alignment": "horizontal-left align-content--vertical-top",
+        "spacing": 24,
+        "gutter": "grid-padding",
+        "width": "70",
+        "color_scheme": "",
+        "disable_section_bottom_border": false,
+        "color_scheme_card": "",
+        "disable_border": true,
+        "remove_border_radius": true,
+        "remove_padding": true,
+        "add_border": true,
+        "hide_block_if": false
+      }
+    },
+    "9479ba53-399e-40a8-92ba-2ade2badf080": {
+      "type": "rich-text",
+      "blocks": {
+        "template--21524937081121__9479ba53-399e-40a8-92ba-2ade2badf080-text-1": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Use this section to tell customers who you are and what you stand for. Talk about how your business started, what inspires your work, and what sets your products apart. Whether it’s your commitment to quality, sustainability, innovation, or community — this is the place to make a personal connection with your audience.</p>",
+            "text_font": "text-font--body",
+            "text_size": "text-size--30",
+            "mobile_text_size": "1",
+            "text_line_height": "text-line-height--default",
+            "seo_h_tag": "span"
+          }
+        },
+        "2a62890a-411c-42c3-a707-8519918e2430": {
+          "type": "empty",
+          "settings": {
+            "height": "gutter-top--small"
+          }
+        }
+      },
+      "block_order": [
+        "template--21524937081121__9479ba53-399e-40a8-92ba-2ade2badf080-text-1",
+        "2a62890a-411c-42c3-a707-8519918e2430"
+      ],
+      "settings": {
+        "heading": "",
+        "seo_h_tag": "h2",
+        "disable_section_title_border": false,
+        "image_aspect_ratio": "1",
+        "image_position": "top no-image",
+        "image_position_mobile": "above",
+        "image_crop": false,
+        "image_overlap": false,
+        "image_overlay": "rgba(0,0,0,0)",
+        "media_shape": "none",
+        "remove_media_border_radius": false,
+        "text_alignment": "horizontal-left align-content--vertical-top",
+        "spacing": 24,
+        "gutter": "grid-padding",
+        "width": "70",
+        "color_scheme": "",
+        "disable_section_bottom_border": false,
+        "color_scheme_card": "",
+        "disable_border": true,
+        "remove_border_radius": true,
+        "remove_padding": true,
+        "add_border": true,
+        "hide_block_if": false
+      }
+    },
+    "e0db0df3-bc13-4ba7-87a4-620e5d268969": {
+      "type": "featured-collection",
+      "settings": {
+        "heading": "SOME OF OUR PRODUCTS",
+        "seo_h_tag": "h2",
+        "disable_section_title_border": false,
+        "collection": "",
+        "products_number": 8,
+        "style": "slider",
+        "layout_mobile": "grid-palm-2",
+        "color_scheme": "",
+        "disable_section_bottom_border": false
+      }
+    }
+  },
+  "order": [
+    "main",
+    "7f38701a-3147-4e6a-9d84-1ff1418616a8",
+    "f1fb2bfb-7a54-4a1a-b9cb-2f2576ec3631",
+    "9479ba53-399e-40a8-92ba-2ade2badf080",
+    "e0db0df3-bc13-4ba7-87a4-620e5d268969"
+  ]
+}

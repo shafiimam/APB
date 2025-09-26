@@ -1,0 +1,792 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "9c62f9cb-6847-4a50-ab6a-637fd5978dd3": {
+      "type": "vertical-slider",
+      "blocks": {
+        "template--19342762410273__9c62f9cb-6847-4a50-ab6a-637fd5978dd3-slide-2": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/REPRESENT12.png",
+            "mobile_image": "shopify://shop_images/REPRESENTMOB.png",
+            "image_overlay": "#d6d6d6",
+            "image_overlay_opacity": 35,
+            "hide_media": false,
+            "title": "Represents",
+            "subtitle": "NEW STYLES",
+            "text_color_scheme": "scheme1",
+            "text_blending": "normal",
+            "button_label": "Enter the Experience",
+            "button_link": "",
+            "target": false,
+            "seo_h_tag_title": "span",
+            "seo_h_tag_subtitle": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "template--19342762410273__9c62f9cb-6847-4a50-ab6a-637fd5978dd3-slide-2"
+      ],
+      "settings": {
+        "image_aspect_ratio_desktop": "1.77777",
+        "image_aspect_ratio_mobile": "0.666667",
+        "media_shape": "none",
+        "add_gallery_item_border": true,
+        "alignment": "horizontal-left align-content--vertical-top",
+        "width": "100",
+        "spacing": 30,
+        "gutter": "large",
+        "title_text_font": "text-font--headings",
+        "title_text_size": "text-size--100",
+        "title_mobile_size": "var(--mobile-text-size-large)",
+        "title_text_line_height": "text-line-height--custom-large",
+        "subtitle_text_font": "text-font--body",
+        "subtitle_text_size": "text-size--40",
+        "subtitle_mobile_size": "var(--mobile-text-size-large)",
+        "subtitle_text_line_height": "text-line-height--default",
+        "button_style": "solid",
+        "button_size": "button--large",
+        "button_hover": "-arrow",
+        "color_scheme": "scheme1",
+        "disable_section_bottom_border": false,
+        "remove_border_radius": false,
+        "remove_padding": false,
+        "remove_zoom": false,
+        "remove_prlx": false
+      }
+    },
+    "text_columns_images_L6x7mF": {
+      "type": "text-columns-images",
+      "blocks": {
+        "image_kYHwXP": {
+          "type": "image",
+          "settings": {
+            "media_shape": "9999px 9999px 9999px 9999px",
+            "image_link": "",
+            "image_link_target": false,
+            "title": "",
+            "caption": "<p>T-shirts</p>",
+            "cta_label": "",
+            "cta_url": "",
+            "target": false,
+            "seo_h_tag": "h3"
+          }
+        },
+        "image_phyqzd": {
+          "type": "image",
+          "settings": {
+            "media_shape": "9999px 9999px 9999px 9999px",
+            "image_link": "",
+            "image_link_target": false,
+            "title": "",
+            "caption": "<p>Jackets</p>",
+            "cta_label": "",
+            "cta_url": "",
+            "target": false,
+            "seo_h_tag": "h3"
+          }
+        },
+        "image_XbXetg": {
+          "type": "image",
+          "settings": {
+            "media_shape": "9999px 9999px 9999px 9999px",
+            "image_link": "",
+            "image_link_target": false,
+            "title": "",
+            "caption": "<p>Pants</p>",
+            "cta_label": "",
+            "cta_url": "",
+            "target": false,
+            "seo_h_tag": "h3"
+          }
+        },
+        "image_FcKMpY": {
+          "type": "image",
+          "settings": {
+            "media_shape": "9999px 9999px 9999px 9999px",
+            "image_link": "",
+            "image_link_target": false,
+            "title": "",
+            "caption": "<p>Fleeces</p>",
+            "cta_label": "",
+            "cta_url": "",
+            "target": false,
+            "seo_h_tag": "h3"
+          }
+        },
+        "image_iLCCRr": {
+          "type": "image",
+          "settings": {
+            "media_shape": "9999px 9999px 9999px 9999px",
+            "image_link": "",
+            "image_link_target": false,
+            "title": "",
+            "caption": "<p>Basics</p>",
+            "cta_label": "",
+            "cta_url": "",
+            "target": false,
+            "seo_h_tag": "h3"
+          }
+        },
+        "image_jYziEt": {
+          "type": "image",
+          "settings": {
+            "media_shape": "9999px 9999px 9999px 9999px",
+            "image_link": "",
+            "image_link_target": false,
+            "title": "",
+            "caption": "<p>Shirts</p>",
+            "cta_label": "",
+            "cta_url": "",
+            "target": false,
+            "seo_h_tag": "h3"
+          }
+        }
+      },
+      "block_order": [
+        "image_kYHwXP",
+        "image_phyqzd",
+        "image_XbXetg",
+        "image_FcKMpY",
+        "image_iLCCRr",
+        "image_jYziEt"
+      ],
+      "disabled": true,
+      "settings": {
+        "heading": "Shop by category",
+        "seo_h_tag": "h2",
+        "disable_section_title_border": false,
+        "layout_desktop": "grid-6 grid-portable-4 grid-lap-3",
+        "style": "grid",
+        "image_aspect_ratio": "1",
+        "text_alignment": "center",
+        "title_text_font": "text-font--body",
+        "title_text_size": "text-size--20",
+        "title_text_weight": false,
+        "subtitle_text_font": "text-font--body",
+        "subtitle_text_size": "text-size--18",
+        "subtitle_text_line_height": "text-line-height--default",
+        "color_scheme": "scheme5",
+        "disable_section_bottom_border": false,
+        "disable_border": false,
+        "remove_border_radius": false,
+        "remove_padding": false
+      }
+    },
+    "924a697c-ea5b-4baa-a03f-488e2b8692e2": {
+      "type": "scrolling-text-content",
+      "blocks": {
+        "template--19342762410273__924a697c-ea5b-4baa-a03f-488e2b8692e2-text-1": {
+          "type": "text",
+          "settings": {
+            "marquee_text": "Reflect Fashion"
+          }
+        },
+        "image_cUByX9": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/sart.svg",
+            "border_radius": 0
+          }
+        }
+      },
+      "block_order": [
+        "template--19342762410273__924a697c-ea5b-4baa-a03f-488e2b8692e2-text-1",
+        "image_cUByX9"
+      ],
+      "settings": {
+        "scroll_direction": "ltr",
+        "speed": 110,
+        "pause_on_hover": true,
+        "text_font": "text-font--headings",
+        "text_size": "text-size--60",
+        "horizontal_space": "large-x-2",
+        "color_scheme": "scheme2",
+        "disable_section_bottom_border": true,
+        "remove_padding": false
+      }
+    },
+    "ee5e2bca-9f41-4af0-b0fb-e0bb5733e72a": {
+      "type": "featured-collection",
+      "settings": {
+        "heading": "Represent",
+        "seo_h_tag": "h2",
+        "disable_section_title_border": true,
+        "collection": "represent",
+        "collection_1": "",
+        "collection_2": "",
+        "collection_3": "",
+        "products_number": 12,
+        "style": "slider",
+        "layout": "three-columns",
+        "layout_mobile": "grid-palm-1",
+        "color_scheme": "scheme1",
+        "disable_section_bottom_border": true,
+        "disable_border": true
+      }
+    },
+    "rich_text_RnHtpg": {
+      "type": "rich-text",
+      "blocks": {
+        "text_GmX4wA": {
+          "type": "text",
+          "settings": {
+            "text": "<p>We don’t just sell — we tell stories </p>",
+            "text_font": "text-font--headings",
+            "text_size": "text-size--60",
+            "mobile_text_size": "var(--mobile-text-size-large)",
+            "text_line_height": "text-line-height--default",
+            "seo_h_tag": "h1"
+          }
+        },
+        "empty_3HBhra": {
+          "type": "empty",
+          "settings": {
+            "height": ""
+          }
+        },
+        "text_rz9tKx": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Lorem ipsum dolor sit amet consectetur. Ut arcu leo massa varius neque molestie non fringilla. Blandit et ornare integer tortor ac a id. Porta venenatis eleifend adipiscing et turpis in eu feugiat ultrices. Eget id velit nulla sit sed. Dolor ultricies id malesuada tellus cursus nisi etiam. Enim magna pulvinar egestas elementum sed a eget at ut. Elit vel lectus consectetur accumsan tincidunt neque molestie eget faucibus. Accumsan urna donec odio ipsum amet nunc sodales. Curabitur duis posuere morbi adipiscing. Purus quis sagittis in pretium ut turpis. Proin viverra gravida egestas lectus scelerisque eu quisque. Cursus magna ac nulla elit. Mi proin donec scelerisque enim eget eros lacus. Egestas bibendum enim molestie vulputate elementum. Vulputate id nisi neque integer. In aliquam interdum sed ornare eu. Nunc duis morbi faucibus eget.</p>",
+            "text_font": "text-font--body",
+            "text_size": "text-size--20",
+            "mobile_text_size": "1",
+            "text_line_height": "text-line-height--default",
+            "seo_h_tag": "span"
+          }
+        }
+      },
+      "block_order": [
+        "text_GmX4wA",
+        "empty_3HBhra",
+        "text_rz9tKx"
+      ],
+      "name": "t:sections.rich-text.name",
+      "settings": {
+        "heading": "",
+        "seo_h_tag": "h2",
+        "disable_section_title_border": false,
+        "image_aspect_ratio": "1",
+        "image_position": "top no-image",
+        "image_position_mobile": "hide",
+        "image_crop": false,
+        "image_overlap": false,
+        "image_overlay": "rgba(0,0,0,0)",
+        "media_shape": "none",
+        "remove_media_border_radius": false,
+        "text_alignment": "horizontal-left align-content--vertical-top",
+        "spacing": 0,
+        "gutter": "none",
+        "width": "100",
+        "color_scheme": "",
+        "disable_section_bottom_border": false,
+        "color_scheme_card": "",
+        "disable_border": true,
+        "remove_border_radius": true,
+        "remove_padding": false,
+        "add_border": false,
+        "hide_block_if": false
+      }
+    },
+    "faf8ef36-1587-483e-b874-0ed16e1e8426": {
+      "type": "shop-the-look",
+      "settings": {
+        "heading": "Goes Well Together",
+        "seo_h_tag": "h2",
+        "disable_section_title_border": false,
+        "product_list": [
+          "loose-t-shirt-1",
+          "loose-crewneck",
+          "loose-crewneck-2",
+          "bomber-jacket",
+          "overshirt-zip",
+          "long-puffer-jacket",
+          "printed-fleece",
+          "loose-t-shirt-3"
+        ],
+        "image_overlay": "rgba(0,0,0,0)",
+        "media_shape": "9999px 9999px var(--brg) var(--brg)",
+        "hero_image_text": "MIX & MATCH",
+        "text_alignment": "horizontal-left align-content--vertical-bottom",
+        "text_font": "text-font--headings",
+        "text_size": "60",
+        "mobile_text_size": "1",
+        "text_color": "#ffffff",
+        "cta_label": "BUY ALL",
+        "cta_url": "",
+        "color_scheme": "scheme1",
+        "disable_section_bottom_border": false
+      }
+    },
+    "featured_product_9piBhh": {
+      "type": "featured-product",
+      "blocks": {
+        "product_badges_FLAAYe": {
+          "type": "product_badges",
+          "disabled": true,
+          "settings": {}
+        },
+        "vendor_xzUTgq": {
+          "type": "vendor",
+          "settings": {}
+        },
+        "title_VEdeHr": {
+          "type": "title",
+          "settings": {
+            "text_font": "text-font--headings",
+            "text_size": "text-size--80",
+            "mobile_text_size": "1",
+            "seo_h_tag": "h3"
+          }
+        },
+        "rating_mgqFaJ": {
+          "type": "rating",
+          "disabled": true,
+          "settings": {}
+        },
+        "price_PYCRaA": {
+          "type": "price",
+          "settings": {}
+        },
+        "icons_9wtbGG": {
+          "type": "icons",
+          "settings": {
+            "icon_1_label": "Soft fabric",
+            "icon_2_label": "Metal zipper",
+            "icon_3_label": "",
+            "icon_4_label": "",
+            "icon_5_label": "",
+            "icon_6_label": "",
+            "icon_background": "#eeeeee",
+            "icon_text": "#000000",
+            "icon_style": "rows"
+          }
+        },
+        "description_W9Dp9Q": {
+          "type": "description",
+          "settings": {
+            "text_font": "text-font--body",
+            "text_size": "text-size--24",
+            "text_line_height": "text-line-height--default",
+            "product_description_truncated": "3"
+          }
+        },
+        "variant_picker_3anwNU": {
+          "type": "variant_picker",
+          "settings": {
+            "variants_style": "radio",
+            "unavailable_variants": "disable",
+            "size_guide_set": "size,format,größe,talla,taille,dimension,mărime,dimensione,tamanho,寸法",
+            "size_guide_button": "SIZE GUIDE",
+            "size_guide_page": "",
+            "size_guide_open": "popup"
+          }
+        },
+        "buy_buttons_EUk3d4": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_quantity_selector": true,
+            "show_preorder": false,
+            "show_inventory": true,
+            "show_dynamic_checkout": true,
+            "show_gift_card_recipient": false,
+            "show_price": true,
+            "color_scheme": ""
+          }
+        }
+      },
+      "block_order": [
+        "product_badges_FLAAYe",
+        "vendor_xzUTgq",
+        "title_VEdeHr",
+        "rating_mgqFaJ",
+        "price_PYCRaA",
+        "icons_9wtbGG",
+        "description_W9Dp9Q",
+        "variant_picker_3anwNU",
+        "buy_buttons_EUk3d4"
+      ],
+      "disabled": true,
+      "settings": {
+        "heading": "Featured product",
+        "seo_h_tag": "h2",
+        "disable_section_title_border": false,
+        "product": "bomber-jacket",
+        "gallery_layout": "one-col scroll",
+        "gallery_desktop_width": "one-half",
+        "gallery_aspect_ratio": "1",
+        "aspect_ratio_fit": false,
+        "aspect_ratio_fit_padding": 5,
+        "aspect_ratio_fit_background": "rgba(0,0,0,0)",
+        "media_shape": "none",
+        "add_gallery_item_border": false,
+        "remove_border_radius": false,
+        "remove_padding": false,
+        "show_thumbnails": false,
+        "add_parallax": true,
+        "enable_zoom": true,
+        "enable_video_looping": true,
+        "enable_video_autoplay": true,
+        "video_fit": true,
+        "remove_border_vertical": false,
+        "remove_border_blocks": false,
+        "default_to_first_variant": true,
+        "color_scheme": "",
+        "disable_section_bottom_border": false
+      }
+    },
+    "3914975d-6f60-44c8-8e34-35421e25c17c": {
+      "type": "testimonials",
+      "blocks": {
+        "template--19342762410273__3914975d-6f60-44c8-8e34-35421e25c17c-testimonial-2": {
+          "type": "testimonial",
+          "settings": {
+            "author_name": "JOHN SMITH",
+            "author_title": "Amazing Creator",
+            "quote": "<p>“This is really amazing shop, super smooth buying experience but it has a small issue, I get a discount even if I don’t want it!”</p>"
+          }
+        },
+        "template--19342762410273__3914975d-6f60-44c8-8e34-35421e25c17c-testimonial-1": {
+          "type": "testimonial",
+          "settings": {
+            "author_name": "SAM HILL",
+            "author_title": "Smart Developer",
+            "quote": "<p>“I recently had the pleasure of shopping at RAW, and I must say it was a fantastic experience from start to finish. I couldn't be happier with the quality of their products and the overall shopping...</p>"
+          }
+        },
+        "8f53fbb8-91ce-44fe-8929-f0e3a7ef4224": {
+          "type": "testimonial",
+          "settings": {
+            "author_name": "JANE SUSAN",
+            "author_title": "Hapiness Hero",
+            "quote": "<p>An extraordinary opportunity to work with some amazing people in some really incredible jobs!</p>"
+          }
+        },
+        "f4e62d3a-3841-4903-a74f-51a433216e72": {
+          "type": "testimonial",
+          "settings": {
+            "author_name": "Author",
+            "author_title": "Customer",
+            "quote": "<p>Add customer reviews and testimonials to showcase your store's happy customers.</p>"
+          }
+        },
+        "93ee7d21-c76c-4b84-ab0e-ca56033e4b0c": {
+          "type": "testimonial",
+          "settings": {
+            "author_name": "Author",
+            "author_title": "Customer",
+            "quote": "<p>Add customer reviews and testimonials to showcase your store's happy customers.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "template--19342762410273__3914975d-6f60-44c8-8e34-35421e25c17c-testimonial-2",
+        "template--19342762410273__3914975d-6f60-44c8-8e34-35421e25c17c-testimonial-1",
+        "8f53fbb8-91ce-44fe-8929-f0e3a7ef4224",
+        "f4e62d3a-3841-4903-a74f-51a433216e72",
+        "93ee7d21-c76c-4b84-ab0e-ca56033e4b0c"
+      ],
+      "settings": {
+        "heading": "What They Say",
+        "seo_h_tag": "h2",
+        "disable_section_title_border": false,
+        "layout": "grid-3 grid-portable-2 grid-palm-1",
+        "layout_mode": "slider",
+        "word_limit": 27,
+        "text_font": "text-font--body",
+        "text_size": "40",
+        "mobile_text_size": "1",
+        "text_line_height": "text-line-height--default",
+        "cta_label": "",
+        "cta_url": "",
+        "color_scheme": "scheme1",
+        "disable_section_bottom_border": false,
+        "disable_border": false
+      }
+    },
+    "d22c6958-1325-4579-936d-95ac8831e289": {
+      "type": "image",
+      "settings": {
+        "heading": "",
+        "seo_h_tag": "h2",
+        "disable_section_title_border": false,
+        "media_shape": "none",
+        "link": "",
+        "open_in_new_window": false,
+        "color_scheme": "",
+        "disable_section_bottom_border": true,
+        "remove_border_radius": true,
+        "remove_padding": true,
+        "hide_block_if": false
+      }
+    },
+    "d9ef89f4-e30f-4609-9244-b5fde0040d17": {
+      "type": "newsletter",
+      "settings": {
+        "title": "HEY YOU! JOIN US NOW!",
+        "text": "<p>Be the first to know about new collections and exclusive offers.</p>",
+        "is_centered": false,
+        "color_scheme": "scheme3",
+        "disable_section_bottom_border": false,
+        "seo_h_tag": "h3"
+      }
+    },
+    "2efc4678-bec4-46a3-9398-9c533a6e657b": {
+      "type": "text-columns-icons",
+      "blocks": {
+        "template--19342762410273__2efc4678-bec4-46a3-9398-9c533a6e657b-image-1": {
+          "type": "image",
+          "settings": {
+            "icon": "star",
+            "title": "Conscious Organization",
+            "caption": "<p>We feel immensely responsibleand morally obligated when it comes to the social and environmental areas our business influences.</p>",
+            "cta_label": "",
+            "cta_url": "",
+            "target": false,
+            "seo_h_tag": "h3"
+          }
+        },
+        "template--19342762410273__2efc4678-bec4-46a3-9398-9c533a6e657b-image-2": {
+          "type": "image",
+          "settings": {
+            "icon": "earth-globe",
+            "title": "Ethical Production",
+            "caption": "<p>Our overall design goal is to create longlasting products - both in terms of expression anddurability.</p>",
+            "cta_label": "",
+            "cta_url": "",
+            "target": false,
+            "seo_h_tag": "h3"
+          }
+        },
+        "template--19342762410273__2efc4678-bec4-46a3-9398-9c533a6e657b-image-3": {
+          "type": "image",
+          "settings": {
+            "icon": "security-shield",
+            "title": "Sustainable Assortment",
+            "caption": "<p>We address organic and/or recycled fibersused at factories, which has perfect working conditions.</p>",
+            "cta_label": "",
+            "cta_url": "",
+            "target": false,
+            "seo_h_tag": "h3"
+          }
+        },
+        "ebf42464-16d8-42c0-b7b4-7b0ff581d800": {
+          "type": "image",
+          "settings": {
+            "icon": "label",
+            "title": "Scandinavian Streetwear",
+            "caption": "<p>Revolution continues to explore trends while holding on to the core identity and heritage of the brand.</p>",
+            "cta_label": "",
+            "cta_url": "",
+            "target": false,
+            "seo_h_tag": "h3"
+          }
+        }
+      },
+      "block_order": [
+        "template--19342762410273__2efc4678-bec4-46a3-9398-9c533a6e657b-image-1",
+        "template--19342762410273__2efc4678-bec4-46a3-9398-9c533a6e657b-image-2",
+        "template--19342762410273__2efc4678-bec4-46a3-9398-9c533a6e657b-image-3",
+        "ebf42464-16d8-42c0-b7b4-7b0ff581d800"
+      ],
+      "settings": {
+        "heading": "",
+        "seo_h_tag": "h2",
+        "disable_section_title_border": false,
+        "hide_image_icon": false,
+        "layout_desktop": "grid-4 grid-portable-3 grid-lap-2",
+        "style": "grid",
+        "text_alignment": "left",
+        "title_text_font": "text-font--body",
+        "title_text_size": "text-size--20",
+        "title_text_weight": true,
+        "subtitle_text_font": "text-font--body",
+        "subtitle_text_size": "text-size--18",
+        "subtitle_text_line_height": "text-line-height--default",
+        "color_scheme": "scheme3",
+        "disable_section_bottom_border": false,
+        "disable_border": false
+      }
+    },
+    "8837982a-8c79-4c60-9fda-65876fd05e8e": {
+      "type": "rotating-images",
+      "blocks": {
+        "template--19342762410273__8837982a-8c79-4c60-9fda-65876fd05e8e-image-1": {
+          "type": "image",
+          "settings": {
+            "media_shape": "none"
+          }
+        },
+        "template--19342762410273__8837982a-8c79-4c60-9fda-65876fd05e8e-image-2": {
+          "type": "image",
+          "settings": {
+            "media_shape": "none"
+          }
+        },
+        "template--19342762410273__8837982a-8c79-4c60-9fda-65876fd05e8e-image-3": {
+          "type": "image",
+          "settings": {
+            "media_shape": "none"
+          }
+        },
+        "5eff5c68-7fb6-4b1d-8400-a2399f954476": {
+          "type": "image",
+          "settings": {
+            "media_shape": "none"
+          }
+        },
+        "d05347f0-9d2c-483d-97b9-299791370aab": {
+          "type": "image",
+          "settings": {
+            "media_shape": "none"
+          }
+        },
+        "a496fa65-b046-42fa-a8a9-cb1fd6e67e58": {
+          "type": "image",
+          "settings": {
+            "media_shape": "none"
+          }
+        },
+        "81585199-cae0-41f6-8bc1-0178c81038bb": {
+          "type": "image",
+          "settings": {
+            "media_shape": "none"
+          }
+        },
+        "ed68dada-467a-45c9-9088-93d510f0dc03": {
+          "type": "image",
+          "settings": {
+            "media_shape": "none"
+          }
+        }
+      },
+      "block_order": [
+        "template--19342762410273__8837982a-8c79-4c60-9fda-65876fd05e8e-image-1",
+        "template--19342762410273__8837982a-8c79-4c60-9fda-65876fd05e8e-image-2",
+        "template--19342762410273__8837982a-8c79-4c60-9fda-65876fd05e8e-image-3",
+        "5eff5c68-7fb6-4b1d-8400-a2399f954476",
+        "d05347f0-9d2c-483d-97b9-299791370aab",
+        "a496fa65-b046-42fa-a8a9-cb1fd6e67e58",
+        "81585199-cae0-41f6-8bc1-0178c81038bb",
+        "ed68dada-467a-45c9-9088-93d510f0dc03"
+      ],
+      "settings": {
+        "heading": "",
+        "seo_h_tag": "h2",
+        "disable_section_title_border": false,
+        "delay": 0.5,
+        "image_aspect_ratio": "2",
+        "disable_section_bottom_border": true,
+        "remove_border_radius": true,
+        "remove_padding": true
+      }
+    },
+    "buttons_N8pp3j": {
+      "type": "buttons",
+      "blocks": {
+        "button_KLGkQy": {
+          "type": "button",
+          "settings": {
+            "button_label": "Instagram",
+            "link": "",
+            "button_style": "outline",
+            "button_hover": "button--hover-invert",
+            "target": false
+          }
+        },
+        "button_4i83G9": {
+          "type": "button",
+          "settings": {
+            "button_label": "Facebook",
+            "link": "",
+            "button_style": "outline",
+            "button_hover": "button--hover-invert",
+            "target": false
+          }
+        },
+        "button_XedFwr": {
+          "type": "button",
+          "settings": {
+            "button_label": "Tik Tok",
+            "link": "",
+            "button_style": "outline",
+            "button_hover": "button--hover-invert",
+            "target": false
+          }
+        },
+        "button_nLhLTP": {
+          "type": "button",
+          "settings": {
+            "button_label": "Youtube",
+            "link": "",
+            "button_style": "outline",
+            "button_hover": "button--hover-invert",
+            "target": false
+          }
+        },
+        "button_qPWPgQ": {
+          "type": "button",
+          "settings": {
+            "button_label": "Pinterest",
+            "link": "",
+            "button_style": "outline",
+            "button_hover": "button--hover-invert",
+            "target": false
+          }
+        },
+        "button_KwVnCg": {
+          "type": "button",
+          "settings": {
+            "button_label": "linkedIn",
+            "link": "",
+            "button_style": "outline",
+            "button_hover": "button--hover-invert",
+            "target": false
+          }
+        }
+      },
+      "block_order": [
+        "button_KLGkQy",
+        "button_4i83G9",
+        "button_XedFwr",
+        "button_nLhLTP",
+        "button_qPWPgQ",
+        "button_KwVnCg"
+      ],
+      "settings": {
+        "heading": "",
+        "seo_h_tag": "h2",
+        "disable_section_title_border": false,
+        "text_alignment": "horizontal-left",
+        "full_width": true,
+        "button_size": "button--large",
+        "color_scheme": "scheme3",
+        "disable_section_bottom_border": false
+      }
+    }
+  },
+  "order": [
+    "9c62f9cb-6847-4a50-ab6a-637fd5978dd3",
+    "text_columns_images_L6x7mF",
+    "924a697c-ea5b-4baa-a03f-488e2b8692e2",
+    "ee5e2bca-9f41-4af0-b0fb-e0bb5733e72a",
+    "rich_text_RnHtpg",
+    "faf8ef36-1587-483e-b874-0ed16e1e8426",
+    "featured_product_9piBhh",
+    "3914975d-6f60-44c8-8e34-35421e25c17c",
+    "d22c6958-1325-4579-936d-95ac8831e289",
+    "d9ef89f4-e30f-4609-9244-b5fde0040d17",
+    "2efc4678-bec4-46a3-9398-9c533a6e657b",
+    "8837982a-8c79-4c60-9fda-65876fd05e8e",
+    "buttons_N8pp3j"
+  ]
+}

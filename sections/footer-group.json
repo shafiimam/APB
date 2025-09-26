@@ -1,0 +1,76 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "type": "footer",
+  "name": "t:sections.refactor_words.labels.footer_group",
+  "sections": {
+    "footer": {
+      "type": "footer",
+      "blocks": {
+        "text_fywi8C": {
+          "type": "text",
+          "settings": {
+            "title": "Contact information",
+            "content": "<p>Write a short statement about your brand.</p>",
+            "size": "text-size--30"
+          }
+        },
+        "menu": {
+          "type": "menu",
+          "settings": {
+            "title": "Quick Links",
+            "menu": "footer-menu",
+            "link_new_window": false
+          }
+        },
+        "social_icons": {
+          "type": "social_icons",
+          "settings": {
+            "title": "Follow us on social media",
+            "hide_icons": true,
+            "enable_follow_on_shop": true
+          }
+        },
+        "payment": {
+          "type": "payment",
+          "settings": {
+            "title": "Supported payment methods",
+            "only_show_custom_icons": false
+          }
+        }
+      },
+      "block_order": [
+        "text_fywi8C",
+        "menu",
+        "social_icons",
+        "payment"
+      ],
+      "settings": {
+        "layout": "grid-4 grid-portable-2 grid-lap-1",
+        "title_text_font": "text-font--body",
+        "title_text_size": "text-size--18",
+        "color_scheme": "scheme3",
+        "disable_section_bottom_border": false,
+        "disable_border": false,
+        "seo_h_tag": "h2"
+      }
+    },
+    "footer-bar": {
+      "type": "footer-bottom",
+      "settings": {
+        "color_scheme": "scheme3"
+      }
+    }
+  },
+  "order": [
+    "footer",
+    "footer-bar"
+  ]
+}
