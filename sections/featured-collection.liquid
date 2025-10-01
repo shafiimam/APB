@@ -43,179 +43,180 @@
     assign grid_class_mobile = 'grid-palm-2'
   endif
 -%}
+<div class="element--has-section-borders mount-css-slider mount-featured-collection has-skeleton {% if section.settings.add_section_padding %} section-padded {% endif %}">
+  {%- unless section.settings.heading == blank and slider_id == blank -%}
+    <div
+      class="
+        section-heading
+        {% unless section.settings.disable_section_title_border %} element--has-grid-borders {% endunless %}
+        gutter-top--{{ settings.section_titles_padding_top }}
+        gutter-bottom--{{ settings.section_titles_padding_bottom }}
+        {% if section.settings.heading == blank and slider_id != blank and settings.nav_in_heading %} section-heading--nav-only {% endif %}
+        
+      "
+    >
+      {%- unless section.settings.heading == blank -%}
+        <div class="section-heading__text remove-empty-space">
+          {%- unless section.settings.heading == blank -%}
+            <{{ section.settings.seo_h_tag }}
+              class="
+                section-heading__title {{ settings.section_titles_font }}
+                {% if settings.section_titles_inner_pages and template != 'index' %}
+                  {{ settings.section_titles_inner_size }}
+                {% else %}
+                  {{ settings.section_titles_size }}
+                {% endif %}
+                {{ section.settings.section_titles_line_height }}
+                {% if settings.section_title_bold %} text-weight--bold {% endif %}
+                {% if settings.section_title_italic %} text-style--italic {% endif %}
+              "
+            >
+              {{- section.settings.heading | escape | newline_to_br -}}
+            </{{ section.settings.seo_h_tag }}>
+          {%- endunless -%}
+        </div>
+      {%- endunless -%}
 
-{%- unless section.settings.heading == blank and slider_id == blank -%}
-  <div
-    class="
-      section-heading
-      {% unless section.settings.disable_section_title_border %} element--has-grid-borders {% endunless %}
-      gutter-top--{{ settings.section_titles_padding_top }}
-      gutter-bottom--{{ settings.section_titles_padding_bottom }}
-      {% if section.settings.heading == blank and slider_id != blank and settings.nav_in_heading %} section-heading--nav-only {% endif %}
-    "
-  >
-    {%- unless section.settings.heading == blank -%}
-      <div class="section-heading__text remove-empty-space">
-        {%- unless section.settings.heading == blank -%}
-          <{{ section.settings.seo_h_tag }}
-            class="
-              section-heading__title {{ settings.section_titles_font }}
-              {% if settings.section_titles_inner_pages and template != 'index' %}
-                {{ settings.section_titles_inner_size }}
-              {% else %}
-                {{ settings.section_titles_size }}
-              {% endif %}
-              {{ section.settings.section_titles_line_height }}
-              {% if settings.section_title_bold %} text-weight--bold {% endif %}
-              {% if settings.section_title_italic %} text-style--italic {% endif %}
-            "
+      {%- unless slider_id == blank or settings.nav_in_heading == false -%}
+        {%- for i in (1..collection_tabs) -%}
+          <css-slider-navigation
+            data-slider-id="{{ section.id }}-{{ i | minus: 1 }}"
+            class="css-slider-prev-next"
+            data-panel-outside="{{ i | minus: 1 }}"
           >
-            {{- section.settings.heading | escape | newline_to_br -}}
-          </{{ section.settings.seo_h_tag }}>
-        {%- endunless -%}
-      </div>
-    {%- endunless -%}
-
-    {%- unless slider_id == blank or settings.nav_in_heading == false -%}
-      {%- for i in (1..collection_tabs) -%}
-        <css-slider-navigation
-          data-slider-id="{{ section.id }}-{{ i | minus: 1 }}"
-          class="css-slider-prev-next"
-          data-panel-outside="{{ i | minus: 1 }}"
-        >
-          <div class="go go--prev" data-js-slider-prev>
-            <span class="visually-hidden">{{ 'general.accessibility_labels.previous' | t }}</span>
-            {% render 'theme-symbols', icon: 'arrow' %}
-          </div>
-          {%- if settings.show_slider_index -%}
-            <div class="pagination" style="padding:0">
-              <span data-js-slider-index>1</span> <span class="pagination__line">-</span>
-              <span data-js-slider-length>1</span>
+            <div class="go go--prev" data-js-slider-prev>
+              <span class="visually-hidden">{{ 'general.accessibility_labels.previous' | t }}</span>
+              {% render 'theme-symbols', icon: 'arrow' %}
             </div>
-          {%- endif -%}
-          <div class="go go--next" data-js-slider-next>
-            <span class="visually-hidden">{{ 'general.accessibility_labels.next' | t }}</span>
-            {% render 'theme-symbols', icon: 'arrow' %}
-          </div>
-        </css-slider-navigation>
-      {%- endfor -%}
+            {%- if settings.show_slider_index -%}
+              <div class="pagination" style="padding:0">
+                <span data-js-slider-index>1</span> <span class="pagination__line">-</span>
+                <span data-js-slider-length>1</span>
+              </div>
+            {%- endif -%}
+            <div class="go go--next" data-js-slider-next>
+              <span class="visually-hidden">{{ 'general.accessibility_labels.next' | t }}</span>
+              {% render 'theme-symbols', icon: 'arrow' %}
+            </div>
+          </css-slider-navigation>
+        {%- endfor -%}
 
-      {%- if collection_tabs > 1 -%}
-        <style>
-          @media screen and (min-width: 768px) {
-            #shopify-section-{{ section.id }} .section-heading css-slider-navigation:not(.active) {
-              display: none;
+        {%- if collection_tabs > 1 -%}
+          <style>
+            @media screen and (min-width: 768px) {
+              #shopify-section-{{ section.id }} .section-heading css-slider-navigation:not(.active) {
+                display: none;
+              }
+              #shopify-section-{{ section.id }} .section-heading css-slider-navigation.active {
+                display: flex;
+              }
             }
-            #shopify-section-{{ section.id }} .section-heading css-slider-navigation.active {
-              display: flex;
-            }
-          }
-        </style>
-      {%- endif -%}
-    {%- endunless -%}
-  </div>
-{%- endunless -%}
+          </style>
+        {%- endif -%}
+      {%- endunless -%}
+    </div>
+  {%- endunless -%}
 
-<collection-tabs>
+  <collection-tabs>
+    {%- if collection_tabs > 1 -%}
+      <ul class="collection-tabs gutter-top--regular gutter-bottom--regular element--has-grid-borders ">
+        {%- if section.settings.collection != blank -%}
+          <li class="collection-tabs_tab">
+            <button
+              role="tab"
+              aria-controls="collection-{{ section.id }}-0"
+              data-collection-url="{{ section.settings.collection.url }}"
+              class="button button--medium button--outline--hover-accent"
+            >
+              <span class="button__text">{{ section.settings.collection.title | escape }}</span>
+            </button>
+          </li>
+        {%- endif -%}
+        {%- if section.settings.collection_1 != blank -%}
+          <li class="collection-tabs_tab">
+            <button
+              role="tab"
+              aria-controls="collection-{{ section.id }}-1"
+              data-collection-url="{{ section.settings.collection_1.url  }}"
+              class="button button--medium button--outline--hover-accent"
+            >
+              <span class="button__text">{{ section.settings.collection_1.title | escape }}</span>
+            </button>
+          </li>
+        {%- endif -%}
+        {%- if section.settings.collection_2 != blank -%}
+          <li class="collection-tabs_tab">
+            <button
+              role="tab"
+              aria-controls="collection-{{ section.id }}-2"
+              data-collection-url="{{ section.settings.collection_2.url  }}"
+              class="button button--medium button--outline--hover-accent"
+            >
+              <span class="button__text">{{ section.settings.collection_2.title | escape }}</span>
+            </button>
+          </li>
+        {%- endif -%}
+        {%- if section.settings.collection_3 != blank -%}
+          <li class="collection-tabs_tab">
+            <button
+              role="tab"
+              aria-controls="collection-{{ section.id }}-3"
+              data-collection-url="{{ section.settings.collection_3.url  }}"
+              class="button button--medium button--outline--hover-accent"
+            >
+              <span class="button__text">{{ section.settings.collection_3.title | escape }}</span>
+            </button>
+          </li>
+        {%- endif -%}
+      </ul>
+    {%- endif -%}
+
+    {%- liquid
+      if collection_tabs > 0
+        assign first_panel = true
+
+        if section.settings.collection != blank
+          render 'collection-panel', panel_id: 0, collection: section.settings.collection, collection_tabs: collection_tabs, active: first_panel, grid_class_desktop: grid_class_desktop, grid_class_mobile: grid_class_mobile
+          assign first_panel = false
+        endif
+
+        if section.settings.collection_1 != blank
+          render 'collection-panel', panel_id: 1, collection: section.settings.collection_1, collection_tabs: collection_tabs, active: first_panel, grid_class_desktop: grid_class_desktop, grid_class_mobile: grid_class_mobile
+          assign first_panel = false
+        endif
+
+        if section.settings.collection_2 != blank
+          render 'collection-panel', panel_id: 2, collection: section.settings.collection_2, collection_tabs: collection_tabs, active: first_panel, grid_class_desktop: grid_class_desktop, grid_class_mobile: grid_class_mobile
+          assign first_panel = false
+        endif
+
+        if section.settings.collection_3 != blank
+          render 'collection-panel', panel_id: 3, collection: section.settings.collection_3, collection_tabs: collection_tabs, active: first_panel, grid_class_desktop: grid_class_desktop, grid_class_mobile: grid_class_mobile
+          assign first_panel = false
+        endif
+      else
+        render 'collection-panel', panel_id: -1, collection_tabs: collection_tabs, grid_class_desktop: grid_class_desktop, grid_class_mobile: grid_class_mobile
+      endif
+    -%}
+  </collection-tabs>
+
   {%- if collection_tabs > 1 -%}
-    <ul class="collection-tabs gutter-top--regular gutter-bottom--regular element--has-grid-borders">
-      {%- if section.settings.collection != blank -%}
-        <li class="collection-tabs_tab">
-          <button
-            role="tab"
-            aria-controls="collection-{{ section.id }}-0"
-            data-collection-url="{{ section.settings.collection.url }}"
-            class="button button--medium button--outline--hover-accent"
-          >
-            <span class="button__text">{{ section.settings.collection.title | escape }}</span>
-          </button>
-        </li>
-      {%- endif -%}
-      {%- if section.settings.collection_1 != blank -%}
-        <li class="collection-tabs_tab">
-          <button
-            role="tab"
-            aria-controls="collection-{{ section.id }}-1"
-            data-collection-url="{{ section.settings.collection_1.url  }}"
-            class="button button--medium button--outline--hover-accent"
-          >
-            <span class="button__text">{{ section.settings.collection_1.title | escape }}</span>
-          </button>
-        </li>
-      {%- endif -%}
-      {%- if section.settings.collection_2 != blank -%}
-        <li class="collection-tabs_tab">
-          <button
-            role="tab"
-            aria-controls="collection-{{ section.id }}-2"
-            data-collection-url="{{ section.settings.collection_2.url  }}"
-            class="button button--medium button--outline--hover-accent"
-          >
-            <span class="button__text">{{ section.settings.collection_2.title | escape }}</span>
-          </button>
-        </li>
-      {%- endif -%}
-      {%- if section.settings.collection_3 != blank -%}
-        <li class="collection-tabs_tab">
-          <button
-            role="tab"
-            aria-controls="collection-{{ section.id }}-3"
-            data-collection-url="{{ section.settings.collection_3.url  }}"
-            class="button button--medium button--outline--hover-accent"
-          >
-            <span class="button__text">{{ section.settings.collection_3.title | escape }}</span>
-          </button>
-        </li>
-      {%- endif -%}
-    </ul>
+    <script src="{{ 'component-collection-tabs.js' | asset_url }}" defer></script>
   {%- endif -%}
 
-  {%- liquid
-    if collection_tabs > 0
-      assign first_panel = true
-
-      if section.settings.collection != blank
-        render 'collection-panel', panel_id: 0, collection: section.settings.collection, collection_tabs: collection_tabs, active: first_panel, grid_class_desktop: grid_class_desktop, grid_class_mobile: grid_class_mobile
-        assign first_panel = false
-      endif
-
-      if section.settings.collection_1 != blank
-        render 'collection-panel', panel_id: 1, collection: section.settings.collection_1, collection_tabs: collection_tabs, active: first_panel, grid_class_desktop: grid_class_desktop, grid_class_mobile: grid_class_mobile
-        assign first_panel = false
-      endif
-
-      if section.settings.collection_2 != blank
-        render 'collection-panel', panel_id: 2, collection: section.settings.collection_2, collection_tabs: collection_tabs, active: first_panel, grid_class_desktop: grid_class_desktop, grid_class_mobile: grid_class_mobile
-        assign first_panel = false
-      endif
-
-      if section.settings.collection_3 != blank
-        render 'collection-panel', panel_id: 3, collection: section.settings.collection_3, collection_tabs: collection_tabs, active: first_panel, grid_class_desktop: grid_class_desktop, grid_class_mobile: grid_class_mobile
-        assign first_panel = false
-      endif
-    else
-      render 'collection-panel', panel_id: -1, collection_tabs: collection_tabs, grid_class_desktop: grid_class_desktop, grid_class_mobile: grid_class_mobile
-    endif
+  {%- render 'color-scheme',
+    color_scheme: section.settings.color_scheme,
+    hide_section_bottom_border: section.settings.disable_section_bottom_border
   -%}
-</collection-tabs>
 
-{%- if collection_tabs > 1 -%}
-  <script src="{{ 'component-collection-tabs.js' | asset_url }}" defer></script>
-{%- endif -%}
-
-{%- render 'color-scheme',
-  color_scheme: section.settings.color_scheme,
-  hide_section_bottom_border: section.settings.disable_section_bottom_border
--%}
-
-<div style="display:none" data-js-product-item-skeleton>
-  {%- render 'product-item-skeleton', layout_desktop: grid_class_desktop, layout_mobile: grid_class_mobile -%}
+  <div style="display:none" data-js-product-item-skeleton>
+    {%- render 'product-item-skeleton', layout_desktop: grid_class_desktop, layout_mobile: grid_class_mobile -%}
+  </div>
 </div>
 
 {% schema %}
 {
   "name": "t:sections.featured-collection.name",
-  "class": "element--has-section-borders mount-css-slider mount-featured-collection has-skeleton",
   "settings": [
     {
       "type": "header",
@@ -354,6 +355,12 @@
         }
       ],
       "default": "grid-palm-2"
+    },
+    {
+      "type": "checkbox",
+      "id": "add_section_padding",
+      "label": "Add Section Padding",
+      "default": true
     },
     {
       "type": "header",

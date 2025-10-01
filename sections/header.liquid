@@ -289,6 +289,72 @@
     -%}
 
     <div class="area--icons">
+      {%- if section.settings.show_search -%}
+        <a
+          href="{{ routes.search_url }}"
+          class="area__icon"
+          title="{{ 'general.accessibility_labels.open_search' | t }}"
+          data-js-open-search-drawer
+          data-js-sidebar-handle
+          data-no-instant
+          aria-expanded="false"
+          aria-controls="site-search-sidebar"
+          role="button"
+        >
+          <span class="button__icon {{ header_button_icon_class }}" role="img" aria-hidden="true">
+            {%- render 'theme-symbols', icon: 'search' -%}
+          </span>
+          <span class="{{ header_button_label_class }}">{{ 'general.breadcrumb.search' | t }}</span>
+        </a>
+      {%- endif -%}
+
+      {%- if section.settings.show_cart -%}
+        <a
+          class="no-js-hidden cart-button area__icon"
+          {% if settings.cart_action == 'overlay' and template != 'cart' %}
+            data-js-sidebar-handle aria-expanded="false" aria-controls="site-cart-sidebar" role="button"
+          {% else %}
+            href="{{ routes.cart_url }}"
+          {% endif %}
+          data-no-instant
+          title="{{ 'general.accessibility_labels.open_cart' | t }}"
+          tabindex="0"
+        >
+          <span class="{{ header_button_label_class }}">{{ 'general.accessibility_labels.open_cart' | t }}</span>
+          <span role="img" class="button__icon {{ header_button_icon_class }}" aria-hidden="true">
+            {%- render 'theme-symbols', icon: 'cart' -%}
+            <span
+              data-header-cart-count
+              aria-hidden="true"
+              class="cart-button__quantity {{ header_button_icon_class }}"
+            >
+              {{- cart.item_count -}}
+            </span>
+          </span>
+        </a>
+      {%- endif -%}
+
+      {%- if section.settings.show_account and shop.customer_accounts_enabled -%}
+        <a
+          class="area__icon portable-hide"
+          href="
+            {%- liquid
+              if customer
+                echo routes.account_url
+              else
+                echo routes.account_login_url
+              endif
+            -%}
+          "
+          data-no-instant
+        >
+          <span class="button__icon {{ header_button_icon_class }}" role="img" aria-hidden="true">
+            {%- render 'theme-symbols', icon: 'account' -%}
+          </span>
+          <span class="{{ header_button_label_class }}">{{ 'general.breadcrumb.account.title' | t }}</span>
+        </a>
+      {%- endif -%}
+
       {%- if lang_region_left -%}
         {%- if section.settings.show_locale_selector -%}
           <button
@@ -321,72 +387,6 @@
             <span class="visually-hidden">{{ 'general.accessibility_labels.open_locales' | t }}</span>
           </button>
         {%- endif -%}
-      {%- endif -%}
-
-      {%- if section.settings.show_search -%}
-        <a
-          href="{{ routes.search_url }}"
-          class="area__icon"
-          title="{{ 'general.accessibility_labels.open_search' | t }}"
-          data-js-open-search-drawer
-          data-js-sidebar-handle
-          data-no-instant
-          aria-expanded="false"
-          aria-controls="site-search-sidebar"
-          role="button"
-        >
-          <span class="button__icon {{ header_button_icon_class }}" role="img" aria-hidden="true">
-            {%- render 'theme-symbols', icon: 'search' -%}
-          </span>
-          <span class="{{ header_button_label_class }}">{{ 'general.breadcrumb.search' | t }}</span>
-        </a>
-      {%- endif -%}
-
-      {%- if section.settings.show_account and shop.customer_accounts_enabled -%}
-        <a
-          class="area__icon portable-hide"
-          href="
-            {%- liquid
-              if customer
-                echo routes.account_url
-              else
-                echo routes.account_login_url
-              endif
-            -%}
-          "
-          data-no-instant
-        >
-          <span class="button__icon {{ header_button_icon_class }}" role="img" aria-hidden="true">
-            {%- render 'theme-symbols', icon: 'account' -%}
-          </span>
-          <span class="{{ header_button_label_class }}">{{ 'general.breadcrumb.account.title' | t }}</span>
-        </a>
-      {%- endif -%}
-
-      {%- if section.settings.show_cart -%}
-        <a
-          class="no-js-hidden cart-button area__icon"
-          {% if settings.cart_action == 'overlay' and template != 'cart' %}
-            data-js-sidebar-handle aria-expanded="false" aria-controls="site-cart-sidebar" role="button"
-          {% else %}
-            href="{{ routes.cart_url }}"
-          {% endif %}
-          data-no-instant
-          title="{{ 'general.accessibility_labels.open_cart' | t }}"
-          tabindex="0"
-        >
-          <span class="{{ header_button_label_class }}">{{ 'general.accessibility_labels.open_cart' | t }}</span>
-          <span role="img" class="button__icon {{ header_button_icon_class }}" aria-hidden="true">
-            {%- render 'theme-symbols', icon: 'cart' -%}
-            <span
-              data-header-cart-count
-              aria-hidden="true"
-              class="cart-button__quantity {{ header_button_icon_class }}"
-            >
-              {{- cart.item_count -}}
-            </span>
-          </span>
-        </a>
       {%- endif -%}
 
       {%- if section.settings.alignment == 'left' and menu_is_classic -%}

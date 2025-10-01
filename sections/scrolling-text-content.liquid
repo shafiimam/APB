@@ -3,6 +3,8 @@
     <style type="text/css">
       #element-{{ section.id }} {
         --animation-speed: {{ section.settings.speed }}s;
+        margin-top: {{ section.settings.padding_top }}px;
+        margin-bottom: {{ section.settings.padding_bottom }}px;
       }
     </style>
 
@@ -11,16 +13,16 @@
     {%- liquid
       if section.settings.text_size contains '--200'
         assign button_class = 'button--huge'
-        assign image_height = 180
+        assign image_height = 60
       elsif section.settings.text_size contains '--100'
         assign button_class = 'button--large'
-        assign image_height = 120
+        assign image_height = 45
       elsif section.settings.text_size contains '--40'
         assign button_class = 'button--medium'
-        assign image_height = 60
+        assign image_height = 30
       else
         assign button_class = 'button--regular'
-        assign image_height = 90
+        assign image_height = 30
       endif
     -%}
 
@@ -37,7 +39,7 @@
           {%- case block.type -%}
             {%- when 'text' -%}
               <span
-                class="element--horizontal-space--{{ section.settings.horizontal_space }}"
+                class="element--horizontal-space--{{ section.settings.horizontal_space }} scrolling-text--text"
                 {{ block.shopify_attributes }}
               >
                 {{ block.settings.marquee_text }}
@@ -100,6 +102,30 @@
   "class": "element--has-section-borders mount-scrolling-text",
   "settings": [
     {
+        "type": "header",
+        "content": "Layout Settings"
+    },
+    {
+        "type": "range",
+        "id": "padding_top",
+        "label": "Padding Top",
+        "min": 0,
+        "max": 100,
+        "step": 1,
+        "unit": "px",
+        "default": 20
+    },
+    {
+        "type": "range",
+        "id": "padding_bottom",
+        "label": "Padding Bottom",
+        "min": 0,
+        "max": 100,
+        "step": 1,
+        "unit": "px",
+        "default": 20
+    },
+    {
       "id": "scroll_direction",
       "type": "select",
       "options": [
@@ -156,7 +182,7 @@
       "label": "t:sections.footer.blocks.text.settings.text_size.label",
       "options": [
         {
-          "value": "text-size--40",
+          "value": "text-size--30",
           "label": "t:raw-extra-words.settings_schema.options.small"
         },
         {

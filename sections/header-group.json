@@ -13,6 +13,30 @@
   "sections": {
     "header": {
       "type": "header",
+      "blocks": {
+        "promo_items_7BknAP": {
+          "type": "promo-items",
+          "settings": {
+            "menu_handle": "shop",
+            "show_promotion_block_1": false,
+            "promotion_image_1": "shopify://shop_images/AF1REALTREEBROWNMIDSOLE-7.jpg",
+            "promotion_image_link_1": "",
+            "promotion_content_1": "Lead customers to your best offers",
+            "promotion_image_button_label_1": "",
+            "promotion_image_button_link_1": "",
+            "promotion_image_button_target_1": false,
+            "show_promotion_block_2": false,
+            "promotion_image_link_2": "",
+            "promotion_content_2": "Link great product stories",
+            "promotion_image_button_label_2": "",
+            "promotion_image_button_link_2": "",
+            "promotion_image_button_target_2": false
+          }
+        }
+      },
+      "block_order": [
+        "promo_items_7BknAP"
+      ],
       "settings": {
         "logo_src": "shopify://shop_images/LOOP_LOGO_BLACK.svg",
         "logo_height": 78,
@@ -24,7 +48,7 @@
         "menu_type": "classic",
         "alignment": "left",
         "icons_labels": "icons",
-        "icons_layout": "regular",
+        "icons_layout": "compact",
         "header_custom_padding_select": false,
         "menu_text_size": "text-size--18",
         "menu_bold_text": false,

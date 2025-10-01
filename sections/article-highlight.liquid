@@ -1,0 +1,144 @@
+<section class="section-grid-highlight section-padded" style="--padding-top: {{ section.settings.padding_top }}px; --padding-bottom: {{ section.settings.padding_bottom }}px;">
+    <div class="grid-hightlight grid grid-2 grid-lap-1">
+        <div class="grid-highlight--left">
+            <h1>Left</h1>
+        </div>
+        <div class="grid-highlight--right">
+            <h2>right</h2>
+        </div>
+    </div>
+</section>
+{{ 'section-grid-highlight.css' | asset_url | stylesheet_tag }}
+
+{% schema %}
+{
+  "name": "Highlight Grid",
+  "settings": [
+    {
+        "type": "header",
+        "content": "Layout Settings"
+    },
+    {
+        "type": "range",
+        "id": "padding_top",
+        "label": "Padding Top",
+        "min": 0,
+        "max": 100,
+        "step": 1,
+        "unit": "px",
+        "default": 20
+    },
+    {
+        "type": "range",
+        "id": "padding_bottom",
+        "label": "Padding Bottom",
+        "min": 0,
+        "max": 100,
+        "step": 1,
+        "unit": "px",
+        "default": 20
+    },
+    {
+      "type": "header",
+      "content": "Left Column Settings"
+    },
+    {
+      "type": "header",
+      "content": "Highlight Images",
+      "info": "The highlight images will render like a before after slider"
+    },
+    {
+      "type": "image_picker",
+      "id": "image_1",
+      "label": "Image 1"
+    },
+    {
+      "type": "image_picker",
+      "id": "image_2",
+      "label": "Image 2"
+    },
+    {
+      "type": "header",
+      "content": "Data Preference"
+    },
+    {
+      "type": "select",
+      "id": "data_preference",
+      "label": "Data Preference",
+      "default": "article",
+      "info": "Selecting this will render the article or collection data.",
+      "options": [
+        {
+          "value": "article",
+          "label": "Article"
+        },
+        {
+          "value": "collection",
+          "label": "Collection"
+        }
+      ]
+    },
+    {
+      "type": "collection",
+      "id": "collection",
+      "label": "Collection"
+    },
+    {
+      "type": "article",
+      "id": "article",
+      "label": "Article"
+    },
+    {
+      "type": "text",
+      "id": "texxt",
+      "label": "Top Text",
+      "default": "Office ipsum you must be muted. Manage pups winning third stand. Cc bells both algorithm own rehydrate.",
+      "info": "Leaving this empty will render the article excerpt."
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Article Title",
+      "default": "Become a unique with our fashion list.",
+      "info": "Leaving this empty will render the default article title."
+    },
+    {
+      "type": "header",
+      "content": "Right Column Settings"
+    },
+    {
+      "type": "image_picker",
+      "id": "image_3",
+      "label": "Image"
+    },
+    {
+      "type": "text",
+      "id": "title_2",
+      "label": "Title",
+      "default": "Title"
+    },
+    {
+      "type": "color_background",
+      "id": "overlay_color",
+      "label": "Overlay Color",
+      "default": "#000000"
+    },
+    {
+      "type": "image_picker",
+      "id": "overlay_image",
+      "label": "Overlay Image"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Highlight Grid"
+    }
+  ]
+}
+{% endschema %}
+
+{% comment %}
+ todo for tomorrow
+start with adding the reusable gutter class
+
+{% endcomment %}

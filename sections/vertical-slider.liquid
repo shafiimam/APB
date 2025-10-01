@@ -3,7 +3,7 @@
   class="
     vertical-slider
     {% if section.settings.add_gallery_item_border %} vertical-slider--borders {% endif %}
-    {% if section.settings.remove_padding and section.settings.media_shape == 'none' %} vertical-slider--no-padding {% endif %}
+    {% if section.settings.add_section_padding %} section-padded {% endif %}
   "
   {% unless section.settings.remove_zoom or section.settings.remove_prlx %}
     data-zoom
@@ -200,7 +200,7 @@
               style="mix-blend-mode: {{ block.settings.text_blending }};"
             >
               <div
-                class="spacing--custom remove-empty-space element--width-{{ section.settings.width }} slide-content-container"
+                class="spacing--custom remove-empty-space element--width-{{ section.settings.width }} slide-content-container {% if block.settings.space_between_button == true %} space-between-button {% endif %}"
                 style="--spacing:{{ section.settings.spacing }}px;"
               >
                 <div class="card__content--text">
@@ -241,7 +241,7 @@
                 </div>
 
                 {%- if block.settings.button_label != blank -%}
-                  <div>
+                  <div class="vertical-slider-button-container">
                     {%- liquid
                       assign button_style = section.settings.button_style | append: section.settings.button_hover
                       render 'button', label: block.settings.button_label, link: block.settings.button_link, style: button_style, target: block.settings.target, class: section.settings.button_size
@@ -536,7 +536,7 @@
           "label": "t:raw-extra-words.settings_schema.options.extra_large"
         },
         {
-          "value": "text-size--200",
+          "value": "text-size--100",
           "label": "t:raw-extra-words.settings_schema.options.huge"
         }
       ],
@@ -616,7 +616,7 @@
       "label": "t:sections.footer.blocks.text.settings.text_size.label",
       "options": [
         {
-          "value": "text-size--20",
+          "value": "text-size--16",
           "label": "t:raw-extra-words.settings_schema.options.extra_small"
         },
         {
@@ -640,7 +640,7 @@
           "label": "t:raw-extra-words.settings_schema.options.huge"
         }
       ],
-      "default": "text-size--20"
+      "default": "text-size--16"
     },
     {
       "type": "select",
@@ -774,9 +774,9 @@
     },
     {
       "type": "checkbox",
-      "id": "remove_padding",
-      "label": "t:raw-extra-words.settings_schema.borders.remove.padding_and_border",
-      "default": false
+      "id": "add_section_padding",
+      "label": "Add Section Padding",
+      "default": true
     },
     {
       "type": "header",
@@ -968,6 +968,11 @@
             }
           ],
           "default": "span"
+        },{
+          "type": "checkbox",
+          "id": "space_between_button",
+          "label": "Add Space Between Button and Text",
+          "default": false
         }
       ]
     }

@@ -13,6 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<link href="https://fonts.cdnfonts.com/css/helvetica-neue-55" rel="stylesheet">
 {% # theme-check-enable %}
 
 <style type="text/css">
@@ -57,7 +58,7 @@
     {%- endif -%}
     --font-style-headings: {{ headings_font.style }};
 
-    --font-stack-body: {{ body_font.family }}, {{ body_font.fallback_families }};
+    --font-stack-body:  'Helvetica Neue', {{ body_font.fallback_families }};
     --font-weight-body: {{ body_font.weight }};
     {%- if body_font_bold -%}
       --font-weight-body-bold: {{ body_font_bold.weight }}; 

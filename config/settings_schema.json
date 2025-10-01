@@ -19,7 +19,7 @@
 				"id": "page_padding_horizontal",
 				"label": "t:raw-extra-words.new_schema.container_margins_horizontal",
 				"min": 0,
-				"max": 50,
+				"max": 100,
 				"step": 1,
 				"unit": "px",
 				"default": 0

@@ -1,5 +1,53 @@
-.slide-content-container{
-    height: 100%;
-    display: flex;
-    flex-direction: column;
+:root {
+  --section-padding: 78px;
+}
+
+@media screen and (max-width: 767px) {
+  :root {
+    --section-padding: 20px;
+  }
+}
+
+.section-padded {
+  padding-inline: var(--section-padding);
+  padding-top: var(--padding-top);
+  padding-bottom: var(--padding-bottom);
+}
+
+/* vertical slider custom styles */
+.vertical-slider__slide-title.text-font--headings.text-size--100 {
+  line-height: 120%;
+  font-weight: 700;
+}
+.slide-content-container {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.slide-content-container.space-between-button {
+  justify-content: space-between;
+}
+
+.vertical-slider-button-container .button {
+  padding: 20px 29px;
+  font-size: 16px;
+  border: none;
+}
+.vertical-slider__slide-subtitle {
+  margin-top: 24px;
+  letter-spacing: -0.42px;
+  font-weight: 400;
+  line-height: normal;
+  max-width: 390px;
+}
+
+@media screen and (max-width: 768px) {
+  .card__text div {
+    width: 100%;
+  }
+}
+
+.scrolling-text--text {
+    font-weight: 700;
 }

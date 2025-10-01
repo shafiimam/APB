@@ -17,48 +17,70 @@
           "settings": {
             "image": "shopify://shop_images/REPRESENT12.png",
             "mobile_image": "shopify://shop_images/REPRESENTMOB.png",
-            "image_overlay": "#d6d6d6",
-            "image_overlay_opacity": 35,
+            "image_overlay": "#323232",
+            "image_overlay_opacity": 43,
             "hide_media": false,
-            "title": "Represents",
-            "subtitle": "NEW STYLES",
-            "text_color_scheme": "scheme1",
+            "title": "Fashion for all\neveryday",
+            "subtitle": "Lorem ipsum dolor sit amet consectetur. Tristique ac commodo praesent scelerisque vel elit. Sagittis in erat nibh leo faucibus arcu. At senectus praesent ut mauris.",
+            "text_color_scheme": "scheme3",
             "text_blending": "normal",
-            "button_label": "Enter the Experience",
+            "button_label": "Shop now",
             "button_link": "",
             "target": false,
             "seo_h_tag_title": "span",
-            "seo_h_tag_subtitle": "h1"
+            "seo_h_tag_subtitle": "h1",
+            "space_between_button": true
+          }
+        },
+        "slide_3MFn8F": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/NB_APB_DESK2.png",
+            "mobile_image": "shopify://shop_images/NB_APB_3.png",
+            "image_overlay": "#ffffff",
+            "image_overlay_opacity": 29,
+            "hide_media": false,
+            "title": "Fashion for all\neveryday",
+            "subtitle": "Lorem ipsum dolor sit amet consectetur. Tristique ac commodo praesent scelerisque vel elit. Sagittis in erat nibh leo faucibus arcu. At senectus praesent ut mauris.",
+            "text_color_scheme": "scheme1",
+            "text_blending": "normal",
+            "button_label": "Shop now",
+            "button_link": "",
+            "target": false,
+            "seo_h_tag_title": "span",
+            "seo_h_tag_subtitle": "h1",
+            "space_between_button": false
           }
         }
       },
       "block_order": [
-        "template--19342762410273__9c62f9cb-6847-4a50-ab6a-637fd5978dd3-slide-2"
+        "template--19342762410273__9c62f9cb-6847-4a50-ab6a-637fd5978dd3-slide-2",
+        "slide_3MFn8F"
       ],
       "settings": {
         "image_aspect_ratio_desktop": "1.77777",
         "image_aspect_ratio_mobile": "0.666667",
         "media_shape": "none",
-        "add_gallery_item_border": true,
-        "alignment": "horizontal-left align-content--vertical-top",
-        "width": "100",
-        "spacing": 30,
+        "add_gallery_item_border": false,
+        "alignment": "horizontal-left align-content--vertical-bottom",
+        "width": "50",
+        "spacing": 32,
         "gutter": "large",
         "title_text_font": "text-font--headings",
         "title_text_size": "text-size--100",
         "title_mobile_size": "var(--mobile-text-size-large)",
         "title_text_line_height": "text-line-height--custom-large",
         "subtitle_text_font": "text-font--body",
-        "subtitle_text_size": "text-size--40",
-        "subtitle_mobile_size": "var(--mobile-text-size-large)",
+        "subtitle_text_size": "text-size--16",
+        "subtitle_mobile_size": "var(--mobile-text-size-medium)",
         "subtitle_text_line_height": "text-line-height--default",
         "button_style": "solid",
         "button_size": "button--large",
-        "button_hover": "-arrow",
+        "button_hover": "",
         "color_scheme": "scheme1",
-        "disable_section_bottom_border": false,
+        "disable_section_bottom_border": true,
         "remove_border_radius": false,
-        "remove_padding": false,
+        "add_section_padding": true,
         "remove_zoom": false,
         "remove_prlx": false
       }
@@ -207,18 +229,28 @@
         "speed": 110,
         "pause_on_hover": true,
         "text_font": "text-font--headings",
-        "text_size": "text-size--60",
+        "text_size": "text-size--30",
         "horizontal_space": "large-x-2",
         "color_scheme": "scheme2",
         "disable_section_bottom_border": true,
         "remove_padding": false
       }
     },
+    "article_highlight_Y8YA4V": {
+      "type": "article-highlight",
+      "name": "Grid Highlight",
+      "settings": {
+        "data_preference": "article",
+        "collection": "",
+        "article": "",
+        "texxt": "Office ipsum you must be muted. Manage pups winning third stand. Cc bells both algorithm own rehydrate."
+      }
+    },
     "ee5e2bca-9f41-4af0-b0fb-e0bb5733e72a": {
       "type": "featured-collection",
       "settings": {
         "heading": "Represent",
-        "seo_h_tag": "h2",
+        "seo_h_tag": "h1",
         "disable_section_title_border": true,
         "collection": "represent",
         "collection_1": "",
@@ -228,6 +260,7 @@
         "style": "slider",
         "layout": "three-columns",
         "layout_mobile": "grid-palm-1",
+        "add_section_padding": true,
         "color_scheme": "scheme1",
         "disable_section_bottom_border": true,
         "disable_border": true
@@ -778,6 +811,7 @@
     "9c62f9cb-6847-4a50-ab6a-637fd5978dd3",
     "text_columns_images_L6x7mF",
     "924a697c-ea5b-4baa-a03f-488e2b8692e2",
+    "article_highlight_Y8YA4V",
     "ee5e2bca-9f41-4af0-b0fb-e0bb5733e72a",
     "rich_text_RnHtpg",
     "faf8ef36-1587-483e-b874-0ed16e1e8426",

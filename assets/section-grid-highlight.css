@@ -1,0 +1,13 @@
+.grid-hightlight {
+  grid-auto-flow: column;
+  grid-template-columns: 788px 488px;
+  grid-auto-columns: 788px 488px;
+  position: relative;
+}
+
+.grid-highlight--left {
+  padding: 31px 32px 31px 52px;
+  border-radius: 24px;
+  border: 1px solid #f2f2f2;
+  background: #fafafa;
+}

@@ -731,7 +731,7 @@ body {
 }
 @media screen and (max-width: 767px) {
   .text-font--headings.text-size--100 {
-    font-size: calc(40px * var(--font-mobile-corrector) / 80 * var(--base-headings-size) + 0px) !important;
+    font-size: calc(40px * var(--font-mobile-corrector) / 80 * var(--base-headings-size) + 0px);
   }
 }
 @media screen and (max-width: 1023px) {
@@ -2068,7 +2068,7 @@ html[dir=ltr] .align-content--absolute {
 :root {
   --gutter-small: 15px;
   --gutter-regular: 30px;
-  --gutter-large: 60px;
+  --gutter-large: 50px;
   --gutter-xlarge: 90px;
   --gutter-container: 40px;
   --gutter-breadcrumbs: -35px;
@@ -2282,7 +2282,7 @@ html[dir=ltr] .align-content--absolute {
 }
 @media screen and (min-width: 1281px) {
   .button {
-    font-size: calc(30px * var(--font-mobile-corrector) / 18 * var(--base-body-size) + 0px);
+    font-size: calc(16px * var(--font-mobile-corrector) / 18 * var(--base-body-size) + 0px);
   }
 }
 .button--small {
@@ -2354,12 +2354,12 @@ html[dir=ltr] .button--medium .button__arrow {
 }
 @media screen and (max-width: 1023px) {
   .button--large {
-    font-size: calc(30px * var(--font-mobile-corrector) / 18 * var(--base-body-size) + 0px);
+    font-size: calc(14px * var(--font-mobile-corrector) / 18 * var(--base-body-size) + 0px);
   }
 }
 @media screen and (min-width: 1024px) and (max-width: 1280px) {
   .button--large {
-    font-size: calc(45px * var(--font-mobile-corrector) / 18 * var(--base-body-size) + 0px);
+    font-size: calc(16px * var(--font-mobile-corrector) / 18 * var(--base-body-size) + 0px);
   }
 }
 @media screen and (min-width: 1281px) {
@@ -4254,11 +4254,11 @@ shopify-payment-terms {
 .vertical-slider {
   display: block;
   box-sizing: content-box;
-  padding-inline: 78px;
+  padding-inline: var(--grid-padding);
 }
 .vertical-slider .slide {
   padding-top: 50px;
-  padding-bottom: 120px;
+  padding-bottom: 85px;
   margin-bottom: calc(-1 * var(--grid-padding));
   position: sticky;
   top: 0px;
