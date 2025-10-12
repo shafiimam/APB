@@ -65,18 +65,59 @@
   {%- if section.settings.style == 'slider' -%}
     </css-slider>
 
-    {%- assign translated_cta_label = 'collections.view_all_products' | t -%}
-
-    {%- render 'section-footer', cta_label: translated_cta_label, cta_label_is_translation: false, cta_url: collections[collection].url, customclass: 'js-view-collection-link', nav: slider_id, nav_desktop: false, nav_mobile: true -%}
+    {%- unless section.settings.hide_footer -%}
+      {%- assign translated_cta_label = 'collections.view_all_products' | t -%}
+      
+      {%- liquid
+        assign show_nav = true
+        assign show_cta = true
+        
+        if section.settings.hide_slider_nav
+          assign show_nav = false
+        endif
+        
+        if section.settings.hide_view_all
+          assign show_cta = false
+        endif
+        
+        if show_cta == false and show_nav == false
+          assign show_nothing = true
+        endif
+      -%}
+      
+      {%- unless show_nothing -%}
+        {%- render 'section-footer', 
+          cta_label: translated_cta_label, 
+          cta_label_is_translation: false, 
+          cta_url: collections[collection].url, 
+          customclass: 'js-view-collection-link', 
+          nav: slider_id, 
+          nav_desktop: false, 
+          nav_mobile: show_nav,
+          hide_cta: show_cta == false
+        -%}
+      {%- endunless -%}
+    {%- endunless -%}
 
   {%- else -%}
 
-    {%- render 'section-footer', 
-      cta_label: translated_cta_label, 
-      cta_label_is_translation: false, 
-      cta_url: collections[collection].url, 
-      customclass: 'js-view-collection-link' 
-    -%}
+    {%- unless section.settings.hide_footer -%}
+      {%- liquid
+        assign show_cta = true
+        if section.settings.hide_view_all
+          assign show_cta = false
+        endif
+      -%}
+      
+      {%- if show_cta -%}
+        {%- render 'section-footer', 
+          cta_label: translated_cta_label, 
+          cta_label_is_translation: false, 
+          cta_url: collections[collection].url, 
+          customclass: 'js-view-collection-link' 
+        -%}
+      {%- endif -%}
+    {%- endunless -%}
     
   {%- endif -%}
 

@@ -55,7 +55,7 @@
 				"type": "range",
 				"id": "grid_padding",
 				"label": "t:raw-extra-words.new_schema.grid_inner_padding.label",
-				"min": 20,
+				"min": 10,
 				"max": 50,
 				"step": 1,
 				"unit": "px",

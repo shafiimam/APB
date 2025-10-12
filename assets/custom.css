@@ -49,5 +49,11 @@
 }
 
 .scrolling-text--text {
-    font-weight: 700;
+  font-weight: 700;
+}
+
+.featured-collection-section .collection-tabs-container{
+  padding-inline-start: calc(var(--section-padding) - var(--grid-padding));
+  padding-top: var(--padding-top);
+  padding-bottom: var(--padding-bottom);
 }

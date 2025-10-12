@@ -1,0 +1,175 @@
+{% assign first_image = section.settings.image_1 %}
+{% assign second_iamge = section.settings.image_2 %}
+
+<div id="before-after-slider-{{ section.id }}">
+  <div id="before-image">
+    <img src="{{ first_image | image_url: width: 300 }}" alt="{{ first_image.alt |  default: 'before image' }}">
+  </div>
+
+  <div id="after-image">
+    <img src="{{ second_iamge | image_url: width: 300 }}" alt="{{ first_image.alt |  default: 'before image' }}">
+
+  </div>
+
+  <div id="resizer"></div>
+</div>
+
+<style>
+  #before-after-slider-{{section.id}} {
+    width: 100%;
+    aspect-ratio: 1;
+    position: relative;
+    overflow: hidden;
+    border-radius: 9999px;
+  }
+  #before-image img, #after-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    user-select: none;
+  }
+
+  #after-image {
+    display: block;
+  }
+
+  #before-image {
+    position: absolute;
+    height: 100%;
+    width: 50%;
+    top: 0;
+    left: 0;
+    overflow: hidden;
+    z-index: 2;
+  }
+
+  #resizer {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    z-index: 5;
+    top: 0;
+    left: 50%;
+    height: 100%;
+    width: 4px;
+    background: white;
+    /*Stop vertical scrolling on touch*/
+    -ms-touch-action: pan-y;
+    touch-action: pan-y;
+  }
+
+  #resizer:after {
+    content: '+';
+    font-weight: 900;
+    font-size: 40px;
+    background: rgba(0, 0, 0, 0.60);
+    backdrop-filter: blur(2.3068182468414307px);
+    color: var(--color-scheme-accent);
+    position: absolute;
+    margin: 0 0 0 -28px;
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    line-height: normal;
+  }
+  @media screen and (max-width: 767px){
+    #before-after-slider-{{section.id}} {
+        width: 58%;
+        margin: 0 auto;
+    }
+  }
+</style>
+
+<script>
+  const slider = document.getElementById('before-after-slider-{{section.id}}');
+  const before = document.getElementById('before-image');
+  const beforeImage = before.getElementsByTagName('img')[0];
+  const resizer = document.getElementById('resizer');
+
+  let active = false;
+
+  //Sort overflow out for Overlay Image
+  document.addEventListener('DOMContentLoaded', function () {
+    let width = slider.offsetWidth;
+    console.log(width);
+    beforeImage.style.width = width + 'px';
+  });
+
+  //Adjust width of image on resize
+  window.addEventListener('resize', function () {
+    let width = slider.offsetWidth;
+    console.log(width);
+    beforeImage.style.width = width + 'px';
+  });
+
+  resizer.addEventListener('mousedown', function () {
+    active = true;
+    resizer.classList.add('resize');
+  });
+
+  document.body.addEventListener('mouseup', function () {
+    active = false;
+    resizer.classList.remove('resize');
+  });
+
+  document.body.addEventListener('mouseleave', function () {
+    active = false;
+    resizer.classList.remove('resize');
+  });
+
+  document.body.addEventListener('mousemove', function (e) {
+    if (!active) return;
+    let x = e.pageX;
+    x -= slider.getBoundingClientRect().left;
+    slideIt(x);
+    pauseEvent(e);
+  });
+
+  resizer.addEventListener('touchstart', function () {
+    active = true;
+    resizer.classList.add('resize');
+  });
+
+  document.body.addEventListener('touchend', function () {
+    active = false;
+    resizer.classList.remove('resize');
+  });
+
+  document.body.addEventListener('touchcancel', function () {
+    active = false;
+    resizer.classList.remove('resize');
+  });
+
+  //calculation for dragging on touch devices
+  document.body.addEventListener('touchmove', function (e) {
+    if (!active) return;
+    let x;
+
+    let i;
+    for (i = 0; i < e.changedTouches.length; i++) {
+      x = e.changedTouches[i].pageX;
+    }
+
+    x -= slider.getBoundingClientRect().left;
+    slideIt(x);
+    pauseEvent(e);
+  });
+
+  function slideIt(x) {
+    let transform = Math.max(0, Math.min(x, slider.offsetWidth));
+    before.style.width = transform + 'px';
+    resizer.style.left = transform - 0 + 'px';
+  }
+
+  //stop divs being selected.
+  function pauseEvent(e) {
+    if (e.stopPropagation) e.stopPropagation();
+    if (e.preventDefault) e.preventDefault();
+    e.cancelBubble = true;
+    e.returnValue = false;
+    return false;
+  }
+</script>

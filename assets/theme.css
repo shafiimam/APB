@@ -2066,9 +2066,9 @@ html[dir=ltr] .align-content--absolute {
 }
 
 :root {
-  --gutter-small: 15px;
-  --gutter-regular: 30px;
-  --gutter-large: 50px;
+  --gutter-small: 18px;
+  --gutter-regular: 35px;
+  --gutter-large: 48px;
   --gutter-xlarge: 90px;
   --gutter-container: 40px;
   --gutter-breadcrumbs: -35px;
@@ -3033,6 +3033,7 @@ html[dir=ltr] .card__icon-crop--fit img {
   background-color: var(--color-scheme-accent);
   opacity: 0;
   transition: opacity 87.5ms ease-in-out;
+  border-radius:var(--border-radius-grid);
 }
 .no-touchevents.card-hover-animation--accent .card--hover {
   transition: opacity 87.5ms ease-in-out;
@@ -4173,8 +4174,8 @@ shopify-payment-terms {
   display: flex;
   align-items: flex-end;
   justify-content: space-between;
-  padding-inline-start: var(--grid-padding);
-  padding-inline-end: var(--grid-padding);
+  /* padding-inline-start: var(--grid-padding);
+  padding-inline-end: var(--grid-padding); */
 }
 .section-heading--nav-only {
   justify-content: flex-end;

@@ -10,10 +10,10 @@
 {
   "current": {
     "page_padding_horizontal": 0,
-    "page_padding_vertical": 20,
+    "page_padding_vertical": 0,
     "page_padding_remove_on_mobile": true,
-    "grid_padding": 20,
-    "border_radius_grid": 34,
+    "grid_padding": 17,
+    "border_radius_grid": 20,
     "border_style_container": "solid",
     "border_width_container": 0,
     "border_style_grid": "solid",
@@ -100,6 +100,27 @@
     "border_radius_drawers": 14,
     "show_gotop": false,
     "content_for_index": [],
+    "blocks": {
+      "10864971697205422121": {
+        "type": "shopify://apps/gorgias-live-chat-helpdesk/blocks/gorgias/a66db725-7b96-4e3f-916e-6c8e6f87aaaa",
+        "disabled": false,
+        "settings": {}
+      },
+      "15885745614559378752": {
+        "type": "shopify://apps/accessibly/blocks/app-embed/4b59303e-1141-4c8a-945f-bf4adb516864",
+        "disabled": false,
+        "settings": {
+          "themeColor": "#574CD5",
+          "iconColor": "#574CD5",
+          "showLogo": true,
+          "topBottomPosition": 10,
+          "rightLeftPosition": 10,
+          "iconSize": "small",
+          "iconCustomSize": 64,
+          "position": "middle-right"
+        }
+      }
+    },
     "color_schemes": {
       "scheme1": {
         "settings": {

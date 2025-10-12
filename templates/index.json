@@ -85,124 +85,6 @@
         "remove_prlx": false
       }
     },
-    "text_columns_images_L6x7mF": {
-      "type": "text-columns-images",
-      "blocks": {
-        "image_kYHwXP": {
-          "type": "image",
-          "settings": {
-            "media_shape": "9999px 9999px 9999px 9999px",
-            "image_link": "",
-            "image_link_target": false,
-            "title": "",
-            "caption": "<p>T-shirts</p>",
-            "cta_label": "",
-            "cta_url": "",
-            "target": false,
-            "seo_h_tag": "h3"
-          }
-        },
-        "image_phyqzd": {
-          "type": "image",
-          "settings": {
-            "media_shape": "9999px 9999px 9999px 9999px",
-            "image_link": "",
-            "image_link_target": false,
-            "title": "",
-            "caption": "<p>Jackets</p>",
-            "cta_label": "",
-            "cta_url": "",
-            "target": false,
-            "seo_h_tag": "h3"
-          }
-        },
-        "image_XbXetg": {
-          "type": "image",
-          "settings": {
-            "media_shape": "9999px 9999px 9999px 9999px",
-            "image_link": "",
-            "image_link_target": false,
-            "title": "",
-            "caption": "<p>Pants</p>",
-            "cta_label": "",
-            "cta_url": "",
-            "target": false,
-            "seo_h_tag": "h3"
-          }
-        },
-        "image_FcKMpY": {
-          "type": "image",
-          "settings": {
-            "media_shape": "9999px 9999px 9999px 9999px",
-            "image_link": "",
-            "image_link_target": false,
-            "title": "",
-            "caption": "<p>Fleeces</p>",
-            "cta_label": "",
-            "cta_url": "",
-            "target": false,
-            "seo_h_tag": "h3"
-          }
-        },
-        "image_iLCCRr": {
-          "type": "image",
-          "settings": {
-            "media_shape": "9999px 9999px 9999px 9999px",
-            "image_link": "",
-            "image_link_target": false,
-            "title": "",
-            "caption": "<p>Basics</p>",
-            "cta_label": "",
-            "cta_url": "",
-            "target": false,
-            "seo_h_tag": "h3"
-          }
-        },
-        "image_jYziEt": {
-          "type": "image",
-          "settings": {
-            "media_shape": "9999px 9999px 9999px 9999px",
-            "image_link": "",
-            "image_link_target": false,
-            "title": "",
-            "caption": "<p>Shirts</p>",
-            "cta_label": "",
-            "cta_url": "",
-            "target": false,
-            "seo_h_tag": "h3"
-          }
-        }
-      },
-      "block_order": [
-        "image_kYHwXP",
-        "image_phyqzd",
-        "image_XbXetg",
-        "image_FcKMpY",
-        "image_iLCCRr",
-        "image_jYziEt"
-      ],
-      "disabled": true,
-      "settings": {
-        "heading": "Shop by category",
-        "seo_h_tag": "h2",
-        "disable_section_title_border": false,
-        "layout_desktop": "grid-6 grid-portable-4 grid-lap-3",
-        "style": "grid",
-        "image_aspect_ratio": "1",
-        "text_alignment": "center",
-        "title_text_font": "text-font--body",
-        "title_text_size": "text-size--20",
-        "title_text_weight": false,
-        "subtitle_text_font": "text-font--body",
-        "subtitle_text_size": "text-size--18",
-        "subtitle_text_line_height": "text-line-height--default",
-        "color_scheme": "scheme5",
-        "disable_section_bottom_border": false,
-        "disable_border": false,
-        "remove_border_radius": false,
-        "remove_padding": false
-      }
-    },
     "924a697c-ea5b-4baa-a03f-488e2b8692e2": {
       "type": "scrolling-text-content",
       "blocks": {
@@ -225,6 +107,8 @@
         "image_cUByX9"
       ],
       "settings": {
+        "padding_top": 20,
+        "padding_bottom": 20,
         "scroll_direction": "ltr",
         "speed": 110,
         "pause_on_hover": true,
@@ -240,10 +124,20 @@
       "type": "article-highlight",
       "name": "Grid Highlight",
       "settings": {
+        "padding_top": 90,
+        "padding_bottom": 90,
+        "image_1": "shopify://shop_images/REPRESENT_FINAL_MOB.png",
+        "image_2": "shopify://shop_images/NB_740_20.pg.jpg",
         "data_preference": "article",
-        "collection": "",
-        "article": "",
-        "texxt": "Office ipsum you must be muted. Manage pups winning third stand. Cc bells both algorithm own rehydrate."
+        "collection": "advisory-board-crystals",
+        "article": "events/hoop-club-cola-4",
+        "richtext": "",
+        "title": "",
+        "image_3": "shopify://shop_images/grid-card-bg.png",
+        "title_2": "More than 300+ articles",
+        "cta_url": "",
+        "overlay_color": "#00A6D4",
+        "overlay_image": "shopify://shop_images/Group_12.png"
       }
     },
     "ee5e2bca-9f41-4af0-b0fb-e0bb5733e72a": {
@@ -260,10 +154,12 @@
         "style": "slider",
         "layout": "three-columns",
         "layout_mobile": "grid-palm-1",
-        "add_section_padding": true,
         "color_scheme": "scheme1",
         "disable_section_bottom_border": true,
-        "disable_border": true
+        "disable_border": true,
+        "show_view_all": true,
+        "show_slider_nav": true,
+        "hide_footer": false
       }
     },
     "rich_text_RnHtpg": {
@@ -809,7 +705,6 @@
   },
   "order": [
     "9c62f9cb-6847-4a50-ab6a-637fd5978dd3",
-    "text_columns_images_L6x7mF",
     "924a697c-ea5b-4baa-a03f-488e2b8692e2",
     "article_highlight_Y8YA4V",
     "ee5e2bca-9f41-4af0-b0fb-e0bb5733e72a",

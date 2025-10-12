@@ -64,6 +64,7 @@
     },
     "footer-bar": {
       "type": "footer-bottom",
+      "disabled": true,
       "settings": {
         "color_scheme": "scheme3"
       }

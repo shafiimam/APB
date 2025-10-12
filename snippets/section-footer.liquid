@@ -37,7 +37,7 @@
 
 <div class="section-footer {{ footer_layout }} {{ footer_visibility }}">
 
-  {%- unless cta_label == blank or cta_label == false -%}
+  {%- unless cta_label == blank or cta_label == false or hide_cta == true -%}
     <div class="section-footer__cta">
 
       {%- render 'button', link: cta_url, style: settings.section_footer_button_style, class: combined_class, label: cta_label, label_is_translation: cta_label_is_translation, onclick: onclick, type: cta_type, cta_target: cta_target -%}
