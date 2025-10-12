@@ -426,7 +426,7 @@ body {
 }
 @media screen and (max-width: 1023px) {
   .text-size--16 {
-    font-size: calc(15px * var(--font-mobile-corrector) / 18 * var(--base-body-size) + 0px);
+    font-size: calc(18px * var(--font-mobile-corrector) / 18 * var(--base-body-size) + 0px);
   }
 }
 @media screen and (min-width: 1024px) and (max-width: 1280px) {
@@ -436,7 +436,7 @@ body {
 }
 @media screen and (min-width: 1281px) {
   .text-size--16 {
-    font-size: calc(16px * var(--font-mobile-corrector) / 18 * var(--base-body-size) + 0px);
+    font-size: calc(18px * var(--font-mobile-corrector) / 18 * var(--base-body-size) + 0px);
   }
 }
 @media screen and (max-width: 1023px) {
@@ -551,7 +551,7 @@ body {
 }
 @media screen and (max-width: 767px) {
   .text-size--100 {
-    font-size: calc(40px * var(--font-mobile-corrector) / 18 * var(--base-body-size) + 0px) !important;
+    font-size: calc(53px * var(--font-mobile-corrector) / 18 * var(--base-body-size) + 0px) !important;
   }
 }
 @media screen and (max-width: 1023px) {
@@ -741,12 +741,12 @@ body {
 }
 @media screen and (min-width: 1024px) and (max-width: 1280px) {
   .text-font--headings.text-size--100 {
-    font-size: calc(75px * var(--font-mobile-corrector) / 80 * var(--base-headings-size) + 0px);
+    font-size: calc(115px * var(--font-mobile-corrector) / 80 * var(--base-headings-size) + 0px);
   }
 }
 @media screen and (min-width: 1281px) {
   .text-font--headings.text-size--100 {
-    font-size: calc(100px * var(--font-mobile-corrector) / 80 * var(--base-headings-size) + 0px);
+    font-size: calc(135px * var(--font-mobile-corrector) / 80 * var(--base-headings-size) + 0px);
   }
 }
 @media screen and (max-width: 767px) {
@@ -879,10 +879,10 @@ html[dir=ltr] .text-animation--underline {
 }
 .text-underline-animation--text-color .text-animation--underline {
   background-image: linear-gradient(to right, var(--color-scheme-text), var(--color-scheme-text));
-  background-size: 0% 2px;
+  background-size: 0% 1px;
 }
 .no-touchevents.text-underline-animation--text-color a:hover .text-animation--underline, .no-touchevents.text-underline-animation--text-color .toggle--faq:not(.opened) span:hover .text-animation--underline, .no-touchevents.text-underline-animation--text-color button:hover .text-animation--underline, .no-touchevents.text-underline-animation--text-color .product-item:hover .text-animation--underline {
-  background-size: 100% 2px;
+  background-size: 100% 1px;
 }
 @media screen and (max-width: 1023px) {
   a .text-animation--underline.underline-mobile {
@@ -2068,7 +2068,7 @@ html[dir=ltr] .align-content--absolute {
 :root {
   --gutter-small: 18px;
   --gutter-regular: 35px;
-  --gutter-large: 48px;
+  --gutter-large: 78px;
   --gutter-xlarge: 90px;
   --gutter-container: 40px;
   --gutter-breadcrumbs: -35px;
@@ -2094,7 +2094,7 @@ html[dir=ltr] .align-content--absolute {
   --col-slider-difference: 50px;
   --mobile-text-size-small: .75;
   --mobile-text-size-medium: .9;
-  --mobile-text-size-large: 1.2;
+  --mobile-text-size-large: 1.745;
   --font-mobile-corrector: 1;
 }
 
@@ -2113,7 +2113,7 @@ html[dir=ltr] .align-content--absolute {
   :root {
     --gutter-small: 9px;
     --gutter-regular: 15px;
-    --gutter-large: 25px;
+    --gutter-large: 20px;
     --gutter-xlarge: 40px;
     --gutter-container: 30px;
     --gutter-breadcrumbs: -50px;
@@ -2369,7 +2369,7 @@ html[dir=ltr] .button--medium .button__arrow {
 }
 @media screen and (max-width: 1023px) {
   .button--large {
-    --button-padding-horizontal: 15px;
+    --button-padding-horizontal: 29px;
   }
 }
 .button--large .button__arrow {

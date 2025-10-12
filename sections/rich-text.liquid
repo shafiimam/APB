@@ -16,193 +16,195 @@
 -%}
 
 {%- if show_section -%}
-  {{ 'section-rich-text.css' | asset_url | stylesheet_tag }}
+  <div class="{% unless section.settings.disable_border %}element--has-section-borders {% endunless %} element--no-border-difference mount-rich-text">
+    {{ 'section-rich-text.css' | asset_url | stylesheet_tag }}
 
-  {%- render 'section-heading',
-    heading: section.settings.heading,
-    seo_h_tag: section.settings.seo_h_tag,
-    hide_border: section.settings.disable_section_title_border
-  -%}
-
-  <div
-    id="element-{{ section.id }}"
-    class="
-      card card--has-background
-      {% if section.settings.disable_border %} card--no-borders {% endif %}
-      {% if section.settings.remove_padding %} card--no-padding {% endif %}
-      {% if section.settings.remove_border_radius or section.settings.remove_padding %} card--no-radius {% endif %}
-      {% if section.settings.image_position == "top" %} rich-text--image-on-top {% endif %}
-      {% if section.settings.add_border %} rich-text--border-separation {% endif %}
-        rich-text
-    "
-    style="--rich-text-gutter:var(--{% unless section.settings.gutter == 'grid-padding' %}gutter-{% endunless %}{{ section.settings.gutter }})"
-    data-js-prlx-parent
-  >
-    {%- liquid
-      assign mobile_image_position = section.settings.image_position_mobile
-      if section.settings.image_position contains 'no-image' and section.settings.image == blank
-        assign mobile_image_position = 'hide'
-      endif
+    {%- render 'section-heading',
+      heading: section.settings.heading,
+      seo_h_tag: section.settings.seo_h_tag,
+      hide_border: section.settings.disable_section_title_border
     -%}
 
     <div
+      id="element-{{ section.id }}"
       class="
-        card__content rich-text__container
-        rich-text__container--image-{{ section.settings.image_position }}
-        rich-text__container--mobile-media-{{ mobile_image_position }}
-        {% unless section.settings.image_crop %} rich-text__container--mobile-image-fit {% endunless %}
-        {% if section.settings.image_overlap %} rich-text__container--image-overlap {% endif %}
+         card--has-background
+        {% if section.settings.disable_border %} card--no-borders {% endif %}
+        {% if section.settings.remove_padding %} card--no-padding {% endif %}
+        {% if section.settings.remove_border_radius or section.settings.remove_padding %} card--no-radius {% endif %}
+        {% if section.settings.image_position == "top" %} rich-text--image-on-top {% endif %}
+        {% if section.settings.add_border %} rich-text--border-separation {% endif %}
+          rich-text
       "
-      data-js-prlx-children
-      {% if section.settings.add_border %}
-        style="--original-border-width: {{ settings.border_width_grid | at_most: settings.border_width_sections }}px;--original-border-gutter: var(--gutter-{{ section.settings.gutter }});--original-aspect-ratio:{{ 100 | divided_by: section.settings.image_aspect_ratio }}%"
-      {% endif %}
+      style="--rich-text-gutter:var(--{% unless section.settings.gutter == 'grid-padding' %}gutter-{% endunless %}{{ section.settings.gutter }})"
+      data-js-prlx-parent
     >
-      {%- render 'media-shape', shape: section.settings.media_shape, id: section.id, is_rich_text: true -%}
+      {%- liquid
+        assign mobile_image_position = section.settings.image_position_mobile
+        if section.settings.image_position contains 'no-image' and section.settings.image == blank
+          assign mobile_image_position = 'hide'
+        endif
+      -%}
 
       <div
         class="
-          rich-text__image
-          {% if section.settings.image_crop %} rich-text__image--fill {% endif %}
-          {% unless section.settings.image_crop %} rich-text__image--fit {% endunless %}
+          card__content rich-text__container
+          rich-text__container--image-{{ section.settings.image_position }}
+          rich-text__container--mobile-media-{{ mobile_image_position }}
+          {% unless section.settings.image_crop %} rich-text__container--mobile-image-fit {% endunless %}
+          {% if section.settings.image_overlap %} rich-text__container--image-overlap {% endif %}
         "
-        style="padding-top:{{ 100 | divided_by: section.settings.image_aspect_ratio }}%;--border-radius-grid:{% if section.settings.remove_media_border_radius %}0{% else %}{{ settings.border_radius_grid }}{% endif %}px"
-        aria-hidden="true"
+        data-js-prlx-children
+        {% if section.settings.add_border %}
+          style="--original-border-width: {{ settings.border_width_grid | at_most: settings.border_width_sections }}px;--original-border-gutter: var(--gutter-{{ section.settings.gutter }});--original-aspect-ratio:{{ 100 | divided_by: section.settings.image_aspect_ratio }}%"
+        {% endif %}
       >
-        {%- if settings.border_radius_grid > 20 and section.settings.remove_media_border_radius == false -%}
-          <style type="text/css">
-            @media screen and (max-width: 767px) {
-              #shopify-section-{{ section.id }} .rich-text__image {
-                --border-radius-grid: 20px !important;
-              }
-            }
-          </style>
-        {%- endif -%}
+        {%- render 'media-shape', shape: section.settings.media_shape, id: section.id, is_rich_text: true -%}
 
-        <div class="rich-text__image-container">
-          {%- liquid
-            if section.index == 1 and section.location == 'template'
-              assign preload = 'high'
-            else
-              assign preload = false
-            endif
-
-            if section.settings.image_position == 'top'
-              if settings.page_boxed_layout
-                assign sizes = 'sizes="(max-width: 1360px) 100vw, 1360px"'
-              else
-                assign sizes = 'sizes="100vw"'
-              endif
-
-            else
-              assign sizes = 'size="(max-width: 767px) 100vw, '
-              if settings.page_boxed_layout
-                assign sizes = sizes | append: '(max-width: 1360px) 50vw, 680px"'
-              else
-                assign sizes = sizes | append: '50vw"'
-              endif
-            endif
-          -%}
-
-          {%- unless section.settings.video == blank -%}
-            {%- render 'video-component',
-              video_file: section.settings.video,
-              image: section.settings.image,
-              sizes: sizes,
-              id: section.id,
-              autoplay_video: true,
-              loop_video: true,
-              is_background: true,
-              crop_video: true,
-              overlay: section.settings.image_overlay
-            -%}
-            <script>
-              window.KrownAssetLoader.loadScript('{{ "component-video.js" | asset_url }}');
-            </script>
-
-          {%- else -%}
-            {%- liquid
-              unless section.settings.image == blank
-                render 'lazy-image', image: section.settings.image, sizes: sizes, preload: preload, type: 'background', image_alignment: true, overlay: section.settings.image_overlay, prlx: true
-              else
-                echo 'detailed-apparel-1' | placeholder_svg_tag: 'onboarding-svg'
-              endunless
-            -%}
-          {%- endunless -%}
-        </div>
-      </div>
-
-      <div
-        class="
-          rich-text__text
-          align-content align-content--{{ section.settings.text_alignment }}
-          gutter--{{ section.settings.gutter }}
-        "
-      >
         <div
           class="
-            card__text
-            spacing--custom remove-empty-space
-            element--width-{{ section.settings.width }}
+            rich-text__image
+            {% if section.settings.image_crop %} rich-text__image--fill {% endif %}
+            {% unless section.settings.image_crop %} rich-text__image--fit {% endunless %}
           "
-          style="--spacing:{{ section.settings.spacing }}px"
+          style="padding-top:{{ 100 | divided_by: section.settings.image_aspect_ratio }}%;--border-radius-grid:{% if section.settings.remove_media_border_radius %}0{% else %}{{ settings.border_radius_grid }}{% endif %}px"
+          aria-hidden="true"
         >
-          {%- for block in section.blocks -%}
-            {%- case block.type %}
-              {%- when 'text' -%}
-                <{{ block.settings.seo_h_tag }}
-                  class="{{ block.settings.text_font }} {{ block.settings.text_line_height }} {{ block.settings.text_size }} rte remove-empty-space"
-                  {{ block.shopify_attributes }}
-                  id="block-{{ block.id }}"
-                >
-                  {{ block.settings.text }}
-                </{{ block.settings.seo_h_tag }}>
+          {%- if settings.border_radius_grid > 20 and section.settings.remove_media_border_radius == false -%}
+            <style type="text/css">
+              @media screen and (max-width: 767px) {
+                #shopify-section-{{ section.id }} .rich-text__image {
+                  --border-radius-grid: 20px !important;
+                }
+              }
+            </style>
+          {%- endif -%}
 
-                {%- if block.settings.mobile_text_size != '1' -%}
-                  <style tyle="text/css" style="display:none!important">
-                    @media screen and (max-width: 767px) {
-                      #block-{{ block.id }} {
-                        --font-mobile-corrector: {{ block.settings.mobile_text_size }};
+          <div class="rich-text__image-container">
+            {%- liquid
+              if section.index == 1 and section.location == 'template'
+                assign preload = 'high'
+              else
+                assign preload = false
+              endif
+
+              if section.settings.image_position == 'top'
+                if settings.page_boxed_layout
+                  assign sizes = 'sizes="(max-width: 1360px) 100vw, 1360px"'
+                else
+                  assign sizes = 'sizes="100vw"'
+                endif
+
+              else
+                assign sizes = 'size="(max-width: 767px) 100vw, '
+                if settings.page_boxed_layout
+                  assign sizes = sizes | append: '(max-width: 1360px) 50vw, 680px"'
+                else
+                  assign sizes = sizes | append: '50vw"'
+                endif
+              endif
+            -%}
+
+            {%- unless section.settings.video == blank -%}
+              {%- render 'video-component',
+                video_file: section.settings.video,
+                image: section.settings.image,
+                sizes: sizes,
+                id: section.id,
+                autoplay_video: true,
+                loop_video: true,
+                is_background: true,
+                crop_video: true,
+                overlay: section.settings.image_overlay
+              -%}
+              <script>
+                window.KrownAssetLoader.loadScript('{{ "component-video.js" | asset_url }}');
+              </script>
+
+            {%- else -%}
+              {%- liquid
+                unless section.settings.image == blank
+                  render 'lazy-image', image: section.settings.image, sizes: sizes, preload: preload, type: 'background', image_alignment: true, overlay: section.settings.image_overlay, prlx: true
+                else
+                  echo 'detailed-apparel-1' | placeholder_svg_tag: 'onboarding-svg'
+                endunless
+              -%}
+            {%- endunless -%}
+          </div>
+        </div>
+
+        <div
+          class="
+            rich-text__text
+            align-content align-content--{{ section.settings.text_alignment }}
+            gutter--{{ section.settings.gutter }}
+          "
+        >
+          <div
+            class="
+              card__text
+              spacing--custom remove-empty-space
+              element--width-{{ section.settings.width }}
+            "
+            style="--spacing:{{ section.settings.spacing }}px"
+          >
+            {%- for block in section.blocks -%}
+              {%- case block.type %}
+                {%- when 'text' -%}
+                  <{{ block.settings.seo_h_tag }}
+                    class="{{ block.settings.text_font }} {{ block.settings.text_line_height }} {{ block.settings.text_size }} rte remove-empty-space"
+                    {{ block.shopify_attributes }}
+                    id="block-{{ block.id }}"
+                  >
+                    {{ block.settings.text }}
+                  </{{ block.settings.seo_h_tag }}>
+
+                  {%- if block.settings.mobile_text_size != '1' -%}
+                    <style tyle="text/css" style="display:none!important">
+                      @media screen and (max-width: 767px) {
+                        #block-{{ block.id }} {
+                          --font-mobile-corrector: {{ block.settings.mobile_text_size }};
+                        }
                       }
-                    }
-                  </style>
-                {%- endif -%}
+                    </style>
+                  {%- endif -%}
 
-              {%- when 'button' -%}
-                <div
-                  {{ block.shopify_attributes }}
-                >
-                  {%- liquid
-                    assign button_style = block.settings.button_style | append: block.settings.button_hover
-                    render 'button', label: block.settings.button_label, link: block.settings.link, style: button_style, class: block.settings.button_size, target: block.settings.target
-                  -%}
-                </div>
+                {%- when 'button' -%}
+                  <div
+                    {{ block.shopify_attributes }}
+                  >
+                    {%- liquid
+                      assign button_style = block.settings.button_style | append: block.settings.button_hover
+                      render 'button', label: block.settings.button_label, link: block.settings.link, style: button_style, class: block.settings.button_size, target: block.settings.target
+                    -%}
+                  </div>
 
-              {%- when 'empty' -%}
-                <div
-                  {{ block.shopify_attributes }}
-                  class="{{ block.settings.height }}"
-                >
-                  &nbsp;
-                </div>
+                {%- when 'empty' -%}
+                  <div
+                    {{ block.shopify_attributes }}
+                    class="{{ block.settings.height }}"
+                  >
+                    &nbsp;
+                  </div>
 
-              {%- when 'custom_liquid' -%}
-                <div {{ block.shopify_attributes }}>
-                  {{ block.settings.custom_liquid }}
-                </div>
-            {%- endcase %}
-          {%- endfor -%}
+                {%- when 'custom_liquid' -%}
+                  <div {{ block.shopify_attributes }}>
+                    {{ block.settings.custom_liquid }}
+                  </div>
+              {%- endcase %}
+            {%- endfor -%}
+          </div>
         </div>
       </div>
     </div>
-  </div>
 
-  {%- liquid
-    render 'color-scheme', color_scheme: section.settings.color_scheme, hide_section_bottom_border: section.settings.disable_section_bottom_border, prlx: true
-    if section.settings.color_scheme != section.settings.color_scheme_card
-      render 'color-scheme', color_scheme: section.settings.color_scheme_card, class: '.card', force_color_scheme: true
-    endif
-  -%}
+    {%- liquid
+      render 'color-scheme', color_scheme: section.settings.color_scheme, hide_section_bottom_border: section.settings.disable_section_bottom_border, prlx: true
+      if section.settings.color_scheme != section.settings.color_scheme_card
+        render 'color-scheme', color_scheme: section.settings.color_scheme_card, class: '.card', force_color_scheme: true
+      endif
+    -%}
+  </div>
 
 {%- else -%}
   <style type="text/css">
@@ -213,7 +215,6 @@
 {% schema %}
 {
   "name": "t:sections.rich-text.name",
-  "class": "element--has-section-borders element--no-border-difference mount-rich-text",
   "max_blocks": 9,
   "settings": [
     {
@@ -620,7 +621,7 @@
               "label": "t:raw-extra-words.settings_schema.options.large"
             },
             {
-              "value": "text-size--80",
+              "value": "section-heading__title",
               "label": "t:raw-extra-words.settings_schema.options.extra_large"
             },
             {

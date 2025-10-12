@@ -1,11 +1,11 @@
 <div
   id="element-{{ section.id }}"
-  class="{% if section.settings.is_centered %} text-align--center {% endif %} element--overflow-hidden"
+  class="{% if section.settings.is_centered %} text-align--center {% endif %} element--overflow-hidden section-padded"
 >
   <div class="card newsletter">
-    <div class="newsletter__container gutter-top--regular gutter-bottom--regular {% if section.settings.is_centered %} newsletter__container--centered {% endif %} spacing--large remove-empty-space">
+    <div class="newsletter__container gutter-top--regular gutter-bottom--regular {% if section.settings.is_centered %} newsletter__container--centered {% endif %} spacing--xlarge remove-empty-space">
       {%- unless section.settings.title == blank -%}
-        <{{ section.settings.seo_h_tag }} class="text-font--headings text-size--40">
+        <{{ section.settings.seo_h_tag }} class="text-font--headings newsletter-heading">
           {{- section.settings.title | escape -}}
         </{{ section.settings.seo_h_tag }}>
       {%- endunless -%}

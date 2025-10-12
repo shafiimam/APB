@@ -148,8 +148,9 @@ div + .equalize-white-space {
 
 .product-item__text {
   display: flex;
-  flex-direction: column;
-  justify-content: stretch;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
   position: relative;
   transition: color 175ms linear;
 }

@@ -212,7 +212,7 @@
       endif
     -%}
 
-    <div class="card__text product-item__text 
+    <div class="product-item__text 
       {% if settings.product_card_remove_padding %} gutter--product {% endif %}
       gutter-top--{% if settings.product_card_text_size contains '30' %}regular{% else %}small{% endif %} 
       remove-empty-space text-align--{{ settings.product_card_text_alignment }}"
@@ -226,7 +226,7 @@
         <span class="text-animation--underline text-line-height--small
           {% if settings.product_card_text_weight %} text-weight--bold {% elsif settings.product_card_text_size == '18' and settings.text_underline == 'text' %} text-animation--underline-small {% endif %}
           {% if settings.product_card_text_transform %} text-transform--uppercase {% endif %}
-          text-size--{{ settings.product_card_text_size }}"
+          font-20"
         >
           {%- liquid 
             unless blank_product 

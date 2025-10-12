@@ -50,7 +50,13 @@
   
     {{ 'theme.css' | asset_url | stylesheet_tag }}
     {{ 'custom.css' | asset_url | stylesheet_tag }}
+    <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+  />
   
+ 
+
     {{ content_for_header }}
   
     <script>
@@ -289,6 +295,7 @@
     {%- unless template contains 'cart' and settings.enable_instapage == false -%}
       <script src="{{ 'instantpage.js' | asset_url }}" type="module" defer></script>
     {%- endunless -%}
-  
+    <script src="https://unpkg.com/flickity@2/dist/flickity.pkgd.min.js"></script>
+
   </body>
   </html>

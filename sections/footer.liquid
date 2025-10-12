@@ -5,12 +5,12 @@
         class="footer-item card {% if section.settings.disable_border %} card--no-borders {% endif %}"
         {{ block.shopify_attributes }}
       >
-        <div class="gutter-top--small gutter-bottom--regular">
-          {%- unless block.settings.title == blank -%}
+        <div class=" {% if block.type == 'menu' %} footer-menu-container {% endif %}">
+          {%- unless block.settings.title == blank or block.type == 'menu' -%}
             <{{ section.settings.seo_h_tag }}
               class="
                 footer-item__title
-                {{ section.settings.title_text_font }} {{ section.settings.title_text_size }}
+                {{ section.settings.title_text_font }} text-size--24
               "
             >
               {{- block.settings.title | escape -}}
@@ -18,29 +18,61 @@
           {%- endunless -%}
 
           {%- case block.type -%}
-            {%- when 'text' -%}
-              <div class="footer-item__content rte {{ block.settings.size }}">
-                {{ block.settings.content }}
-              </div>
-
             {%- when 'menu' -%}
-              <nav class="footer-item__menu">
-                {%- for link in linklists[block.settings.menu].links -%}
-                  <a
-                    class="link-arrow text-size--18"
-                    href="{{ link.url }}"
-                    {%- if block.settings.link_new_window -%}
-                      target="_blank"
-                    {%- endif -%}
+              <div class="footer-menu-block">
+                <nav class="footer-item__menu">
+                  <{{ section.settings.seo_h_tag }}
+                    class="
+                      footer-item__title
+                      text-font--body text-size--24 text-weight--bold
+                    "
                   >
-                    <span class="link-arrow__icon">{%- render 'theme-symbols', icon: 'arrow' -%}</span>
-                    <span class="link-arrow__text"
-                      ><span class="text-weight--bold text-animation--underline">{{ link.title | escape }}</span></span
+                    {{- block.settings.title1 | escape -}}
+                  </{{ section.settings.seo_h_tag }}>
+                  {%- for link in linklists[block.settings.menu1].links -%}
+                    <a
+                      class="link-arrow text-size--16"
+                      href="{{ link.url }}"
+                      {%- if block.settings.link_new_window -%}
+                        target="_blank"
+                      {%- endif -%}
                     >
-                  </a>
-                {%- endfor -%}
-              </nav>
-
+                      <span class="link-arrow__icon">{%- render 'theme-symbols', icon: 'arrow' -%}</span>
+                      <span class="link-arrow__text"
+                        ><span class="text-weight--bold text-line-height--medium text-animation--underline">
+                          {{- link.title | escape -}}
+                        </span></span
+                      >
+                    </a>
+                  {%- endfor -%}
+                </nav>
+                <nav class="footer-item__menu">
+                  <{{ section.settings.seo_h_tag }}
+                    class="
+                      footer-item__title
+                      text-font--body text-size--24 text-weight--bold
+                    "
+                  >
+                    {{- block.settings.title2 | escape -}}
+                  </{{ section.settings.seo_h_tag }}>
+                  {%- for link in linklists[block.settings.menu2].links -%}
+                    <a
+                      class="link-arrow text-size--16"
+                      href="{{ link.url }}"
+                      {%- if block.settings.link_new_window -%}
+                        target="_blank"
+                      {%- endif -%}
+                    >
+                      <span class="link-arrow__icon">{%- render 'theme-symbols', icon: 'arrow' -%}</span>
+                      <span class="link-arrow__text"
+                        ><span class="text-weight--bold text-line-height--medium text-animation--underline">
+                          {{- link.title | escape -}}
+                        </span></span
+                      >
+                    </a>
+                  {%- endfor -%}
+                </nav>
+              </div>
             {%- when 'image' -%}
               <div class="footer-item__image" id="element-{{ block.id }}">
                 {%- render 'media-shape', shape: block.settings.media_shape, id: block.id, element: 'element' -%}
@@ -52,19 +84,20 @@
                     {%- endif -%}
                   >
                 {%- endif -%}
-                {%- liquid
-                  if block.settings.image
-                    if section.settings.layout contains 'grid-4'
-                      assign sizes = 'sizes="(max-width: 767px) 100vw, (max-width: 1023px) 50vw, (max-width: 1280px) calc((100vw - 100px / 4), 25vw"'
-                    else
-                      assign sizes = 'sizes="(max-width: 767px) 100vw, (max-width: 1280px) calc((100vw - 100px / 3), 33vw"'
-                    endif
-                    render 'lazy-image', image: block.settings.image, sizes: sizes, class: 'lazy-image--no-transition'
-                  else
-                    echo 'hero-apparel-1' | placeholder_svg_tag
-                  endif
-                -%}
+                <img
+                  src="{{ block.settings.image |  image_url: width: '75', height: '75' }}"
+                  alt=""
+                  width="75"
+                  height="75"
+                >
                 {%- if block.settings.link -%}</a>{%- endif -%}
+                <p class="text-size--16">
+                  {{ block.settings.content }}
+                </p>
+                <p>
+                  &copy; {{ 'now' | date: '%Y' }}
+                  <a href="{{ routes.root_url }}">{{ shop.name | escape }}</a>. All rights reserved
+                </p>
               </div>
 
             {%- when 'payment' -%}
@@ -191,7 +224,8 @@
 
   {%- render 'color-scheme',
     color_scheme: section.settings.color_scheme,
-    hide_section_bottom_border: section.settings.disable_section_bottom_border
+    hide_section_bottom_border: section.settings.disable_section_bottom_border,
+    show_border: true
   -%}
 {%- endif -%}
 
@@ -355,14 +389,27 @@
       "settings": [
         {
           "type": "text",
-          "id": "title",
+          "id": "title1",
           "label": "t:sections.footer.blocks.text.settings.title.label",
           "default": "Quick links"
         },
         {
           "type": "link_list",
-          "id": "menu",
+          "id": "menu1",
           "label": "t:sections.split-extra-words.sections.footer.blocks.menu.label",
+          "default": "footer",
+          "info": "t:sections.footer.blocks.menus.settings.menu_1.info"
+        },
+        {
+          "type": "text",
+          "id": "title2",
+          "label": "Title 2",
+          "default": "Quick links"
+        },
+        {
+          "type": "link_list",
+          "id": "menu2",
+          "label": "Menu 2",
           "default": "footer",
           "info": "t:sections.footer.blocks.menus.settings.menu_1.info"
         },
@@ -380,8 +427,8 @@
       "settings": [
         {
           "type": "text",
-          "id": "title",
-          "label": "t:sections.footer.blocks.text.settings.title.label",
+          "id": "content",
+          "label": " Content",
           "default": "Trust badge"
         },
         {

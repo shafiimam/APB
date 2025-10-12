@@ -4,6 +4,9 @@
     <style type="text/css">
       
       #shopify-section-{{ section.id }} {{ class }} {
+        {%if show_border %}
+          --border-width-grid: 1px;
+        {% endif %}
 
         --color-scheme-background: {{ color_scheme.settings.background }};
         --color-scheme-borders: {{ color_scheme.settings.borders }};
