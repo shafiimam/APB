@@ -58,7 +58,7 @@ This documentation provides a comprehensive guide to the reusable CSS classes, c
 --font-mobile-corrector: 1
 --mobile-text-size-small: .75
 --mobile-text-size-medium: .9
---mobile-text-size-large: 1.2
+--mobile-text-size-large: 1
 ```
 
 ---

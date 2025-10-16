@@ -212,7 +212,7 @@
       endif
     -%}
 
-    <div class="product-item__text 
+    <div class="card__text product-item__text 
       {% if settings.product_card_remove_padding %} gutter--product {% endif %}
       gutter-top--{% if settings.product_card_text_size contains '30' %}regular{% else %}small{% endif %} 
       remove-empty-space text-align--{{ settings.product_card_text_alignment }}"
@@ -242,7 +242,7 @@
         <span class="{{ settings.product_card_extra_caption_size }}" style="margin-top:.5em;display:block">{{ metafield_value | escape }}</span>
       {%- endif -%}
 
-      <div class="product-item__price {% if settings.product_card_text_size == '30' %} text-size--24 {% else %} text-size--18 {% endif %}">
+      <div class="product-item__price {% if settings.product_card_text_size == '30' %} text-size--30 {% else %} text-size--16 {% endif %}">
         <div>
           {% unless blank_product %}
             {%- render 'product-price', target: product, variant: product_variant, product_price_varies: product.price_varies, static: true -%}

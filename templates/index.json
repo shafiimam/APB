@@ -62,7 +62,7 @@
         "image_aspect_ratio_mobile": "0.666667",
         "media_shape": "none",
         "add_gallery_item_border": false,
-        "alignment": "horizontal-left align-content--vertical-bottom",
+        "alignment": "horizontal-left align-content--vertical-top",
         "width": "50",
         "spacing": 32,
         "gutter": "large",
@@ -265,7 +265,7 @@
       "name": "Featured Articles",
       "settings": {
         "padding_top": 0,
-        "padding_bottom": 20,
+        "padding_bottom": 40,
         "main_image": "shopify://shop_images/dime3.jpg"
       }
     },

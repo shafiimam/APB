@@ -4,7 +4,7 @@
 {{ 'component-swatch.css' | asset_url | stylesheet_tag }}
 
 {%- unless location == 'mobile' -%}
-  <span class="text-size--18 text-weight--bold facets-sidebar--heading element--hide-on-small">{{ 'collections.refine' | t }}</span>
+  <span class="text-size--30 text-weight--bold facets-sidebar--heading element--hide-on-small">{{ 'collections.refine' | t }}</span>
   {%- render 'facets-header', results: results, offset: offset, page_size: page_size, location: 'desktop' -%}
 {%- endunless -%}
 

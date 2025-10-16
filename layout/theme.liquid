@@ -16,7 +16,12 @@
     {%- if settings.favicon -%}
       <link rel="shortcut icon" href="{{ settings.favicon | image_url: width: 48, height: 48 }}" type="image/png" />
     {%- endif -%}
-  
+    {%  # theme-check-disable %}
+    <link rel="stylesheet" href="https://use.typekit.net/nqf2deh.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    {% # theme-check-enable %}
     {%- capture seo_title -%}
       {%- if template.name == 'search' -%}
         {{ search.terms | replace: '*', '' | split: ' AND ' | last }} - {{ shop.name | escape }}

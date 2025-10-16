@@ -1,0 +1,135 @@
+{{ 'section-two-column-slider.css' | asset_url | stylesheet_tag }}
+<div
+  class="two-column-slider section-padded"
+  style="--padding-top: {{ section.settings.padding_top }}px; --padding-bottom: {{ section.settings.padding_bottom }}px;"
+>
+  <div class="section-heading">
+    <h1 class="text-font--headings text-size--80 text-weight--bold text-align--center">
+      {{ section.settings.title }}
+    </h1>
+  </div>
+  <div class="two-column-slider__container">
+    <div class="left-column">
+      <div class="left-column-slider">
+        {% for block in section.blocks %}
+          {% if block.type == 'user-card' %}
+            {% render 'user-card', block: block %}
+          {% endif %}
+        {% endfor %}
+      </div>
+      <div class="left-column-slider-nav">
+        <button class="slider-nav left">
+          {% render 'theme-symbols', icon: 'arrow-left' %}
+        </button>
+        <button class="slider-nav right">
+          {% render 'theme-symbols', icon: 'arrow-right' %}
+        </button>
+      </div>
+    </div>
+    <div class="right-column">
+      {% for block in section.blocks %}
+        {% if block.type == 'gallery-image' %}
+          <img
+            src="{{ block.settings.image | image_url: width: 1000 }}"
+            alt="{{ block.settings.image.alt }}"
+            width="500"
+            height="500"
+            {{ block.shopify_attributes }}
+          >
+        {% endif %}
+      {% endfor %}
+    </div>
+  </div>
+</div>
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    const slider = new Flickity(document.querySelector('.left-column-slider'), {
+      cellAlign: 'left',
+      autoPlay: false,
+      prevNextButtons: true
+    });
+    document.querySelector('.left-column-slider-nav .left').addEventListener('click', function() {
+      slider.previous();
+    });
+    document.querySelector('.left-column-slider-nav .right').addEventListener('click', function() {
+      slider.next();
+    });
+  });
+</script>
+{% schema %}
+{
+  "name": "Two Column Slider",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Title",
+      "default": "The Work we do"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "user-card",
+      "name": "left - user card",
+      "settings": [
+        {
+          "type": "text",
+          "id": "text",
+          "label": "Text"
+        },
+        {
+          "type": "image_picker",
+          "id": "avatar_image",
+          "label": "Avatar Image"
+        },
+        {
+          "type": "text",
+          "id": "name",
+          "label": "Name"
+        },
+        {
+          "type": "text",
+          "id": "role",
+          "label": "Role"
+        },
+        {
+          "type": "range",
+          "id": "padding_top",
+          "label": "Padding Top",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "unit": "px",
+          "default": 20
+        },
+        {
+          "type": "range",
+          "id": "padding_bottom",
+          "label": "Padding Bottom",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "unit": "px",
+          "default": 20
+        }
+      ]
+    },
+    {
+      "type": "gallery-image",
+      "name": "right - gallery image",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Two Column Slider"
+    }
+  ]
+}
+{% endschema %}

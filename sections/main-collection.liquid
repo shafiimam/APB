@@ -34,7 +34,6 @@
       {% endif %}
     </style>
   {%- endif -%}
-
   {%- liquid
     render 'page-heading', title: collection.title, results: collection, enable_filtering: section.settings.enable_filtering, enable_sorting: section.settings.enable_sorting, content: collection_description, page_layout_with_sidebar: page_layout_with_sidebar, content_style: 'gutter-top--small'
 
@@ -142,15 +141,30 @@
             assign product_index = forloop.index
             if card_index < max_cards
               for block in section.blocks
-                assign block_order = block.settings.order | at_most: max_products
-                if block_order <= product_index
-                  unless cards_used contains block.id
-                    unless block.settings.show_on_first_page and paginate.current_page != 1
-                      render 'product-promo', promo: block.settings, shopify_attributes: block.shopify_attributes, index: product_index, layout_desktop: sizes_class, layout_mobile: section.settings.layout_mobile
-                      assign cards_used = cards_used | append: block.id | append: ','
-                      assign card_index = card_index | plus: 1
+                if block.type == 'promo'
+                  assign block_order = block.settings.order | at_most: max_products
+                  if block_order <= product_index
+                    unless cards_used contains block.id
+                      unless block.settings.show_on_first_page and paginate.current_page != 1
+                        render 'product-promo', promo: block.settings, shopify_attributes: block.shopify_attributes, index: product_index, layout_desktop: sizes_class, layout_mobile: section.settings.layout_mobile
+                        assign cards_used = cards_used | append: block.id | append: ','
+                        assign card_index = card_index | plus: 1
+                      endunless
                     endunless
-                  endunless
+                  endif
+                endif
+
+                if block.type == 'event_promo'
+                  assign block_order = block.settings.order | at_most: max_products
+                  if block_order <= product_index
+                    unless cards_used contains block.id
+                      unless block.settings.show_on_first_page and paginate.current_page != 1
+                        render 'event-promo',event_article : block.settings.article promo: block.settings, shopify_attributes: block.shopify_attributes, index: product_index, layout_desktop: sizes_class, layout_mobile: section.settings.layout_mobile
+                        assign cards_used = cards_used | append: block.id | append: ','
+                        assign card_index = card_index | plus: 1
+                      endunless
+                    endunless
+                  endif
                 endif
               endfor
             endif
@@ -280,7 +294,7 @@
 {% schema %}
 {
   "name": "t:raw-extra-words.sections.collections.name",
-  "class": "mount-quick-buy mount-filters no-inert element--has-section-borders has-skeleton",
+  "class": "mount-quick-buy mount-filters no-inert element--has-section-borders has-skeleton main-collection-page",
   "blocks": [
     {
       "type": "promo",
@@ -401,6 +415,17 @@
         },
         {
           "type": "text",
+          "id": "top_title",
+          "label": "Top Title",
+          "default": "Write your best promotion yet"
+        },
+        {
+          "type": "text",
+          "id": "top_subtitle",
+          "label": "Top Subtitle"
+        },
+        {
+          "type": "text",
           "id": "title",
           "label": "t:sections.local-extra-words.sections.headings.title",
           "default": "Write your best promotion yet"
@@ -409,6 +434,150 @@
           "type": "text",
           "id": "subtitle",
           "label": "t:sections.local-extra-words.sections.headings.subtitle"
+        },
+        {
+          "type": "color",
+          "id": "text_color",
+          "label": "t:sections.local-extra-words.settings_schema.product-card.badges.custom_badges.text_color",
+          "default": "#000"
+        },
+        {
+          "type": "text",
+          "id": "button_label",
+          "label": "t:sections.image-with-text.blocks.image.settings.button_label.label"
+        },
+        {
+          "type": "url",
+          "id": "button_link",
+          "label": "t:sections.image-with-text.blocks.image.settings.url.label",
+          "info": "t:sections.image-with-text.blocks.image.settings.url.info"
+        },
+        {
+          "type": "checkbox",
+          "id": "button_target",
+          "label": "t:sections.local-extra-words.sections.announcement-bar.blocks.content.settings.target",
+          "default": false
+        }
+      ]
+    },
+    {
+      "type": "event_promo",
+      "name": "Event Promo",
+      "limit": 6,
+      "settings": [
+        {
+          "type": "range",
+          "min": 1,
+          "max": 24,
+          "step": 1,
+          "default": 1,
+          "label": "t:raw-extra-words.sections.collections.promo.settings.position_in_results",
+          "info": "t:raw-extra-words.sections.collections.promo.settings.position_in_results_info",
+          "id": "order"
+        },
+        {
+          "type": "checkbox",
+          "id": "show_on_first_page",
+          "label": "t:raw-extra-words.sections.collections.promo.settings.show_on_first_page",
+          "default": false
+        },
+        {
+          "type": "checkbox",
+          "id": "hide_on_mobile",
+          "label": "t:raw-extra-words.sections.collections.promo.settings.hide_on_mobile",
+          "default": false
+        },
+        {
+          "type": "header",
+          "content": "t:raw-extra-words.settings_schema.labels.media"
+        },
+        {
+          "type": "color",
+          "id": "image_overlay",
+          "label": "t:raw-extra-words.settings_schema.labels.media_overlay",
+          "default": "rgba(0,0,0,0)"
+        },
+        {
+          "type": "range",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "default": 30,
+          "label": "t:raw-extra-words.settings_schema.labels.media_overlay_opacity",
+          "id": "image_overlay_opacity",
+          "unit": "%"
+        },
+        {
+          "type": "checkbox",
+          "id": "remove_border_radius",
+          "label": "t:raw-extra-words.settings_schema.borders.remove.radius",
+          "default": true
+        },
+        {
+          "type": "checkbox",
+          "id": "remove_padding",
+          "label": "t:raw-extra-words.settings_schema.borders.remove.padding_and_border",
+          "default": true
+        },
+        {
+          "type": "header",
+          "content": "t:sections.local-extra-words.sections.headings.text_content"
+        },
+        {
+          "type": "select",
+          "id": "text_alignment",
+          "label": "t:sections.image-with-text.settings.text_alignment.label",
+          "options": [
+            {
+              "value": "horizontal-left align-content--vertical-top",
+              "label": "t:sections.image-with-text.settings.text_alignment.options__1.label"
+            },
+            {
+              "value": "horizontal-center align-content--vertical-top",
+              "label": "t:sections.image-with-text.settings.text_alignment.options__2.label"
+            },
+            {
+              "value": "horizontal-right align-content--vertical-top",
+              "label": "t:sections.image-with-text.settings.text_alignment.options__3.label"
+            },
+            {
+              "value": "horizontal-left align-content--vertical-middle",
+              "label": "t:sections.image-with-text.settings.text_alignment.options__4.label"
+            },
+            {
+              "value": "horizontal-center align-content--vertical-middle",
+              "label": "t:sections.image-with-text.settings.text_alignment.options__5.label"
+            },
+            {
+              "value": "horizontal-right align-content--vertical-middle",
+              "label": "t:sections.image-with-text.settings.text_alignment.options__6.label"
+            },
+            {
+              "value": "horizontal-left align-content--vertical-bottom",
+              "label": "t:sections.image-with-text.settings.text_alignment.options__7.label"
+            },
+            {
+              "value": "horizontal-center align-content--vertical-bottom",
+              "label": "t:sections.image-with-text.settings.text_alignment.options__8.label"
+            },
+            {
+              "value": "horizontal-right align-content--vertical-bottom",
+              "label": "t:sections.image-with-text.settings.text_alignment.options__9.label"
+            }
+          ],
+          "default": "horizontal-left align-content--vertical-bottom"
+        },
+        {
+          "type": "article",
+          "id": "article",
+          "label": "Event Article"
+        },
+        {
+          "type": "checkbox",
+          "id": "hide_if_expired",
+          "label": "Hide If Expired",
+          "default": true,
+          "info": "Hide the event if the event has expired"
         },
         {
           "type": "color",

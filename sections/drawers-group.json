@@ -17,7 +17,7 @@
         "4eaf5ad1-dba9-4644-afdb-66de40606a6a": {
           "type": "menu",
           "settings": {
-            "main_linklist": "main-menu",
+            "main_linklist": "header-menu",
             "menu_text_size": "text-size--30",
             "menu_text_weight": true,
             "menu_title": "Menu",

@@ -9,12 +9,82 @@
  */
 {
   "sections": {
+    "breadcrumb_9Q4BCX": {
+      "type": "breadcrumb",
+      "name": "Breadcrumb",
+      "settings": {}
+    },
     "collection": {
       "type": "main-collection",
-      "settings": {}
+      "blocks": {
+        "event_promo_BL64ny": {
+          "type": "event_promo",
+          "settings": {
+            "order": 1,
+            "show_on_first_page": false,
+            "hide_on_mobile": false,
+            "image_overlay": "#000000",
+            "image_overlay_opacity": 30,
+            "remove_border_radius": false,
+            "remove_padding": false,
+            "text_alignment": "horizontal-left align-content--vertical-bottom",
+            "article": "events/apb-you-lets-skate-aboout-it",
+            "hide_if_expired": false,
+            "text_color": "#ffffff",
+            "button_label": "Register",
+            "button_link": "{{ block.settings.article.url }}",
+            "button_target": false
+          }
+        },
+        "promo_j4fp6E": {
+          "type": "promo",
+          "settings": {
+            "order": 5,
+            "show_on_first_page": false,
+            "hide_on_mobile": false,
+            "image": "shopify://shop_images/FAMU_NIKE_YARDRUNNERS.jpg",
+            "image_overlay": "#3d3d3d",
+            "image_overlay_opacity": 30,
+            "remove_border_radius": false,
+            "remove_padding": false,
+            "text_alignment": "horizontal-left align-content--vertical-bottom",
+            "top_title": "Write your best promotion yet",
+            "top_subtitle": "",
+            "title": "Write your best promotion yet",
+            "subtitle": "Office ipsum you must be muted. Manage pups winning third stand. Cc bells both algorithm own rehydrate.",
+            "text_color": "#ffffff",
+            "button_label": "read more",
+            "button_link": "",
+            "button_target": false
+          }
+        }
+      },
+      "block_order": [
+        "event_promo_BL64ny",
+        "promo_j4fp6E"
+      ],
+      "settings": {
+        "show_collection_description": true,
+        "show_collection_image": false,
+        "image_height": "regular",
+        "text_overlay": "#ffffff",
+        "image_overlay": "#3d3d3d",
+        "image_overlay_opacity": 28,
+        "image_hide_on_mobile": false,
+        "products_number": 76,
+        "layout_desktop": "four-columns",
+        "layout_mobile": "grid-palm-2",
+        "enable_sorting": true,
+        "enable_filtering": true,
+        "filters_position": "sidebar",
+        "image_filter_layout": "onecolumn",
+        "color_scheme": "",
+        "disable_section_bottom_border": false
+      }
     }
   },
   "order": [
+    "breadcrumb_9Q4BCX",
     "collection"
   ]
 }

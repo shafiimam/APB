@@ -1,0 +1,103 @@
+<div
+  class="regular-pills section-padded"
+  style="--padding-top: {{ section.settings.padding_top }}px; --padding-bottom: {{ section.settings.padding_bottom }}px;"
+  id="element-{{ section.id }}"
+>
+  {% for block in section.blocks %}
+    {% if block.type == 'pill' %}
+      <a href="{{ block.settings.url }}" class="regular-pill pill pill--large pill--outline text-font--headings">
+        {{ block.settings.text }}
+      </a>
+    {% endif %}
+  {% endfor %}
+
+  {%- render 'color-scheme',
+    color_scheme: section.settings.color_scheme,
+    hide_section_bottom_border: section.settings.disable_section_bottom_border
+  -%}
+</div>
+<style>
+  .regular-pills {
+    position: relative;
+    background: var(--color-scheme-background);
+    padding-block: 50px;
+    display: flex;
+    row-gap: 24px;
+    column-gap: 10px;
+    flex-wrap: wrap;
+  }
+
+  .regular-pill {
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: normal;
+    text-transform: uppercase;
+    padding: 12px 60px;
+  }
+  @media screen and (max-width: 768px) {
+    .regular-pills {
+      padding-block: 40px;
+    }
+    .regular-pill {
+      padding: 7px 35px;
+      font-size: 24px;
+    }
+  }
+</style>
+{% schema %}
+{
+  "name": "Pills",
+  "settings": [
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "t:color-schemes.name_singular",
+      "default": "scheme_1"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Padding Top",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "default": 20
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Padding Bottom",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "default": 20
+    }
+  ],
+  "blocks": [
+    {
+      "type": "pill",
+      "name": "Pill",
+      "settings": [
+        {
+          "type": "text",
+          "id": "text",
+          "label": "Text"
+        },
+        {
+          "type": "url",
+          "id": "url",
+          "label": "URL"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Pills"
+    }
+  ]
+}
+{% endschema %}

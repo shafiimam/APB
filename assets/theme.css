@@ -421,7 +421,7 @@ body {
 }
 @media screen and (min-width: 1281px) {
   .text-size--14 {
-    font-size: calc(14px * var(--font-mobile-corrector) / 18 * var(--base-body-size) + 0px);
+    font-size: calc(14px * var(--font-mobile-corrector) / 16 * var(--base-body-size) + 0px);
   }
 }
 @media screen and (max-width: 1023px) {
@@ -746,7 +746,7 @@ body {
 }
 @media screen and (min-width: 1281px) {
   .text-font--headings.text-size--100 {
-    font-size: calc(135px * var(--font-mobile-corrector) / 80 * var(--base-headings-size) + 0px);
+    font-size: calc(100px * var(--font-mobile-corrector) / 80 * var(--base-headings-size) + 0px);
   }
 }
 @media screen and (max-width: 767px) {
@@ -1205,6 +1205,15 @@ html[dir=ltr] .rte table th, html[dir=ltr] .rte table td {
 .link-arrow__text {
   display: block;
   word-break: break-word;
+  font-size: .85714rem;
+  font-family: var(--font-stack-headings);
+  font-weight: 500;
+  letter-spacing: normal;
+}
+.babymenu .link-arrow__text{
+  font-size: .85714rem;
+  font-family: var(--font-stack-body);
+  font-weight: 500;
 }
 .link-animation--arrows .link-arrow__text {
   transition: padding 175ms linear;
@@ -2260,14 +2269,14 @@ html[dir=ltr] .align-content--absolute {
   border-radius: var(--border-radius-buttons);
   color: var(--color-scheme-text);
   transition: all 175ms linear;
-  font-weight: 600;
+  font-weight: 500;
   font-family: var(--font-stack-buttons);
   line-height: normal;
   cursor: pointer;
   transition: all 175ms linear;
   text-transform: var(--buttons-text-transform);
   min-height: var(--button-min-height);
-  --button-arrow-width: 30px;
+  --button-arrow-width: 20px;
   position: relative;
 }
 @media screen and (max-width: 1023px) {

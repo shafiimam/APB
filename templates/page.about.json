@@ -9,200 +9,427 @@
  */
 {
   "sections": {
+    "vertical_slider_cLbhtP": {
+      "type": "vertical-slider",
+      "blocks": {
+        "slide_mRRRhh": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/ss740desk.jpg",
+            "image_overlay": "rgba(0,0,0,0)",
+            "image_overlay_opacity": 30,
+            "hide_media": false,
+            "title": "About APB",
+            "subtitle": "Aesthetic. Purpose. Build. We exist to empower underserved communities through fashion, culture, and connection.",
+            "text_color_scheme": "scheme3",
+            "text_blending": "normal",
+            "button_label": "See our Stores",
+            "button_link": "",
+            "target": false,
+            "seo_h_tag_title": "h2",
+            "seo_h_tag_subtitle": "span",
+            "space_between_button": false
+          }
+        }
+      },
+      "block_order": [
+        "slide_mRRRhh"
+      ],
+      "name": "t:raw-extra-words.sections.vertical-slider.name",
+      "settings": {
+        "image_aspect_ratio_desktop": "1.77777",
+        "image_aspect_ratio_mobile": "1",
+        "media_shape": "none",
+        "add_gallery_item_border": false,
+        "alignment": "horizontal-center align-content--vertical-middle",
+        "width": "50",
+        "spacing": 12,
+        "gutter": "large",
+        "title_text_font": "text-font--headings",
+        "title_text_size": "text-size--100",
+        "title_mobile_size": "var(--mobile-text-size-large)",
+        "title_text_line_height": "text-line-height--default",
+        "subtitle_text_font": "text-font--body",
+        "subtitle_text_size": "text-size--16",
+        "subtitle_mobile_size": "1",
+        "subtitle_text_line_height": "text-line-height--default",
+        "button_style": "solid",
+        "button_size": "button--large",
+        "button_hover": "",
+        "color_scheme": "",
+        "disable_section_bottom_border": true,
+        "remove_border_radius": false,
+        "add_section_padding": true,
+        "remove_zoom": false,
+        "remove_prlx": false
+      }
+    },
     "main": {
       "type": "main-page",
+      "disabled": true,
       "settings": {}
     },
-    "7f38701a-3147-4e6a-9d84-1ff1418616a8": {
-      "type": "rich-text",
+    "scrolling_text_content_jm4EN4": {
+      "type": "scrolling-text-content",
       "blocks": {
-        "template--21524937081121__7f38701a-3147-4e6a-9d84-1ff1418616a8-text-1": {
-          "type": "text",
+        "image_wfTkN4": {
+          "type": "image",
           "settings": {
-            "text": "<p><strong>Use this text to share information about your brand with your customers.</strong></p>",
-            "text_font": "text-font--body",
-            "text_size": "text-size--80",
-            "mobile_text_size": "1",
-            "text_line_height": "text-line-height--custom-small",
-            "seo_h_tag": "h2"
+            "image": "shopify://shop_images/The_Straits_Times_logo_black_1.png",
+            "border_radius": 0
           }
         },
-        "ca179465-6adc-4865-8631-0e6eb3b48953": {
-          "type": "text",
+        "image_eRx4BH": {
+          "type": "image",
           "settings": {
-            "text": "<p>Introduce your business, tell your story, or highlight what makes your products unique. This is a great place to help new visitors understand your values and what they can expect from your store.</p>",
-            "text_font": "text-font--body",
-            "text_size": "text-size--30",
-            "mobile_text_size": "1",
-            "text_line_height": "text-line-height--default",
-            "seo_h_tag": "span"
+            "image": "shopify://shop_images/png-clipart-entrepreneurship-logo-organization-leadership-business-entrepreneur-miscellaneous-angle.png",
+            "border_radius": 0
           }
         },
-        "1842e01d-971a-4f37-9646-eff9b9ccd0a6": {
-          "type": "button",
+        "image_Mqhppt": {
+          "type": "image",
           "settings": {
-            "button_label": "Find out more",
-            "link": "",
-            "target": true,
-            "button_style": "outline",
-            "button_size": "button--regular",
-            "button_hover": "-arrow"
+            "image": "shopify://shop_images/Shape-CNN-Logo.png",
+            "border_radius": 0
           }
         },
-        "36081eef-7053-4feb-8c52-5a8df2eb81c8": {
-          "type": "empty",
+        "image_ENy6wR": {
+          "type": "image",
           "settings": {
-            "height": ""
+            "image": "shopify://shop_images/png-clipart-nbc-news-logo-of-nbc-new-york-city-others-miscellaneous-television.png",
+            "border_radius": 0
+          }
+        },
+        "image_WnT9LM": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/cbs-logo-2011-png-0.png",
+            "border_radius": 0
           }
         }
       },
       "block_order": [
-        "template--21524937081121__7f38701a-3147-4e6a-9d84-1ff1418616a8-text-1",
-        "ca179465-6adc-4865-8631-0e6eb3b48953",
-        "1842e01d-971a-4f37-9646-eff9b9ccd0a6",
-        "36081eef-7053-4feb-8c52-5a8df2eb81c8"
+        "image_wfTkN4",
+        "image_eRx4BH",
+        "image_Mqhppt",
+        "image_ENy6wR",
+        "image_WnT9LM"
       ],
+      "custom_css": [
+        "img {opacity: 0.5; object-fit: contain;}"
+      ],
+      "name": "t:sections.local-extra-words.sections.marquee.name",
       "settings": {
-        "heading": "",
-        "seo_h_tag": "h2",
-        "disable_section_title_border": false,
-        "image_aspect_ratio": "1.77777",
-        "image_position": "top",
-        "image_position_mobile": "above",
-        "image_crop": false,
-        "image_overlap": false,
-        "image_overlay": "rgba(0,0,0,0)",
-        "media_shape": "none",
-        "remove_media_border_radius": false,
-        "text_alignment": "horizontal-left align-content--vertical-top",
-        "spacing": 24,
-        "gutter": "grid-padding",
-        "width": "70",
+        "padding_top": 0,
+        "padding_bottom": 20,
+        "scroll_direction": "ltr",
+        "speed": 20,
+        "pause_on_hover": true,
+        "text_font": "text-font--body",
+        "text_size": "text-size--80",
+        "horizontal_space": "regular-x-2",
         "color_scheme": "",
-        "disable_section_bottom_border": false,
-        "color_scheme_card": "",
-        "disable_border": true,
-        "remove_border_radius": true,
-        "remove_padding": true,
-        "add_border": true,
-        "hide_block_if": false
+        "disable_section_bottom_border": true,
+        "remove_padding": false
       }
     },
-    "f1fb2bfb-7a54-4a1a-b9cb-2f2576ec3631": {
-      "type": "rich-text",
+    "our_story_ACbNRY": {
+      "type": "our-story",
       "blocks": {
-        "template--21524937081121__f1fb2bfb-7a54-4a1a-b9cb-2f2576ec3631-text-1": {
-          "type": "text",
+        "timeline_eHrz3g": {
+          "type": "timeline",
           "settings": {
-            "text": "<p><strong>Share your brand story, values, or what makes your products special.</strong></p>",
-            "text_font": "text-font--body",
-            "text_size": "text-size--80",
-            "mobile_text_size": "1",
-            "text_line_height": "text-line-height--custom-small",
-            "seo_h_tag": "h2"
-          }
-        }
-      },
-      "block_order": [
-        "template--21524937081121__f1fb2bfb-7a54-4a1a-b9cb-2f2576ec3631-text-1"
-      ],
-      "settings": {
-        "heading": "",
-        "seo_h_tag": "h2",
-        "disable_section_title_border": false,
-        "image_aspect_ratio": "1",
-        "image_position": "top no-image",
-        "image_position_mobile": "above",
-        "image_crop": false,
-        "image_overlap": false,
-        "image_overlay": "rgba(0,0,0,0)",
-        "media_shape": "none",
-        "remove_media_border_radius": false,
-        "text_alignment": "horizontal-left align-content--vertical-top",
-        "spacing": 24,
-        "gutter": "grid-padding",
-        "width": "70",
-        "color_scheme": "",
-        "disable_section_bottom_border": false,
-        "color_scheme_card": "",
-        "disable_border": true,
-        "remove_border_radius": true,
-        "remove_padding": true,
-        "add_border": true,
-        "hide_block_if": false
-      }
-    },
-    "9479ba53-399e-40a8-92ba-2ade2badf080": {
-      "type": "rich-text",
-      "blocks": {
-        "template--21524937081121__9479ba53-399e-40a8-92ba-2ade2badf080-text-1": {
-          "type": "text",
-          "settings": {
-            "text": "<p>Use this section to tell customers who you are and what you stand for. Talk about how your business started, what inspires your work, and what sets your products apart. Whether it’s your commitment to quality, sustainability, innovation, or community — this is the place to make a personal connection with your audience.</p>",
-            "text_font": "text-font--body",
-            "text_size": "text-size--30",
-            "mobile_text_size": "1",
-            "text_line_height": "text-line-height--default",
-            "seo_h_tag": "span"
+            "title": "JUN",
+            "heading": "2012",
+            "subtitle": "<p>A celebration of personal style, story, and transformation. Step into the unexpected with our exclusive [Brand x Brand] partnership — where every look begins with a moment of becoming. A celebration of personal style, story, and transformation. Step into the unexpected with our exclusive [Brand x Brand] partnership — where every look begins with a moment of becoming.</p>",
+            "image": "shopify://shop_images/REPRESENT12.png"
           }
         },
-        "2a62890a-411c-42c3-a707-8519918e2430": {
-          "type": "empty",
+        "timeline_hPYKtJ": {
+          "type": "timeline",
           "settings": {
-            "height": "gutter-top--small"
+            "title": "JUN",
+            "heading": "2012",
+            "subtitle": "<p>A celebration of personal style, story, and transformation. Step into the unexpected with our exclusive [Brand x Brand] partnership — where every look begins with a moment of becoming. A celebration of personal style, story, and transformation. Step into the unexpected with our exclusive [Brand x Brand] partnership — where every look begins with a moment of becoming.</p>",
+            "image": "shopify://shop_images/REPRESENT12.png"
+          }
+        },
+        "timeline_MbEKzi": {
+          "type": "timeline",
+          "settings": {
+            "title": "JUN",
+            "heading": "2012",
+            "subtitle": "<p>A celebration of personal style, story, and transformation. Step into the unexpected with our exclusive [Brand x Brand] partnership — where every look begins with a moment of becoming. A celebration of personal style, story, and transformation. Step into the unexpected with our exclusive [Brand x Brand] partnership — where every look begins with a moment of becoming.</p>",
+            "image": "shopify://shop_images/REPRESENT12.png"
           }
         }
       },
       "block_order": [
-        "template--21524937081121__9479ba53-399e-40a8-92ba-2ade2badf080-text-1",
-        "2a62890a-411c-42c3-a707-8519918e2430"
+        "timeline_eHrz3g",
+        "timeline_hPYKtJ",
+        "timeline_MbEKzi"
       ],
+      "name": "Our Story",
       "settings": {
-        "heading": "",
-        "seo_h_tag": "h2",
-        "disable_section_title_border": false,
-        "image_aspect_ratio": "1",
-        "image_position": "top no-image",
-        "image_position_mobile": "above",
-        "image_crop": false,
-        "image_overlap": false,
-        "image_overlay": "rgba(0,0,0,0)",
-        "media_shape": "none",
-        "remove_media_border_radius": false,
-        "text_alignment": "horizontal-left align-content--vertical-top",
-        "spacing": 24,
-        "gutter": "grid-padding",
-        "width": "70",
-        "color_scheme": "",
-        "disable_section_bottom_border": false,
-        "color_scheme_card": "",
-        "disable_border": true,
-        "remove_border_radius": true,
-        "remove_padding": true,
-        "add_border": true,
-        "hide_block_if": false
+        "title": "Our Story",
+        "subtitle": "A celebration of personal style, story, and transformation. Step into the unexpected with our exclusive [Brand x Brand] partnership — where every look begins with a moment of becoming.",
+        "padding_top": 60,
+        "padding_bottom": 50
       }
     },
-    "e0db0df3-bc13-4ba7-87a4-620e5d268969": {
-      "type": "featured-collection",
+    "regular_pills_dBGbi4": {
+      "type": "regular-pills",
+      "blocks": {
+        "pill_QhrkzQ": {
+          "type": "pill",
+          "settings": {
+            "text": "Music",
+            "url": ""
+          }
+        },
+        "pill_8pWqMc": {
+          "type": "pill",
+          "settings": {
+            "text": "Skating",
+            "url": ""
+          }
+        },
+        "pill_nVn4jW": {
+          "type": "pill",
+          "settings": {
+            "text": "Community",
+            "url": ""
+          }
+        },
+        "pill_iPHQe6": {
+          "type": "pill",
+          "settings": {
+            "text": "Urban",
+            "url": ""
+          }
+        },
+        "pill_33tyUf": {
+          "type": "pill",
+          "settings": {
+            "text": "Trends",
+            "url": ""
+          }
+        },
+        "pill_3UJQLY": {
+          "type": "pill",
+          "settings": {
+            "text": "Fashion",
+            "url": ""
+          }
+        },
+        "pill_RY9ei8": {
+          "type": "pill",
+          "settings": {
+            "text": "Streetstyle",
+            "url": ""
+          }
+        },
+        "pill_PGjMLi": {
+          "type": "pill",
+          "settings": {
+            "text": "Drive",
+            "url": ""
+          }
+        }
+      },
+      "block_order": [
+        "pill_QhrkzQ",
+        "pill_8pWqMc",
+        "pill_nVn4jW",
+        "pill_iPHQe6",
+        "pill_33tyUf",
+        "pill_3UJQLY",
+        "pill_RY9ei8",
+        "pill_PGjMLi"
+      ],
+      "name": "Pills",
       "settings": {
-        "heading": "SOME OF OUR PRODUCTS",
-        "seo_h_tag": "h2",
-        "disable_section_title_border": false,
-        "collection": "",
-        "products_number": 8,
-        "style": "slider",
-        "layout_mobile": "grid-palm-2",
-        "color_scheme": "",
-        "disable_section_bottom_border": false
+        "color_scheme": "scheme1",
+        "padding_top": 70,
+        "padding_bottom": 70
+      }
+    },
+    "two_column_slider_GydPFB": {
+      "type": "two-column-slider",
+      "blocks": {
+        "user_card_RipxRE": {
+          "type": "user-card",
+          "settings": {
+            "text": "We’ve really brought our styling to the next level with APB Family",
+            "avatar_image": "shopify://shop_images/avatar-user.jpg",
+            "name": "Katherine Moss",
+            "role": "Project Manager, Layers",
+            "padding_top": 20,
+            "padding_bottom": 20
+          }
+        },
+        "gallery_image_FVPgwe": {
+          "type": "gallery-image",
+          "settings": {
+            "image": "shopify://shop_images/gallery-image-1.png"
+          }
+        },
+        "gallery_image_ptQCRn": {
+          "type": "gallery-image",
+          "settings": {
+            "image": "shopify://shop_images/gallery-2.png"
+          }
+        },
+        "gallery_image_GteYj7": {
+          "type": "gallery-image",
+          "settings": {
+            "image": "shopify://shop_images/galelry-6.png"
+          }
+        },
+        "gallery_image_jzi6bz": {
+          "type": "gallery-image",
+          "settings": {
+            "image": "shopify://shop_images/gallery-5.png"
+          }
+        },
+        "gallery_image_JFHfgr": {
+          "type": "gallery-image",
+          "settings": {
+            "image": "shopify://shop_images/gallery-4.png"
+          }
+        }
+      },
+      "block_order": [
+        "user_card_RipxRE",
+        "gallery_image_FVPgwe",
+        "gallery_image_ptQCRn",
+        "gallery_image_GteYj7",
+        "gallery_image_jzi6bz",
+        "gallery_image_JFHfgr"
+      ],
+      "name": "Two Column Slider",
+      "settings": {
+        "title": "The Work we do"
+      }
+    },
+    "media_grid_xRCNhP": {
+      "type": "media-grid",
+      "blocks": {
+        "image_Xpfx8x": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/dime4_f0b3e04a-f82d-48f8-805a-08fe8549293e.jpg",
+            "column_count": "6",
+            "row_count": 2,
+            "title": "",
+            "heading_tag": "h4",
+            "content": "",
+            "link_text": "",
+            "link_url": "",
+            "link_style": "link",
+            "text_position": "place-self-center text-center",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0
+          }
+        },
+        "image_jRQeFR": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/dime3.jpg",
+            "column_count": "6",
+            "row_count": 1,
+            "title": "",
+            "heading_tag": "h4",
+            "content": "",
+            "link_text": "",
+            "link_url": "",
+            "link_style": "link",
+            "text_position": "place-self-center text-center",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0
+          }
+        },
+        "image_TXUPGf": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/dimedesk1.jpg",
+            "column_count": "6",
+            "row_count": 1,
+            "title": "",
+            "heading_tag": "h4",
+            "content": "",
+            "link_text": "",
+            "link_url": "",
+            "link_style": "link",
+            "text_position": "place-self-center text-center",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0
+          }
+        },
+        "image_gAU49R": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/dimedesk1.jpg",
+            "column_count": "8",
+            "row_count": 1,
+            "title": "",
+            "heading_tag": "h4",
+            "content": "",
+            "link_text": "",
+            "link_url": "",
+            "link_style": "link",
+            "text_position": "place-self-center text-center",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0
+          }
+        },
+        "image_JAYNhM": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/dimedesk1.jpg",
+            "column_count": "4",
+            "row_count": 1,
+            "title": "",
+            "heading_tag": "h4",
+            "content": "",
+            "link_text": "",
+            "link_url": "",
+            "link_style": "link",
+            "text_position": "place-self-center text-center",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0
+          }
+        }
+      },
+      "block_order": [
+        "image_Xpfx8x",
+        "image_jRQeFR",
+        "image_TXUPGf",
+        "image_gAU49R",
+        "image_JAYNhM"
+      ],
+      "name": "Media Grid",
+      "settings": {
+        "section_width": "section-padded",
+        "desktop_row_height": 400,
+        "mobile_row_height": 180,
+        "padding_top": 0,
+        "padding_bottom": 60,
+        "spacing": "sm",
+        "subheading": "",
+        "title": "",
+        "content": "",
+        "text_alignment": "center"
       }
     }
   },
   "order": [
+    "vertical_slider_cLbhtP",
     "main",
-    "7f38701a-3147-4e6a-9d84-1ff1418616a8",
-    "f1fb2bfb-7a54-4a1a-b9cb-2f2576ec3631",
-    "9479ba53-399e-40a8-92ba-2ade2badf080",
-    "e0db0df3-bc13-4ba7-87a4-620e5d268969"
+    "scrolling_text_content_jm4EN4",
+    "our_story_ACbNRY",
+    "regular_pills_dBGbi4",
+    "two_column_slider_GydPFB",
+    "media_grid_xRCNhP"
   ]
 }

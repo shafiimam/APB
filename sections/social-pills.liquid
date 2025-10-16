@@ -3,22 +3,51 @@
   id="element-{{ section.id }}"
 >
   {% if settings.social_instagram %}
-    <a href="{{ settings.social_instagram }}" class="social-pill pill pill--large pill--outline"> instagram </a>
+    <a
+      href="{{ settings.social_instagram }}"
+      class="social-pill text-size--60  pill pill--large pill--outline text-font--headings"
+    >
+      instagram
+    </a>
   {% endif %}
   {% if settings.social_facebook %}
-    <a href="{{ settings.social_facebook }}" class="social-pill pill pill--large pill--outline"> facebook </a>
+    <a
+      href="{{ settings.social_facebook }}"
+      class="social-pill text-size--60 pill pill--large pill--outline text-font--headings"
+    >
+      facebook
+    </a>
   {% endif %}
   {% if settings.social_twitter %}
-    <a href="{{ settings.social_twitter }}" class="social-pill pill pill--large pill--outline"> twitter </a>
+    <a
+      href="{{ settings.social_twitter }}"
+      class="social-pill text-size--60 pill pill--large pill--outline text-font--headings"
+    >
+      twitter
+    </a>
   {% endif %}
   {% if settings.social_discord %}
-    <a href="{{ settings.social_discord }}" class="social-pill pill pill--large pill--outline">discord </a>
+    <a
+      href="{{ settings.social_discord }}"
+      class="social-pill text-size--60 pill pill--large pill--outline text-font--headings"
+      >discord
+    </a>
   {% endif %}
   {% if settings.social_tiktok %}
-    <a href="{{ settings.social_tiktok }}" class="social-pill pill pill--large pill--outline"> tiktok </a>
+    <a
+      href="{{ settings.social_tiktok }}"
+      class="social-pill text-size--60 pill pill--large pill--outline text-font--headings"
+    >
+      tiktok
+    </a>
   {% endif %}
   {% if settings.social_youtube %}
-    <a href="{{ settings.social_youtube }}" class="social-pill pill pill--large pill--outline"> youtube </a>
+    <a
+      href="{{ settings.social_youtube }}"
+      class="social-pill text-size--60 pill pill--large pill--outline text-font--headings"
+    >
+      youtube
+    </a>
   {% endif %}
   {%- render 'color-scheme',
     color_scheme: section.settings.color_scheme,
@@ -38,8 +67,6 @@
 
   .social-pill {
     color: #eaecf0;
-    font-family: Oswald;
-    font-size: 40px;
     font-style: normal;
     font-weight: 300;
     line-height: normal;
@@ -52,7 +79,6 @@
     }
     .social-pill {
       padding: 7px 35px;
-      font-size: 24px;
     }
   }
 </style>

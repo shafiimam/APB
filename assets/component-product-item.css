@@ -124,6 +124,8 @@ div + .equalize-white-space {
 
 .product-item__price {
   margin-top: 0.125rem;
+  color: #767676;
+  font-family: var(--font-stack-headings);
 }
 .product-item__price span {
   width: auto;
@@ -149,10 +151,12 @@ div + .equalize-white-space {
 .product-item__text {
   display: flex;
   flex-direction: row;
+  flex-wrap: wrap;
   justify-content: space-between;
   align-items: center;
   position: relative;
   transition: color 175ms linear;
+  row-gap: 4px;
 }
 .product-item__text.gutter--product.gutter-top--regular {
   padding: var(--gutter-regular);

@@ -623,6 +623,7 @@ search-form {
 }
 .site-nav.style--classic nav > ul > li > .menu-link {
   font-weight: var(--font-weight-menu);
+  font-family: var(--font-stack-headings);
 }
 .site-nav.style--classic nav > ul > li > .menu-link .text-animation--underline {
   padding-bottom: 2px;
