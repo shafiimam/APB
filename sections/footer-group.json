@@ -11,27 +11,51 @@
   "type": "footer",
   "name": "t:sections.refactor_words.labels.footer_group",
   "sections": {
+    "newsletter_fpTmNg": {
+      "type": "newsletter",
+      "name": "t:sections.newsletter.name",
+      "settings": {
+        "title": "Hey you! Join us now!",
+        "text": "<p>Be the first to know about new collections and exclusive offers.</p>",
+        "is_centered": false,
+        "color_scheme": "scheme5",
+        "disable_section_bottom_border": false,
+        "seo_h_tag": "h3"
+      }
+    },
+    "social_pills_V4TRhk": {
+      "type": "social-pills",
+      "name": "Social Pills",
+      "settings": {
+        "color_scheme": "scheme5"
+      }
+    },
     "footer": {
       "type": "footer",
       "blocks": {
-        "text_fywi8C": {
-          "type": "text",
+        "image_6TDzbY": {
+          "type": "image",
           "settings": {
-            "title": "Contact information",
-            "content": "<p>Write a short statement about your brand.</p>",
-            "size": "text-size--30"
+            "content": "Initiate to honor and challenge traditional perceptions of rainwear.",
+            "image": "shopify://shop_images/LOOP_LOGO_WHITE.png",
+            "media_shape": "none",
+            "link": "",
+            "link_new_window": false
           }
         },
-        "menu": {
+        "menu_eNRKek": {
           "type": "menu",
           "settings": {
-            "title": "Quick Links",
-            "menu": "footer-menu",
+            "title1": "Information",
+            "menu1": "footer-menu-weberous-copy",
+            "title2": "Customer Care",
+            "menu2": "footer-menu-weberous-copy-1",
             "link_new_window": false
           }
         },
         "social_icons": {
           "type": "social_icons",
+          "disabled": true,
           "settings": {
             "title": "Follow us on social media",
             "hide_icons": true,
@@ -47,16 +71,16 @@
         }
       },
       "block_order": [
-        "text_fywi8C",
-        "menu",
+        "image_6TDzbY",
+        "menu_eNRKek",
         "social_icons",
         "payment"
       ],
       "settings": {
-        "layout": "grid-4 grid-portable-2 grid-lap-1",
+        "layout": "grid-3 grid-lap-1",
         "title_text_font": "text-font--body",
         "title_text_size": "text-size--18",
-        "color_scheme": "scheme3",
+        "color_scheme": "scheme5",
         "disable_section_bottom_border": false,
         "disable_border": false,
         "seo_h_tag": "h2"
@@ -71,6 +95,8 @@
     }
   },
   "order": [
+    "newsletter_fpTmNg",
+    "social_pills_V4TRhk",
     "footer",
     "footer-bar"
   ]

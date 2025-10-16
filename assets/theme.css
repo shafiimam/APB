@@ -531,7 +531,7 @@ body {
 }
 @media screen and (max-width: 767px) {
   .text-size--80 {
-    font-size: calc(35px * var(--font-mobile-corrector) / 18 * var(--base-body-size) + 0px) !important;
+    font-size: calc(35px * var(--font-mobile-corrector) / 18 * var(--base-body-size) + 0px);
   }
 }
 @media screen and (max-width: 1023px) {
@@ -711,12 +711,12 @@ body {
 }
 @media screen and (max-width: 767px) {
   .text-font--headings.text-size--80 {
-    font-size: calc(35px * var(--font-mobile-corrector) / 80 * var(--base-headings-size) + 0px) !important;
+    font-size: calc(35px * var(--font-mobile-corrector) / 80 * var(--base-headings-size) + 0px);
   }
 }
 @media screen and (max-width: 1023px) {
   .text-font--headings.text-size--80 {
-    font-size: calc(40px * var(--font-mobile-corrector) / 80 * var(--base-headings-size) + 0px);
+    font-size: calc(40px * var(--font-mobile-corrector) / 63 * var(--base-headings-size) + 0px);
   }
 }
 @media screen and (min-width: 1024px) and (max-width: 1280px) {
@@ -2094,7 +2094,7 @@ html[dir=ltr] .align-content--absolute {
   --col-slider-difference: 50px;
   --mobile-text-size-small: .75;
   --mobile-text-size-medium: .9;
-  --mobile-text-size-large: 1.745;
+  --mobile-text-size-large: 1.2;
   --font-mobile-corrector: 1;
 }
 

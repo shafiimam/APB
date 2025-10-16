@@ -28,12 +28,13 @@
     "color_background_body": "#ffffff",
     "color_scheme_drawers": "scheme1",
     "headings_font": "oswald_n4",
-    "headings_size": 60,
+    "headings_size": 42,
     "headings_line": 1.2,
     "headings_spacing": 0,
     "body_font": "sans_serif_n4",
     "body_size": 16,
     "body_line": 1,
+    "body_spacing": 1,
     "section_titles_font": "text-font--headings",
     "section_titles_size": "text-size--80",
     "section_titles_mobile_size": "var(--mobile-text-size-large)",
@@ -52,6 +53,7 @@
     "product_card_aspect_ratio_fit_background": "rgba(0,0,0,0)",
     "product_card_hover": "zoom-in",
     "product_card_show_secondary_image": false,
+    "product_card_text_size": "30",
     "product_card_text_transform": false,
     "product_card_extra_caption_size": "text-size--14",
     "product_card_disable_border": false,
@@ -80,10 +82,11 @@
     "theme_preset": "Borders",
     "enable_slider_hint": true,
     "social_behance": "",
-    "social_discord": "#",
+    "social_discord": "https://discord.com/invite/VhQtSRZDRf",
     "social_email": "#",
-    "social_facebook": "#",
-    "social_instagram": "#",
+    "social_facebook": "https://www.facebook.com/theapbstore/",
+    "social_instagram": "https://www.instagram.com/apbstore/?hl=en",
+    "social_twitter": "https://x.com/apbstore?lang=en",
     "product_card_remove_border_radius": false,
     "product_card_custom_padding": 20,
     "cart_upsell_heading": "PROMOTION",
@@ -146,7 +149,7 @@
           "borders": "#414141",
           "text": "#ffffff",
           "accent": "#02b9ec",
-          "accent_foreground": "#e4e4e4"
+          "accent_foreground": "#323232"
         }
       },
       "scheme4": {
@@ -160,11 +163,11 @@
       },
       "scheme5": {
         "settings": {
-          "background": "#fff55b",
-          "borders": "#000000",
-          "text": "#151515",
-          "accent": "#e4e4e4",
-          "accent_foreground": "#151515"
+          "background": "#151515",
+          "borders": "#343434",
+          "text": "#ffffff",
+          "accent": "#02b9ec",
+          "accent_foreground": "#ffffff"
         }
       }
     }

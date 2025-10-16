@@ -68,7 +68,7 @@
         "gutter": "large",
         "title_text_font": "text-font--headings",
         "title_text_size": "text-size--100",
-        "title_mobile_size": "var(--mobile-text-size-large)",
+        "title_mobile_size": "var(--mobile-text-size-medium)",
         "title_text_line_height": "text-line-height--custom-large",
         "subtitle_text_font": "text-font--body",
         "subtitle_text_size": "text-size--16",
@@ -107,14 +107,14 @@
         "image_cUByX9"
       ],
       "settings": {
-        "padding_top": 20,
-        "padding_bottom": 20,
+        "padding_top": 27,
+        "padding_bottom": 27,
         "scroll_direction": "ltr",
         "speed": 110,
         "pause_on_hover": true,
         "text_font": "text-font--headings",
-        "text_size": "text-size--30",
-        "horizontal_space": "large-x-2",
+        "text_size": "text-size--60",
+        "horizontal_space": "regular-x-2",
         "color_scheme": "scheme2",
         "disable_section_bottom_border": true,
         "remove_padding": false
@@ -125,7 +125,7 @@
       "name": "Grid Highlight",
       "settings": {
         "padding_top": 90,
-        "padding_bottom": 90,
+        "padding_bottom": 100,
         "image_1": "shopify://shop_images/REPRESENT_FINAL_MOB.png",
         "image_2": "shopify://shop_images/NB_740_20.pg.jpg",
         "data_preference": "article",
@@ -144,13 +144,13 @@
       "type": "featured-collection",
       "settings": {
         "heading": "Represent",
-        "seo_h_tag": "h1",
+        "seo_h_tag": "h2",
         "disable_section_title_border": true,
         "collection": "represent",
         "collection_1": "",
         "collection_2": "",
         "collection_3": "",
-        "products_number": 12,
+        "products_number": 4,
         "style": "slider",
         "layout": "three-columns",
         "layout_mobile": "grid-palm-1",
@@ -159,46 +159,40 @@
         "disable_border": true,
         "hide_view_all": false,
         "hide_slider_nav": false,
-        "hide_footer": false
+        "hide_footer": true
       }
     },
-    "rich_text_RnHtpg": {
+    "rich_text_8MzY9X": {
       "type": "rich-text",
       "blocks": {
-        "text_GmX4wA": {
+        "text_JUeCXH": {
           "type": "text",
           "settings": {
-            "text": "<p>We don’t just sell — we tell stories </p>",
+            "text": "<p><strong>We don’t just sell — we tell stories </strong></p>",
             "text_font": "text-font--headings",
-            "text_size": "text-size--60",
+            "text_size": "text-size--80",
             "mobile_text_size": "var(--mobile-text-size-large)",
             "text_line_height": "text-line-height--default",
             "seo_h_tag": "h1"
           }
         },
-        "empty_3HBhra": {
-          "type": "empty",
-          "settings": {
-            "height": ""
-          }
-        },
-        "text_rz9tKx": {
+        "text_Mkw4GV": {
           "type": "text",
           "settings": {
             "text": "<p>Lorem ipsum dolor sit amet consectetur. Ut arcu leo massa varius neque molestie non fringilla. Blandit et ornare integer tortor ac a id. Porta venenatis eleifend adipiscing et turpis in eu feugiat ultrices. Eget id velit nulla sit sed. Dolor ultricies id malesuada tellus cursus nisi etiam. Enim magna pulvinar egestas elementum sed a eget at ut. Elit vel lectus consectetur accumsan tincidunt neque molestie eget faucibus. Accumsan urna donec odio ipsum amet nunc sodales. Curabitur duis posuere morbi adipiscing. Purus quis sagittis in pretium ut turpis. Proin viverra gravida egestas lectus scelerisque eu quisque. Cursus magna ac nulla elit. Mi proin donec scelerisque enim eget eros lacus. Egestas bibendum enim molestie vulputate elementum. Vulputate id nisi neque integer. In aliquam interdum sed ornare eu. Nunc duis morbi faucibus eget.</p>",
             "text_font": "text-font--body",
             "text_size": "text-size--20",
             "mobile_text_size": "1",
-            "text_line_height": "text-line-height--default",
+            "text_line_height": "text-line-height--custom-large",
             "seo_h_tag": "span"
           }
         }
       },
       "block_order": [
-        "text_GmX4wA",
-        "empty_3HBhra",
-        "text_rz9tKx"
+        "text_JUeCXH",
+        "text_Mkw4GV"
       ],
+      "custom_css": [],
       "name": "t:sections.rich-text.name",
       "settings": {
         "heading": "",
@@ -218,6 +212,138 @@
         "width": "100",
         "color_scheme": "",
         "disable_section_bottom_border": false,
+        "color_scheme_card": "scheme3",
+        "disable_border": true,
+        "remove_border_radius": true,
+        "remove_padding": false,
+        "add_border": false,
+        "hide_block_if": false
+      }
+    },
+    "featured_articles_LzdT39": {
+      "type": "featured-articles",
+      "blocks": {
+        "article_q7RDpN": {
+          "type": "article",
+          "settings": {
+            "article": "news/apbmusic-eastside-brotha",
+            "title": "Article Name",
+            "description": "Office ipsum you must be muted. Manage pubs winning third stand.",
+            "url": "",
+            "custom_url": "",
+            "tags": "urban,trend,outfit"
+          }
+        },
+        "article_W9MgQa": {
+          "type": "article",
+          "settings": {
+            "article": "news/campus-style",
+            "title": "Article Name",
+            "description": "Office ipsum you must be muted. Manage pubs winning third stand.",
+            "url": "",
+            "custom_url": "",
+            "tags": "urban,trend,outfit"
+          }
+        },
+        "article_eh4zJE": {
+          "type": "article",
+          "settings": {
+            "article": "news/introducing-circulate",
+            "title": "Article Name",
+            "description": "Office ipsum you must be muted. Manage pubs winning third stand.",
+            "url": "",
+            "custom_url": "",
+            "tags": "urban,trend,outfit"
+          }
+        }
+      },
+      "block_order": [
+        "article_q7RDpN",
+        "article_W9MgQa",
+        "article_eh4zJE"
+      ],
+      "name": "Featured Articles",
+      "settings": {
+        "padding_top": 0,
+        "padding_bottom": 20,
+        "main_image": "shopify://shop_images/dime3.jpg"
+      }
+    },
+    "featured_events_TPia4E": {
+      "type": "featured-events",
+      "name": "Featured Events",
+      "settings": {
+        "title": "Featured Events",
+        "blog": "events",
+        "show_search": true,
+        "show_filter": true,
+        "button_label": "view details"
+      }
+    },
+    "rich_text_RnHtpg": {
+      "type": "rich-text",
+      "blocks": {
+        "text_GmX4wA": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>Styled Without Imitation</strong></p>",
+            "text_font": "text-font--headings",
+            "text_size": "text-size--80",
+            "mobile_text_size": "var(--mobile-text-size-large)",
+            "text_line_height": "text-line-height--default",
+            "seo_h_tag": "h1"
+          }
+        },
+        "text_rz9tKx": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Confidence can’t be copied. See how our community reinterprets the collection in their own words, movements, and style. Real people, real fits, real energy.</p>",
+            "text_font": "text-font--body",
+            "text_size": "text-size--20",
+            "mobile_text_size": "1",
+            "text_line_height": "text-line-height--default",
+            "seo_h_tag": "span"
+          }
+        },
+        "button_eeL8gN": {
+          "type": "button",
+          "settings": {
+            "button_label": "Tag Us or Submit Your Look",
+            "link": "",
+            "target": false,
+            "button_style": "solid",
+            "button_size": "button--regular",
+            "button_hover": ""
+          }
+        }
+      },
+      "block_order": [
+        "text_GmX4wA",
+        "text_rz9tKx",
+        "button_eeL8gN"
+      ],
+      "custom_css": [
+        ".rich-text__text {padding-top: 42px;}"
+      ],
+      "name": "t:sections.rich-text.name",
+      "settings": {
+        "heading": "",
+        "seo_h_tag": "h2",
+        "disable_section_title_border": false,
+        "image_aspect_ratio": "1",
+        "image_position": "top no-image",
+        "image_position_mobile": "hide",
+        "image_crop": false,
+        "image_overlap": false,
+        "image_overlay": "rgba(0,0,0,0)",
+        "media_shape": "none",
+        "remove_media_border_radius": true,
+        "text_alignment": "horizontal-center align-content--vertical-top",
+        "spacing": 24,
+        "gutter": "large",
+        "width": "50",
+        "color_scheme": "",
+        "disable_section_bottom_border": false,
         "color_scheme_card": "",
         "disable_border": true,
         "remove_border_radius": true,
@@ -226,30 +352,66 @@
         "hide_block_if": false
       }
     },
-    "blog_posts_AUtGB3": {
-      "type": "blog-posts",
-      "name": "t:sections.blog-posts.presets.name",
+    "floating_testimonials_rHJX4d": {
+      "type": "floating-testimonials",
+      "blocks": {
+        "testimonial_jhwf4f": {
+          "type": "testimonial",
+          "settings": {
+            "image": "shopify://shop_images/apb-website-image-2.png",
+            "avatar": "shopify://shop_images/avatar-user.jpg",
+            "name": "Jessica Smith",
+            "content": "04/10/2025"
+          }
+        },
+        "testimonial_QH9HQx": {
+          "type": "testimonial",
+          "settings": {
+            "image": "shopify://shop_images/apb-website-image-1.png",
+            "avatar": "shopify://shop_images/avatar-user.jpg",
+            "name": "Jessica Smith",
+            "content": "04/10/2025"
+          }
+        },
+        "testimonial_xdYTbE": {
+          "type": "testimonial",
+          "settings": {
+            "image": "shopify://shop_images/dime4_f0b3e04a-f82d-48f8-805a-08fe8549293e.jpg",
+            "avatar": "shopify://shop_images/avatar-user.jpg",
+            "name": "Jessica Smith",
+            "content": "04/10/2025"
+          }
+        },
+        "testimonial_VARxVp": {
+          "type": "testimonial",
+          "settings": {
+            "image": "shopify://shop_images/dimemob2_03a06ba8-0f89-4485-bf87-a98828737114.jpg",
+            "avatar": "shopify://shop_images/avatar-user.jpg",
+            "name": "Jessica Smith",
+            "content": "04/10/2025"
+          }
+        },
+        "testimonial_K6iYQF": {
+          "type": "testimonial",
+          "settings": {
+            "image": "shopify://shop_images/apb-website-image-3.png",
+            "avatar": "shopify://shop_images/avatar-user.jpg",
+            "name": "Jessica Smith",
+            "content": "04/10/2025"
+          }
+        }
+      },
+      "block_order": [
+        "testimonial_jhwf4f",
+        "testimonial_QH9HQx",
+        "testimonial_xdYTbE",
+        "testimonial_VARxVp",
+        "testimonial_K6iYQF"
+      ],
+      "name": "Floating Testimonials",
       "settings": {
-        "heading": "Blog posts",
-        "seo_h_tag": "h2",
-        "disable_section_title_border": false,
-        "blog": "news",
-        "post_limit": 4,
-        "show_view_all": true,
-        "blog_show_image": true,
-        "media_shape": "9999px 9999px 9999px 9999px",
-        "style": "grid",
-        "show_tags": true,
-        "show_date": true,
-        "show_comments": false,
-        "show_author": false,
-        "show_excerpt": false,
-        "cta_label": "",
-        "cta_url": "",
-        "cta_target": false,
-        "color_scheme": "",
-        "disable_section_bottom_border": false,
-        "disable_border": false
+        "padding_top": 0,
+        "padding_bottom": 20
       }
     }
   },
@@ -258,7 +420,10 @@
     "924a697c-ea5b-4baa-a03f-488e2b8692e2",
     "article_highlight_Y8YA4V",
     "ee5e2bca-9f41-4af0-b0fb-e0bb5733e72a",
+    "rich_text_8MzY9X",
+    "featured_articles_LzdT39",
+    "featured_events_TPia4E",
     "rich_text_RnHtpg",
-    "blog_posts_AUtGB3"
+    "floating_testimonials_rHJX4d"
   ]
 }

@@ -141,6 +141,7 @@
   display: flex;
   width: 100%;
   justify-content: space-around;
+  gap: 40px;
 }
 .footer-menu-container {
   height: 100%;
@@ -187,4 +188,17 @@ svg.payment-icon {
 }
 .footer-item.card:first-child{
   padding-block-start: 50px;
+}
+.rich-text__text .text-font--body{
+  opacity: 0.6;
+}
+@media screen and (max-width: 768px) {
+  .footer-item{
+    padding-inline: 16px;
+  }
+}
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+  .footer-item{
+    padding-inline: 20px;
+  }
 }

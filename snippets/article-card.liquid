@@ -3,7 +3,7 @@
 
   if selected_article != blank
     assign article_title = selected_article.title
-    assign article_description = selected_article.excerpt | default: selected_article.content | truncatewords: 10, '...'
+    assign article_description = selected_article.excerpt | default: selected_article.content | truncatewords: 20, '...' | strip_html
     assign article_image = selected_article.image
     assign article_url = selected_article.url
   else

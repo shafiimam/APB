@@ -3,6 +3,7 @@
   justify-content: space-between;
   align-items: center;
   flex-wrap: wrap;
+  --font-mobile-corrector: var(--mobile-text-size-large);
 }
 .featured-events_header-search-filter {
   display: flex;
@@ -236,7 +237,7 @@ p.event-day {
   background-color: #f8f8f8;
 }
 
-.filter-dropdown-item span { 
+.filter-dropdown-item span {
   color: #333;
   font-size: 16px;
 }
