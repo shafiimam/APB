@@ -90,6 +90,7 @@ html[dir=ltr] .product-variant__container--radio--nowrap .product-variant__item-
   width: max-content;
   min-width: 2.5rem;
   cursor: pointer;
+  font-size: 14px;
 }
 .product-variant__item--radio input {
   position: absolute;
@@ -120,8 +121,9 @@ html[dir=ltr] .product-variant__item--radio input {
   cursor: default;
 }
 .product-variant__item--radio input:checked + label {
-  border-color: var(--color-scheme-text) !important;
-  box-shadow: 0 0 0px 1px var(--color-scheme-text);
+  border-color: var(--color-scheme-accent) !important;
+  box-shadow: 0 0 0px 1px var(--color-scheme-accent);
+  color: var(--color-scheme-accent)
 }
 .no-touchevents .product-variant__item--radio input:hover:not([disabled]) + label {
   border-color: var(--color-borders-forms-secondary);

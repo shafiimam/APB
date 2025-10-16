@@ -1,105 +1,109 @@
 {%- if settings.show_breadcrumb -%}
-  <nav class="breadcrumb breadcrumb-nav text-size--14 element--has-section-borders" role="navigation" aria-label="breadcrumbs">
-    <span class="breadcrumb__link"
-      ><a href="{{ routes.root_url }}"
-        ><span class="text-animation--underline text-animation--underline-small">
-          {{- 'general.breadcrumb.homepage' | t -}}
-        </span></a
-      ></span
-    >
+  <nav
+    class="breadcrumb breadcrumb-nav text-size--14 element--has-section-borders"
+    role="navigation"
+    aria-label="breadcrumbs"
+  >
+    {% if template.name == 'product' %}
+      {%- render 'product-breadcrumb', product: product, collection: collection -%}
+    {% else %}
+      <span class="breadcrumb__link"
+        ><a href="{{ routes.root_url }}"
+          ><span class="text-animation--underline text-animation--underline-small"> Home </span></a
+        ></span
+      >
 
-    {%- if template.name == 'search' -%}
-      <span class="breadcrumb__separator">/</span>
-      <span class="breadcrumb__current">{{ 'general.breadcrumb.search' | t: terms: search.terms }}</span>
-
-    {%- else -%}
-      <span class="breadcrumb__separator">/</span>
-      {%- if template.name == 'list-collections' -%}
-        <span class="breadcrumb__current">{{ 'general.breadcrumb.collections' | t }}</span>
-      {%- elsif collection -%}
-        <span class="breadcrumb__link"
-          ><a href="{{ routes.collections_url }}"
-            ><span class="text-animation--underline text-animation--underline-small">
-              {{- 'general.breadcrumb.collections' | t -}}
-            </span></a
-          ></span
-        >
-      {%- endif -%}
-
-      {%- if collection -%}
+      {%- if template.name == 'search' -%}
         <span class="breadcrumb__separator">/</span>
-        {%- if template.name == 'collection' -%}
-          <span class="breadcrumb__current">{{ collection.title | escape }}</span>
-        {%- else -%}
+        <span class="breadcrumb__current">Search: {{ search.terms }}</span>
+
+      {%- else -%}
+        <span class="breadcrumb__separator">/</span>
+        {%- if template.name == 'list-collections' -%}
+          <span class="breadcrumb__current">Collections</span>
+        {%- elsif collection -%}
           <span class="breadcrumb__link"
-            ><a href="{{ collection.url }}"
-              ><span class="text-animation--underline text-animation--underline-small">
-                {{- collection.title | escape -}}
-              </span></a
+            ><a href="{{ routes.collections_url }}"
+              ><span class="text-animation--underline text-animation--underline-small"> Collections </span></a
             ></span
           >
         {%- endif -%}
 
-      {%- elsif article -%}
-        <span class="breadcrumb__link"
-          ><a href="{{ blog.url }}">
-            <span class="text-animation--underline text-animation--underline-small">{{ blog.title | escape }}</span></a
-          ></span
-        >
-        <span class="breadcrumb__separator">/</span>
-        <span class="breadcrumb__current">{{ article.title | escape }}</span>
+        {%- if collection -%}
+          <span class="breadcrumb__separator">/</span>
+          {%- if template.name == 'collection' -%}
+            <span class="breadcrumb__current">{{ collection.title | escape }}</span>
+          {%- else -%}
+            <span class="breadcrumb__link"
+              ><a href="{{ collection.url }}"
+                ><span class="text-animation--underline text-animation--underline-small">
+                  {{- collection.title | escape -}}
+                </span></a
+              ></span
+            >
+          {%- endif -%}
 
-      {%- elsif blog -%}
-        <span class="breadcrumb__current">{{ blog.title | escape }}</span>
-
-      {%- elsif template contains 'customers' -%}
-        {%- if template.name == 'address' or template.name == 'order' -%}
+        {%- elsif article -%}
           <span class="breadcrumb__link"
-            ><a href="{{ routes.account_url }}"
-              ><span class="text-animation--underline text-animation--underline-small">
-                {{- 'general.breadcrumb.account.title' | t -}}
+            ><a href="{{ blog.url }}">
+              <span class="text-animation--underline text-animation--underline-small">
+                {{- blog.title | escape -}}
               </span></a
             ></span
           >
           <span class="breadcrumb__separator">/</span>
-          <span class="breadcrumb__current">
-            {%- if template.name == 'addresses' -%}
-              {{ 'general.breadcrumb.account.addresses' | t }}
-            {%- elsif template.name == 'order' -%}
-              {{ 'general.breadcrumb.account.orders' | t }}
-            {%- endif -%}
-          </span>
+          <span class="breadcrumb__current">{{ article.title | escape }}</span>
+
+        {%- elsif blog -%}
+          <span class="breadcrumb__current">{{ blog.title | escape }}</span>
+
+        {%- elsif template contains 'customers' -%}
+          {%- if template.name == 'address' or template.name == 'order' -%}
+            <span class="breadcrumb__link"
+              ><a href="{{ routes.account_url }}"
+                ><span class="text-animation--underline text-animation--underline-small"> Account </span></a
+              ></span
+            >
+            <span class="breadcrumb__separator">/</span>
+            <span class="breadcrumb__current">
+              {%- if template.name == 'addresses' -%}
+                Addresses
+              {%- elsif template.name == 'order' -%}
+                Orders
+              {%- endif -%}
+            </span>
+          {%- else -%}
+            <span class="breadcrumb__current">Account</span>
+          {%- endif -%}
+
+        {%- elsif template.name == 'cart' -%}
+          <span class="breadcrumb__current">Cart</span>
+
+        {%- elsif template.name == '404' -%}
+          <span class="breadcrumb__current">404</span>
+
         {%- else -%}
-          <span class="breadcrumb__current">{{ 'general.breadcrumb.account.title' | t }}</span>
+          <span class="breadcrumb__current">{{ page.title | escape }}</span>
         {%- endif -%}
 
-      {%- elsif template.name == 'cart' -%}
-        <span class="breadcrumb__current">{{ 'general.breadcrumb.cart' | t }}</span>
-
-      {%- elsif template.name == '404' -%}
-        <span class="breadcrumb__current">{{ 'general.breadcrumb.404' | t }}</span>
-
-      {%- else -%}
-        <span class="breadcrumb__current">{{ page.title | escape }}</span>
+        {%- if product -%}
+          <span class="breadcrumb__separator">/</span>
+          <span class="breadcrumb__current">{{ product.title | escape }}</span>
+        {%- endif -%}
       {%- endif -%}
-
-      {%- if product -%}
-        <span class="breadcrumb__separator">/</span>
-        <span class="breadcrumb__current">{{ product.title | escape }}</span>
-      {%- endif -%}
-    {%- endif -%}
+    {% endif %}
   </nav>
 {%- endif -%}
 
 <style>
-.breadcrumb-nav{
-    --border-width-grid : 1px;
+  .breadcrumb-nav {
+    --border-width-grid: 1px;
     padding-inline: var(--section-padding);
     padding-block: 20px;
-}
-.breadcrumb-nav.element--has-section-borders::before{
+  }
+  .breadcrumb-nav.element--has-section-borders::before {
     bottom: 0 !important;
-}
+  }
 </style>
 {% schema %}
 {

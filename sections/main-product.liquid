@@ -6,7 +6,7 @@
   if section.settings.gallery_desktop_width contains 'one-half'
     if section.settings.gallery_layout contains 'one-col'
       assign gallery_class = 'grid-1'
-      assign parent_class = 'grid-2 grid-lap-1'
+      assign parent_class = 'grid-3 grid-lap-1'
     else
       assign parent_class = 'grid-4 grid-lap-1'
       assign child_class = 'grid-offset-2 grid-offset-lap-1'
@@ -34,10 +34,10 @@
 -%}
 
 {%- assign video_script = false -%}
-
 <product-page
   id="product-{{ section.id }}"
   class="
+    section-padded
     grid grid--layout {{ parent_class }} grid--no-stretch main-product
     {% if section.settings.remove_border_vertical %} product-page--no-vertical-border {% endif %}
     product-component--default-to-first-variant-{{ default_to_first_variant }}
@@ -47,12 +47,188 @@
   data-availability="{{ product.available }}"
   data-js-product-component
 >
-  <div class="product-mobile-breadcrumb hide lap-show gutter--grid-padding" style="padding-bottom:0">
-    {%- render 'product-breadcrumb', product: product, collection: collection -%}
-  </div>
-
   {%- assign current_variant = product.selected_or_first_available_variant -%}
+  <div
+    class="
+      product-text {{ text_class }} element--is-sticky remove-empty-space
+      {% if section.settings.remove_border_blocks %} product-text--no-blocks-border {% endif %}
+    "
+  >
+    {%- assign product_form_id = 'product-form-' | append: section.id -%}
 
+    {%- for block in section.blocks -%}
+      {%- case block.type -%}
+        {%- when 'vendor' -%}
+          <span
+            class="product__subtitle"
+            {{ block.shopify_attributes }}
+          >
+            <a href="{{ product.vendor | url_for_vendor }}">
+              <span class="text-animation--underline text-animation--underline-small"
+                ><span>{{ product.vendor | escape }}</span></span
+              >
+            </a>
+          </span>
+
+        {%- when 'title' -%}
+          <h1
+            class="product__title text-weight--bold {{ block.settings.text_font }} {{ block.settings.text_size }}"
+            {{ block.shopify_attributes }}
+          >
+            {{ product.title | escape }}
+          </h1>
+
+          {%- if block.settings.mobile_text_size != '1' -%}
+            <style type="text/css" style="display:none!important">
+              @media screen and (max-width: 767px) {
+                #shopify-section-{{ section.id }} .product__title {
+                  --font-mobile-corrector: {{ block.settings.mobile_text_size }};
+                }
+              }
+            </style>
+          {%- endif -%}
+
+        {%- when 'price' -%}
+          <div class="text-size--30" {{ block.shopify_attributes }} data-update-block="price-compact">
+            <span class="show-block-if-variant-selected">
+              {%- render 'product-price', variant: current_variant, target: current_variant, id: section.id -%}
+            </span>
+            {%- unless default_to_first_variant -%}
+              <span class="show-block-if-variant-not-selected-yet">
+                {%- render 'product-price',
+                  variant: current_variant,
+                  target: product,
+                  product_price_varies: product.price_varies,
+                  id: section.id
+                -%}
+              </span>
+            {%- endunless -%}
+          </div>
+
+        {%- when 'sku_barcode' -%}
+          <div
+            class="product__sku-barcode show-block-if-variant-selected"
+            {{ block.shopify_attributes }}
+            data-update-block="sku-barcode"
+          >
+            <span class="product__sku" data-js-product-sku>
+              {%- if current_variant.sku != blank -%}
+                {{ 'products.page.sku' | t -}}
+                {{- current_variant.sku | escape }}
+              {%- endif -%}
+            </span>
+            <span class="product__barcode" data-js-product-barcode>
+              {%- if current_variant.barcode != blank -%}
+                {{ 'products.page.barcode' | t -}}
+                {{- current_variant.barcode | escape }}
+              {%- endif -%}
+            </span>
+          </div>
+
+        {%- when 'description' -%}
+          {%- unless product.description == blank -%}
+            <div
+              class="product__description-holder"
+              {{ block.shopify_attributes }}
+            >
+              {%- if block.settings.product_description_truncated != 'full' -%}
+                <show-more
+                  class="show-more"
+                  id="show-more-{{ section.id }}"
+                  data-lines="{{ block.settings.product_description_truncated }}"
+                >
+                  <script>
+                    const showMore_{{ section.index }} = document.getElementById('show-more-{{ section.id }}');
+                    showMore_{{ section.index }}.setAttribute('style', `--height:${parseInt(window.getComputedStyle(showMore_{{ section.index }}).getPropertyValue('line-height')) * {{ block.settings.product_description_truncated }}}px`);
+                  </script>
+                  <div class="show-more__panel" data-js-show-more-panel>
+              {%- endif -%}
+
+              <div
+                class="
+                  product__description
+                  {{ block.settings.text_size }} {{ block.settings.text_font }} {{ block.settings.text_line_height }}
+                  rte remove-empty-space
+                "
+              >
+                {{ product.description }}
+              </div>
+
+              {%- if block.settings.product_description_truncated != 'full' -%}
+                </div>
+                <button
+                  class="button button--small button--outline--hover-accent show-more__button"
+                  data-js-show-more-toggle
+                >
+                  <span class="button__text">{{ 'general.accessibility_labels.show_more' | t }}</span>
+                </button>
+                </show-more>
+                <script src="{{ 'component-show-more.js' | asset_url }}" defer></script>
+              {%- endif -%}
+            </div>
+          {%- endunless -%}
+      {%- endcase -%}
+    {%- endfor -%}
+    {%- if section.settings.show_thumbnails and product.media.size > 1 -%}
+      <div class="product-gallery__navigation">
+        <div
+          class="product-gallery__thumbnails {% if section.settings.gallery_style contains 'scroll' %} hide portable-show {% endif %}"
+          aria-hidden="true"
+        >
+          <div class="product-gallery__thumbnails-holder">
+            {%- for media in product.media -%}
+              <button
+                class="thumbnail"
+                data-index="{{ forloop.index0 }}"
+                {% if section.settings.show_thumbnails %}
+                  tabindex="0"
+                {% endif %}
+              >
+                {%- render 'lazy-image-small',
+                  fit: settings.product_card_aspect_ratio_fit,
+                  image: media.preview_image,
+                  aspect_ratio: section.settings.gallery_aspect_ratio,
+                  class: 'thumbnail__image'
+                -%}
+                {%- if media.media_type == 'video' or media.media_type == 'external_video' -%}
+                  <span class="thumbnail__badge">{%- render 'theme-symbols', icon: 'badge-video-thumbnail' -%}</span>
+                {%- elsif media.media_type == 'model' -%}
+                  <span class="thumbnail__badge">{%- render 'theme-symbols', icon: 'badge-model-thumbnail' -%}</span>
+                {%- endif -%}
+              </button>
+            {%- endfor -%}
+          </div>
+        </div>
+      </div>
+
+    {%- elsif product.media.size > 1 -%}
+      <div
+        class="
+          product-gallery__navigation
+          {% unless section.settings.gallery_layout contains 'slider' %} hide lap-show {% endunless %}
+        "
+      >
+        <css-slider-navigation
+          data-slider-id="product-gallery-{{ section.id }}"
+          class="css-slider-prev-next pagination"
+        >
+          <div>
+            <div class="go go--prev" data-js-slider-prev>
+              <span class="visually-hidden">{{ 'general.accessibility_labels.previous' | t }}</span>
+              {% render 'theme-symbols', icon: 'arrow' %}
+            </div>
+            <div class="go go--next" data-js-slider-next>
+              <span class="visually-hidden">{{ 'general.accessibility_labels.next' | t }}</span>
+              {% render 'theme-symbols', icon: 'arrow' %}
+            </div>
+          </div>
+          <div>
+            <span data-js-slider-index>1</span> <span class="pagination__line">-</span> {{ product.media.size }}
+          </div>
+        </css-slider-navigation>
+      </div>
+    {%- endif -%}
+  </div>
   <div class="{{ child_class }} {% if section.settings.remove_padding %} product-gallery--no-padding {% endif %} element--is-sticky">
     <div
       class="
@@ -114,7 +290,7 @@
           {% unless section.settings.remove_padding %} grid--gap-gutter {% endunless %}
         "
         style="
-                    {% if section.settings.remove_border_radius or section.settings.remove_padding %} --border-radius-cards: 0; --brg: 0; --border-radius-grid: 0; {% endif %}
+                              {% if section.settings.remove_border_radius or section.settings.remove_padding %} --border-radius-cards: 0; --brg: 0; --border-radius-grid: 0; {% endif %}
         "
       >
         {%- if product.media.size == 0 -%}
@@ -140,65 +316,7 @@
 
       {%- if product.media.size > 1 -%}</css-slider>{%- endif -%}
 
-      {%- if section.settings.show_thumbnails and product.media.size > 1 -%}
-        <div class="product-gallery__navigation">
-          <div
-            class="product-gallery__thumbnails {% if section.settings.gallery_style contains 'scroll' %} hide portable-show {% endif %}"
-            aria-hidden="true"
-          >
-            <div class="product-gallery__thumbnails-holder">
-              {%- for media in product.media -%}
-                <button
-                  class="thumbnail"
-                  data-index="{{ forloop.index0 }}"
-                  {% if section.settings.show_thumbnails %}
-                    tabindex="0"
-                  {% endif %}
-                >
-                  {%- render 'lazy-image-small',
-                    fit: settings.product_card_aspect_ratio_fit,
-                    image: media.preview_image,
-                    aspect_ratio: section.settings.gallery_aspect_ratio,
-                    class: 'thumbnail__image'
-                  -%}
-                  {%- if media.media_type == 'video' or media.media_type == 'external_video' -%}
-                    <span class="thumbnail__badge">{%- render 'theme-symbols', icon: 'badge-video-thumbnail' -%}</span>
-                  {%- elsif media.media_type == 'model' -%}
-                    <span class="thumbnail__badge">{%- render 'theme-symbols', icon: 'badge-model-thumbnail' -%}</span>
-                  {%- endif -%}
-                </button>
-              {%- endfor -%}
-            </div>
-          </div>
-        </div>
 
-      {%- elsif product.media.size > 1 -%}
-        <div
-          class="
-            product-gallery__navigation
-            {% unless section.settings.gallery_layout contains 'slider' %} hide lap-show {% endunless %}
-          "
-        >
-          <css-slider-navigation
-            data-slider-id="product-gallery-{{ section.id }}"
-            class="css-slider-prev-next pagination"
-          >
-            <div>
-              <div class="go go--prev" data-js-slider-prev>
-                <span class="visually-hidden">{{ 'general.accessibility_labels.previous' | t }}</span>
-                {% render 'theme-symbols', icon: 'arrow' %}
-              </div>
-              <div class="go go--next" data-js-slider-next>
-                <span class="visually-hidden">{{ 'general.accessibility_labels.next' | t }}</span>
-                {% render 'theme-symbols', icon: 'arrow' %}
-              </div>
-            </div>
-            <div>
-              <span data-js-slider-index>1</span> <span class="pagination__line">-</span> {{ product.media.size }}
-            </div>
-          </css-slider-navigation>
-        </div>
-      {%- endif -%}
 
       {%- assign first_3d_model = product.media | where: 'media_type', 'model' | first -%}
 
@@ -236,10 +354,6 @@
       {% if section.settings.remove_border_blocks %} product-text--no-blocks-border {% endif %}
     "
   >
-    <div class="lap-hide">
-      {%- render 'product-breadcrumb', product: product, collection: collection -%}
-    </div>
-
     {%- assign product_form_id = 'product-form-' | append: section.id -%}
 
     {%- for block in section.blocks -%}
@@ -415,41 +529,7 @@
             {{ block.settings.text }}
           </span>
 
-        {%- when 'title' -%}
-          <h1
-            class="product__title {{ block.settings.text_font }} {{ block.settings.text_size }}"
-            {{ block.shopify_attributes }}
-          >
-            {{ product.title | escape }}
-          </h1>
-
-          {%- if block.settings.mobile_text_size != '1' -%}
-            <style type="text/css" style="display:none!important">
-              @media screen and (max-width: 767px) {
-                #shopify-section-{{ section.id }} .product__title {
-                  --font-mobile-corrector: {{ block.settings.mobile_text_size }};
-                }
-              }
-            </style>
-          {%- endif -%}
-
-        {%- when 'price' -%}
-          <div class="text-size--30" {{ block.shopify_attributes }} data-update-block="price-compact">
-            <span class="show-block-if-variant-selected">
-              {%- render 'product-price', variant: current_variant, target: current_variant, id: section.id -%}
-            </span>
-            {%- unless default_to_first_variant -%}
-              <span class="show-block-if-variant-not-selected-yet">
-                {%- render 'product-price',
-                  variant: current_variant,
-                  target: product,
-                  product_price_varies: product.price_varies,
-                  id: section.id
-                -%}
-              </span>
-            {%- endunless -%}
-          </div>
-
+      
         {%- when 'tax_info' -%}
           {%- if cart.taxes_included or shop.shipping_policy.body != blank -%}
             <div class="product-policies" data-product-policies {{ block.shopify_attributes }}>
@@ -481,49 +561,6 @@
               {%- endif -%}
             </span>
           </div>
-
-        {%- when 'description' -%}
-          {%- unless product.description == blank -%}
-            <div
-              class="product__description-holder product-text-element--with-borders"
-              {{ block.shopify_attributes }}
-            >
-              {%- if block.settings.product_description_truncated != 'full' -%}
-                <show-more
-                  class="show-more"
-                  id="show-more-{{ section.id }}"
-                  data-lines="{{ block.settings.product_description_truncated }}"
-                >
-                  <script>
-                    const showMore_{{ section.index }} = document.getElementById('show-more-{{ section.id }}');
-                    showMore_{{ section.index }}.setAttribute('style', `--height:${parseInt(window.getComputedStyle(showMore_{{ section.index }}).getPropertyValue('line-height')) * {{ block.settings.product_description_truncated }}}px`);
-                  </script>
-                  <div class="show-more__panel" data-js-show-more-panel>
-              {%- endif -%}
-
-              <div
-                class="
-                  product__description
-                  {{ block.settings.text_size }} {{ block.settings.text_font }} {{ block.settings.text_line_height }}
-                  rte remove-empty-space
-                "
-              >
-                {{ product.description }}
-              </div>
-
-              {%- if block.settings.product_description_truncated != 'full' -%}
-                </div>
-                <button
-                  class="button button--small button--outline--hover-accent show-more__button"
-                  data-js-show-more-toggle
-                >
-                  <span class="button__text">{{ 'general.accessibility_labels.show_more' | t }}</span>
-                </button>
-                </show-more>
-                <script src="{{ 'component-show-more.js' | asset_url }}" defer></script>
-              {%- endif -%}
-            </div>
-          {%- endunless -%}
 
         {%- when 'product_siblings' -%}
           {%- if block.settings.products != blank -%}

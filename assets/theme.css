@@ -421,12 +421,12 @@ body {
 }
 @media screen and (min-width: 1281px) {
   .text-size--14 {
-    font-size: calc(14px * var(--font-mobile-corrector) / 16 * var(--base-body-size) + 0px);
+    font-size: calc(14px * var(--font-mobile-corrector) / 18 * var(--base-body-size) + 0px);
   }
 }
 @media screen and (max-width: 1023px) {
   .text-size--16 {
-    font-size: calc(18px * var(--font-mobile-corrector) / 18 * var(--base-body-size) + 0px);
+    font-size: calc(15px * var(--font-mobile-corrector) / 18 * var(--base-body-size) + 0px);
   }
 }
 @media screen and (min-width: 1024px) and (max-width: 1280px) {
@@ -436,7 +436,7 @@ body {
 }
 @media screen and (min-width: 1281px) {
   .text-size--16 {
-    font-size: calc(18px * var(--font-mobile-corrector) / 18 * var(--base-body-size) + 0px);
+    font-size: calc(16px * var(--font-mobile-corrector) / 18 * var(--base-body-size) + 0px);
   }
 }
 @media screen and (max-width: 1023px) {
@@ -531,7 +531,7 @@ body {
 }
 @media screen and (max-width: 767px) {
   .text-size--80 {
-    font-size: calc(35px * var(--font-mobile-corrector) / 18 * var(--base-body-size) + 0px);
+    font-size: calc(35px * var(--font-mobile-corrector) / 18 * var(--base-body-size) + 0px) !important;
   }
 }
 @media screen and (max-width: 1023px) {
@@ -551,7 +551,7 @@ body {
 }
 @media screen and (max-width: 767px) {
   .text-size--100 {
-    font-size: calc(53px * var(--font-mobile-corrector) / 18 * var(--base-body-size) + 0px) !important;
+    font-size: calc(40px * var(--font-mobile-corrector) / 18 * var(--base-body-size) + 0px) !important;
   }
 }
 @media screen and (max-width: 1023px) {
@@ -711,12 +711,12 @@ body {
 }
 @media screen and (max-width: 767px) {
   .text-font--headings.text-size--80 {
-    font-size: calc(35px * var(--font-mobile-corrector) / 80 * var(--base-headings-size) + 0px);
+    font-size: calc(35px * var(--font-mobile-corrector) / 80 * var(--base-headings-size) + 0px) !important;
   }
 }
 @media screen and (max-width: 1023px) {
   .text-font--headings.text-size--80 {
-    font-size: calc(40px * var(--font-mobile-corrector) / 63 * var(--base-headings-size) + 0px);
+    font-size: calc(40px * var(--font-mobile-corrector) / 80 * var(--base-headings-size) + 0px);
   }
 }
 @media screen and (min-width: 1024px) and (max-width: 1280px) {
@@ -731,7 +731,7 @@ body {
 }
 @media screen and (max-width: 767px) {
   .text-font--headings.text-size--100 {
-    font-size: calc(40px * var(--font-mobile-corrector) / 80 * var(--base-headings-size) + 0px);
+    font-size: calc(40px * var(--font-mobile-corrector) / 80 * var(--base-headings-size) + 0px) !important;
   }
 }
 @media screen and (max-width: 1023px) {
@@ -741,7 +741,7 @@ body {
 }
 @media screen and (min-width: 1024px) and (max-width: 1280px) {
   .text-font--headings.text-size--100 {
-    font-size: calc(115px * var(--font-mobile-corrector) / 80 * var(--base-headings-size) + 0px);
+    font-size: calc(75px * var(--font-mobile-corrector) / 80 * var(--base-headings-size) + 0px);
   }
 }
 @media screen and (min-width: 1281px) {
@@ -783,10 +783,6 @@ body {
   line-height: var(--base-headings-line);
   letter-spacing: var(--base-headings-spacing);
   text-transform: uppercase;
-}
-/* custom.button */
-.text-font-buttons{
-/* define styles here */
 }
 .text-weight--bold {
   font-weight: var(--font-weight-body-bold);
@@ -879,10 +875,10 @@ html[dir=ltr] .text-animation--underline {
 }
 .text-underline-animation--text-color .text-animation--underline {
   background-image: linear-gradient(to right, var(--color-scheme-text), var(--color-scheme-text));
-  background-size: 0% 1px;
+  background-size: 0% 2px;
 }
 .no-touchevents.text-underline-animation--text-color a:hover .text-animation--underline, .no-touchevents.text-underline-animation--text-color .toggle--faq:not(.opened) span:hover .text-animation--underline, .no-touchevents.text-underline-animation--text-color button:hover .text-animation--underline, .no-touchevents.text-underline-animation--text-color .product-item:hover .text-animation--underline {
-  background-size: 100% 1px;
+  background-size: 100% 2px;
 }
 @media screen and (max-width: 1023px) {
   a .text-animation--underline.underline-mobile {
@@ -2281,17 +2277,17 @@ html[dir=ltr] .align-content--absolute {
 }
 @media screen and (max-width: 1023px) {
   .button {
-    font-size: calc(20px * var(--font-mobile-corrector) / 18 * var(--base-body-size) + 0px);
+    font-size: calc(17px * var(--font-mobile-corrector) / 18 * var(--base-body-size) + 0px);
   }
 }
 @media screen and (min-width: 1024px) and (max-width: 1280px) {
   .button {
-    font-size: calc(26px * var(--font-mobile-corrector) / 18 * var(--base-body-size) + 0px);
+    font-size: calc(17px * var(--font-mobile-corrector) / 18 * var(--base-body-size) + 0px);
   }
 }
 @media screen and (min-width: 1281px) {
   .button {
-    font-size: calc(16px * var(--font-mobile-corrector) / 18 * var(--base-body-size) + 0px);
+    font-size: calc(17px * var(--font-mobile-corrector) / 18 * var(--base-body-size) + 0px);
   }
 }
 .button--small {
@@ -2363,17 +2359,17 @@ html[dir=ltr] .button--medium .button__arrow {
 }
 @media screen and (max-width: 1023px) {
   .button--large {
-    font-size: calc(14px * var(--font-mobile-corrector) / 18 * var(--base-body-size) + 0px);
+    font-size: calc(30px * var(--font-mobile-corrector) / 18 * var(--base-body-size) + 0px);
   }
 }
 @media screen and (min-width: 1024px) and (max-width: 1280px) {
   .button--large {
-    font-size: calc(16px * var(--font-mobile-corrector) / 18 * var(--base-body-size) + 0px);
+    font-size: calc(45px * var(--font-mobile-corrector) / 18 * var(--base-body-size) + 0px);
   }
 }
 @media screen and (min-width: 1281px) {
   .button--large {
-    font-size: calc(16px * var(--font-mobile-corrector) / 18 * var(--base-body-size) + 0px);
+    font-size: calc(60px * var(--font-mobile-corrector) / 18 * var(--base-body-size) + 0px);
   }
 }
 @media screen and (max-width: 1023px) {
