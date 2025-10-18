@@ -1,4 +1,4 @@
-@media screen and (max-width: 767px) {
+@media screen and (max-width: 768px), screen and (max-width: 1024px) and (orientation: portrait) {
   before-after.invert-layout:after {
     content: "invert-layout";
     position: absolute;
@@ -10,9 +10,38 @@
   --position: 50%;
   position: relative;
   width: 100%;
-  height: auto;
-  overflow: clip;
-  border-radius: var(--border-radius-grid);
+  height: 60vh;
+  overflow: hidden;
+}
+@media screen and (min-width: 769px) {
+  .before-after--desktop-small {
+    height: 50vh;
+  }
+}
+@media screen and (min-width: 769px) {
+  .before-after--desktop-medium {
+    height: 65vh;
+  }
+}
+@media screen and (min-width: 769px) {
+  .before-after--desktop-large {
+    height: 80vh;
+  }
+}
+@media screen and (max-width: 768px) {
+  .before-after--mobile-small {
+    height: 50vh;
+  }
+}
+@media screen and (max-width: 768px) {
+  .before-after--mobile-medium {
+    height: 65vh;
+  }
+}
+@media screen and (max-width: 768px) {
+  .before-after--mobile-large {
+    height: 80vh;
+  }
 }
 .before-after .img {
   position: absolute;
@@ -37,32 +66,32 @@ html[dir=ltr] .before-after .img {
 }
 .before-after__label {
   display: inline-block;
-  padding: var(--gutter-small) var(--gutter-regular);
+  padding: 10px 25px;
   position: absolute;
-  bottom: var(--gutter-regular);
+  bottom: 25px;
   z-index: 1;
-  border-radius: var(--border-radius-buttons);
+  border-radius: var(--buttons-radius);
 }
 html[dir=rtl] .before-after__label {
-  right: var(--gutter-regular);
+  right: 25px;
 }
 html[dir=ltr] .before-after__label {
-  left: var(--gutter-regular);
+  left: 25px;
 }
 [data-layout=vertical] .before-after__label {
   left: 50% !important;
   right: auto !important;
-  top: var(--gutter-regular);
+  top: 25px;
   bottom: auto;
   transform: translate(-50%, 0);
 }
 .before-after--color-style-dark .before-after__label {
-  background-color: var(--color-scheme-text);
-  color: var(--color-scheme-background);
+  background-color: var(--main-text);
+  color: var(--main-background);
 }
 .before-after--color-style-light .before-after__label {
-  background-color: var(--color-scheme-background);
-  color: var(--color-scheme-text);
+  background-color: var(--main-background);
+  color: var(--main-text);
 }
 .before-after .foreground-img {
   clip-path: inset(0 0 0 var(--position));
@@ -75,17 +104,17 @@ html[dir=rtl] [data-layout=horizontal] .before-after .foreground-img {
 }
 html[dir=rtl] .before-after .foreground-img .before-after__label {
   right: auto;
-  left: var(--gutter-regular);
+  left: 25px;
 }
 html[dir=ltr] .before-after .foreground-img .before-after__label {
   left: auto;
-  right: var(--gutter-regular);
+  right: 25px;
 }
 [data-layout=vertical] .before-after .foreground-img .before-after__label {
   top: auto;
   left: 50%;
   right: auto;
-  bottom: var(--gutter-regular);
+  bottom: 25px;
   transform: translate(-50%, 0);
 }
 .before-after .svg-placeholder {
@@ -107,10 +136,10 @@ html[dir=ltr] .before-after--handle {
   left: var(--position);
 }
 .before-after--color-style-dark .before-after--handle {
-  background-color: var(--color-scheme-text);
+  background-color: var(--main-text);
 }
 .before-after--color-style-light .before-after--handle {
-  background-color: var(--color-scheme-background);
+  background-color: var(--main-background);
 }
 [data-layout=vertical] .before-after--handle {
   width: 100%;
@@ -129,17 +158,17 @@ html[dir=ltr] [data-layout=vertical] .before-after--handle {
   content: "";
   width: 2.75rem;
   height: 2.75rem;
-  border-radius: 50%;
+  border-radius: 100%;
   position: absolute;
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
   transform-origin: 0 0;
 }
-@media screen and (max-width: 767px) {
+@media screen and (max-width: 768px) {
   .before-after--handle-icon {
-    width: 1.875rem;
-    height: 1.875rem;
+    width: 2.1875rem;
+    height: 2.1875rem;
   }
 }
 [data-layout=vertical] .before-after--handle-icon {
@@ -151,22 +180,22 @@ html[dir=ltr] [data-layout=vertical] .before-after--handle {
   left: 50%;
   transform: translate(-50%, -50%);
 }
-@media screen and (max-width: 767px) {
+@media screen and (max-width: 768px) {
   .before-after--handle-icon svg {
     transform: translate(-50%, -50%) scale(0.7);
   }
 }
 .before-after--color-style-dark .before-after--handle-icon {
-  background-color: var(--color-scheme-text);
+  background-color: var(--main-text);
 }
 .before-after--color-style-dark .before-after--handle-icon svg path {
-  fill: var(--color-scheme-background);
+  fill: var(--main-background);
 }
 .before-after--color-style-light .before-after--handle-icon {
-  background-color: var(--color-scheme-background);
+  background-color: var(--main-background);
 }
 .before-after--color-style-light .before-after--handle-icon svg path {
-  fill: var(--color-scheme-text);
+  fill: var(--main-text);
 }
 .before-after .before-after__slider {
   position: absolute;

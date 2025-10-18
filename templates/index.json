@@ -9,421 +9,714 @@
  */
 {
   "sections": {
-    "9c62f9cb-6847-4a50-ab6a-637fd5978dd3": {
-      "type": "vertical-slider",
+    "split_screen_slider_R3zQCG": {
+      "type": "split-screen-slider",
       "blocks": {
-        "template--19342762410273__9c62f9cb-6847-4a50-ab6a-637fd5978dd3-slide-2": {
+        "slide_DmtDT3": {
           "type": "slide",
           "settings": {
-            "image": "shopify://shop_images/REPRESENT12.png",
-            "mobile_image": "shopify://shop_images/REPRESENTMOB.png",
-            "image_overlay": "#323232",
-            "image_overlay_opacity": 43,
-            "hide_media": false,
-            "title": "Fashion for all\neveryday",
-            "subtitle": "Lorem ipsum dolor sit amet consectetur. Tristique ac commodo praesent scelerisque vel elit. Sagittis in erat nibh leo faucibus arcu. At senectus praesent ut mauris.",
-            "text_color_scheme": "scheme3",
-            "text_blending": "normal",
-            "button_label": "Shop now",
-            "button_link": "",
-            "target": false,
-            "seo_h_tag_title": "span",
-            "seo_h_tag_subtitle": "h1",
-            "space_between_button": true
+            "tagline": "",
+            "title": "NIKE AIR MAX 95 \"YARDRUNNERS\"",
+            "subtitle": "AVAILABLE NOW",
+            "button_label": "shop now",
+            "button_link": "shopify://collections/nike",
+            "image": "shopify://shop_images/YARDRUNNER10.png",
+            "mobile_image": "shopify://shop_images/YARDRUNNERS_COLLECTION_MOB.png",
+            "seo_h_tag": "h3"
           }
         },
-        "slide_3MFn8F": {
+        "slide_9hccPj": {
           "type": "slide",
           "settings": {
-            "image": "shopify://shop_images/NB_APB_DESK2.png",
-            "mobile_image": "shopify://shop_images/NB_APB_3.png",
-            "image_overlay": "#ffffff",
-            "image_overlay_opacity": 29,
-            "hide_media": false,
-            "title": "Fashion for all\neveryday",
-            "subtitle": "Lorem ipsum dolor sit amet consectetur. Tristique ac commodo praesent scelerisque vel elit. Sagittis in erat nibh leo faucibus arcu. At senectus praesent ut mauris.",
-            "text_color_scheme": "scheme1",
-            "text_blending": "normal",
-            "button_label": "Shop now",
-            "button_link": "",
-            "target": false,
-            "seo_h_tag_title": "span",
-            "seo_h_tag_subtitle": "h1",
-            "space_between_button": false
+            "tagline": "",
+            "title": "GODSPEED",
+            "subtitle": "DISCOVER NEW SETS AND OUTERWEAR",
+            "button_label": "shop now",
+            "button_link": "shopify://collections/godspeed-1",
+            "video_object": "shopify://files/videos/GodSpeed Web.mov",
+            "seo_h_tag": "h2"
+          }
+        },
+        "slide_KKyCMi": {
+          "type": "slide",
+          "settings": {
+            "tagline": "",
+            "title": "SUPERVSN",
+            "subtitle": "Shop 90's inspried West Coast pieces",
+            "button_label": "shop now",
+            "button_link": "shopify://collections/supervsn",
+            "image": "shopify://shop_images/DSC02173_BM_1.jpg",
+            "seo_h_tag": "h2"
+          }
+        },
+        "slide_7HQxKf": {
+          "type": "slide",
+          "settings": {
+            "tagline": "Crisp Air. Bold Threads. Streetwear Essentials.",
+            "title": "FALL STYLE GUIDE",
+            "subtitle": "Shop Favorites and More!",
+            "button_label": "shop now",
+            "button_link": "shopify://collections/fall-lookbook",
+            "image": "shopify://shop_images/fallss.jpg",
+            "mobile_image": "shopify://shop_images/GODSPEEDDESK2.png",
+            "seo_h_tag": "h2"
           }
         }
       },
       "block_order": [
-        "template--19342762410273__9c62f9cb-6847-4a50-ab6a-637fd5978dd3-slide-2",
-        "slide_3MFn8F"
+        "slide_DmtDT3",
+        "slide_9hccPj",
+        "slide_KKyCMi",
+        "slide_7HQxKf"
       ],
+      "name": "t:sections.split-extra-words.sections.split-screen-slider.name",
       "settings": {
-        "image_aspect_ratio_desktop": "1.77777",
-        "image_aspect_ratio_mobile": "0.666667",
-        "media_shape": "none",
-        "add_gallery_item_border": false,
-        "alignment": "horizontal-left align-content--vertical-top",
-        "width": "50",
-        "spacing": 32,
-        "gutter": "large",
-        "title_text_font": "text-font--headings",
-        "title_text_size": "text-size--100",
-        "title_mobile_size": "var(--mobile-text-size-medium)",
-        "title_text_line_height": "text-line-height--custom-large",
-        "subtitle_text_font": "text-font--body",
-        "subtitle_text_size": "text-size--16",
-        "subtitle_mobile_size": "var(--mobile-text-size-medium)",
-        "subtitle_text_line_height": "text-line-height--default",
-        "button_style": "solid",
-        "button_size": "button--large",
-        "button_hover": "",
-        "color_scheme": "scheme1",
-        "disable_section_bottom_border": true,
-        "remove_border_radius": false,
-        "add_section_padding": true,
-        "remove_zoom": false,
-        "remove_prlx": false
+        "desktop_layout": "split",
+        "desktop_image_positioning": "image-on-left",
+        "desktop_text": "#000000",
+        "mobile_text": "#ffffff",
+        "desktop_background": "rgba(0,0,0,0)",
+        "desktop_overlay": "rgba(0,0,0,0)",
+        "mobile_height": "var(--window-height)",
+        "mobile_background": "rgba(0,0,0,0)",
+        "heading_size": "h2"
       }
     },
-    "924a697c-ea5b-4baa-a03f-488e2b8692e2": {
-      "type": "scrolling-text-content",
-      "blocks": {
-        "template--19342762410273__924a697c-ea5b-4baa-a03f-488e2b8692e2-text-1": {
-          "type": "text",
-          "settings": {
-            "marquee_text": "Reflect Fashion"
-          }
-        },
-        "image_cUByX9": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/sart.svg",
-            "border_radius": 0
-          }
-        }
-      },
-      "block_order": [
-        "template--19342762410273__924a697c-ea5b-4baa-a03f-488e2b8692e2-text-1",
-        "image_cUByX9"
-      ],
-      "settings": {
-        "padding_top": 27,
-        "padding_bottom": 27,
-        "scroll_direction": "ltr",
-        "speed": 110,
-        "pause_on_hover": true,
-        "text_font": "text-font--headings",
-        "text_size": "text-size--60",
-        "horizontal_space": "regular-x-2",
-        "color_scheme": "scheme2",
-        "disable_section_bottom_border": true,
-        "remove_padding": false
-      }
-    },
-    "article_highlight_Y8YA4V": {
-      "type": "article-highlight",
-      "name": "Grid Highlight",
-      "settings": {
-        "padding_top": 90,
-        "padding_bottom": 100,
-        "image_1": "shopify://shop_images/REPRESENT_FINAL_MOB.png",
-        "image_2": "shopify://shop_images/NB_740_20.pg.jpg",
-        "data_preference": "article",
-        "collection": "advisory-board-crystals",
-        "article": "events/hoop-club-cola-4",
-        "richtext": "",
-        "title": "",
-        "image_3": "shopify://shop_images/grid-card-bg.png",
-        "title_2": "More than 300+ articles",
-        "cta_url": "",
-        "overlay_color": "#00A6D4",
-        "overlay_image": "shopify://shop_images/Group_12.png"
-      }
-    },
-    "ee5e2bca-9f41-4af0-b0fb-e0bb5733e72a": {
+    "featured_collection_YCzWJf": {
       "type": "featured-collection",
+      "name": "t:sections.featured-collection.name",
       "settings": {
-        "heading": "Represent",
-        "seo_h_tag": "h2",
-        "disable_section_title_border": true,
-        "collection": "represent",
-        "collection_1": "",
-        "collection_2": "",
-        "collection_3": "",
-        "products_number": 4,
-        "style": "slider",
-        "layout": "three-columns",
-        "layout_mobile": "grid-palm-1",
-        "color_scheme": "scheme1",
-        "disable_section_bottom_border": true,
-        "disable_border": true,
-        "hide_view_all": false,
-        "hide_slider_nav": false,
-        "hide_footer": true
+        "title": "New Arrivals",
+        "subtitle": "Shop Now",
+        "collection": "new-arrivals-1",
+        "collection_rows": 3,
+        "show_view_all": true,
+        "seo_h_tag": "h2"
       }
     },
-    "rich_text_8MzY9X": {
-      "type": "rich-text",
+    "releases_pHU7Rr": {
+      "type": "releases",
       "blocks": {
-        "text_JUeCXH": {
-          "type": "text",
+        "release_card_zQXXgz": {
+          "type": "release-card",
           "settings": {
-            "text": "<p><strong>We don’t just sell — we tell stories </strong></p>",
-            "text_font": "text-font--headings",
-            "text_size": "text-size--80",
-            "mobile_text_size": "var(--mobile-text-size-large)",
-            "text_line_height": "text-line-height--default",
-            "seo_h_tag": "h1"
+            "image": "shopify://shop_images/AIRBALTOROSP_BLACK_WHITE_-1.jpg",
+            "title": "NIKE AIR BALTORO  STÜSSY SP \"BLACK/WHITE\"",
+            "description": "",
+            "release_date": "10.17",
+            "price": "155",
+            "release_url": "https://socialstatuspgh.runfair.com/en-US/us/nike-air-baltoro-sp-blackwhite"
           }
         },
-        "text_Mkw4GV": {
-          "type": "text",
+        "release_card_4YtNad": {
+          "type": "release-card",
           "settings": {
-            "text": "<p>Lorem ipsum dolor sit amet consectetur. Ut arcu leo massa varius neque molestie non fringilla. Blandit et ornare integer tortor ac a id. Porta venenatis eleifend adipiscing et turpis in eu feugiat ultrices. Eget id velit nulla sit sed. Dolor ultricies id malesuada tellus cursus nisi etiam. Enim magna pulvinar egestas elementum sed a eget at ut. Elit vel lectus consectetur accumsan tincidunt neque molestie eget faucibus. Accumsan urna donec odio ipsum amet nunc sodales. Curabitur duis posuere morbi adipiscing. Purus quis sagittis in pretium ut turpis. Proin viverra gravida egestas lectus scelerisque eu quisque. Cursus magna ac nulla elit. Mi proin donec scelerisque enim eget eros lacus. Egestas bibendum enim molestie vulputate elementum. Vulputate id nisi neque integer. In aliquam interdum sed ornare eu. Nunc duis morbi faucibus eget.</p>",
-            "text_font": "text-font--body",
-            "text_size": "text-size--20",
-            "mobile_text_size": "1",
-            "text_line_height": "text-line-height--custom-large",
-            "seo_h_tag": "span"
+            "image": "shopify://shop_images/AJ1HIFIR-1.jpg",
+            "title": "WOMEN'S AIR JORDAN 1 RETRO HIGH OG “PRO GREEN”",
+            "description": "",
+            "release_date": "10.18",
+            "price": "185",
+            "release_url": "https://socialstatuspgh.runfair.com/en-US/us/womens-air-jordan-1-retro-high-og-pro-green"
+          }
+        },
+        "release_card_EXcbkA": {
+          "type": "release-card",
+          "settings": {
+            "image": "shopify://shop_images/GRATEFULDEADXAIRMAX90-1.jpg",
+            "title": "GRATEFUL DEAD x UNIVERSITY OF OREGON x NIKE AIR MAX 90",
+            "description": "",
+            "release_date": "10.24",
+            "price": "145",
+            "release_url": "https://socialstatuspgh.runfair.com/en-US/us/grateful-dead-x-university-of-oregon-x-nike-air-max-90"
+          }
+        },
+        "release_card_ibVcYn": {
+          "type": "release-card",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/STEFONDIGGSXGEL-DSTRAINER14_WHITE_BLACK_-1_7a27c952-271e-4c45-aa1d-9d7167c5ee4a.jpg",
+            "title": "ASICS X STEFON DIGGS GEL-DS TRAINER 14 \"WHITE/BLACK\"",
+            "description": "",
+            "release_date": "10.11",
+            "price": "160",
+            "release_url": "https://socialstatuspgh.runfair.com/en-US/us/asics-x-stefon-diggs-gel-ds-trainer-14-whiteblack"
           }
         }
       },
       "block_order": [
-        "text_JUeCXH",
-        "text_Mkw4GV"
+        "release_card_zQXXgz",
+        "release_card_4YtNad",
+        "release_card_EXcbkA",
+        "release_card_ibVcYn"
       ],
-      "custom_css": [],
-      "name": "t:sections.rich-text.name",
       "settings": {
-        "heading": "",
-        "seo_h_tag": "h2",
-        "disable_section_title_border": false,
-        "image_aspect_ratio": "1",
-        "image_position": "top no-image",
-        "image_position_mobile": "hide",
-        "image_crop": false,
-        "image_overlap": false,
-        "image_overlay": "rgba(0,0,0,0)",
-        "media_shape": "none",
-        "remove_media_border_radius": true,
-        "text_alignment": "horizontal-left align-content--vertical-top",
-        "spacing": 24,
-        "gutter": "large",
-        "width": "100",
-        "color_scheme": "",
-        "disable_section_bottom_border": false,
-        "color_scheme_card": "scheme3",
-        "disable_border": true,
-        "remove_border_radius": true,
-        "remove_padding": false,
-        "add_border": false,
-        "hide_block_if": false
+        "title": "Releases",
+        "column_size": 3,
+        "padding_top": 40,
+        "padding_bottom": 30
       }
     },
-    "featured_articles_LzdT39": {
-      "type": "featured-articles",
+    "product_masonry_Fnqqrw": {
+      "type": "product-masonry",
+      "disabled": true,
+      "name": "Product Masonry Gallery",
+      "settings": {
+        "title": "Shop knits",
+        "description": "<p>knits copy sbfjbjakbfgjdsbglbgjsdbkgld</p>",
+        "image": "shopify://shop_images/masonry-gallery-image.png",
+        "image_caption": "knits",
+        "button_label": "shop",
+        "button_link": "shopify://collections/knits-1",
+        "product_list": [
+          "home-studyos-03-planter-pierre",
+          "home-studyos-03-planter-pierre-1",
+          "human-made-6-panel-cap-3",
+          "nb-582"
+        ]
+      }
+    },
+    "video_background_eCcVXP": {
+      "type": "video-background",
       "blocks": {
-        "article_q7RDpN": {
-          "type": "article",
+        "heading_Ha3kN8": {
+          "type": "heading",
           "settings": {
-            "article": "news/apbmusic-eastside-brotha",
-            "title": "Article Name",
-            "description": "Office ipsum you must be muted. Manage pubs winning third stand.",
-            "url": "",
-            "custom_url": "",
-            "tags": "urban,trend,outfit"
-          }
-        },
-        "article_W9MgQa": {
-          "type": "article",
-          "settings": {
-            "article": "news/campus-style",
-            "title": "Article Name",
-            "description": "Office ipsum you must be muted. Manage pubs winning third stand.",
-            "url": "",
-            "custom_url": "",
-            "tags": "urban,trend,outfit"
-          }
-        },
-        "article_eh4zJE": {
-          "type": "article",
-          "settings": {
-            "article": "news/introducing-circulate",
-            "title": "Article Name",
-            "description": "Office ipsum you must be muted. Manage pubs winning third stand.",
-            "url": "",
-            "custom_url": "",
-            "tags": "urban,trend,outfit"
-          }
-        }
-      },
-      "block_order": [
-        "article_q7RDpN",
-        "article_W9MgQa",
-        "article_eh4zJE"
-      ],
-      "name": "Featured Articles",
-      "settings": {
-        "padding_top": 0,
-        "padding_bottom": 40,
-        "main_image": "shopify://shop_images/dime3.jpg"
-      }
-    },
-    "featured_events_TPia4E": {
-      "type": "featured-events",
-      "name": "Featured Events",
-      "settings": {
-        "title": "Featured Events",
-        "blog": "events",
-        "show_search": true,
-        "show_filter": true,
-        "button_label": "view details"
-      }
-    },
-    "rich_text_RnHtpg": {
-      "type": "rich-text",
-      "blocks": {
-        "text_GmX4wA": {
-          "type": "text",
-          "settings": {
-            "text": "<p><strong>Styled Without Imitation</strong></p>",
-            "text_font": "text-font--headings",
-            "text_size": "text-size--80",
-            "mobile_text_size": "var(--mobile-text-size-large)",
-            "text_line_height": "text-line-height--default",
-            "seo_h_tag": "h1"
-          }
-        },
-        "text_rz9tKx": {
-          "type": "text",
-          "settings": {
-            "text": "<p>Confidence can’t be copied. See how our community reinterprets the collection in their own words, movements, and style. Real people, real fits, real energy.</p>",
-            "text_font": "text-font--body",
-            "text_size": "text-size--20",
-            "mobile_text_size": "1",
-            "text_line_height": "text-line-height--default",
+            "heading": "SUPERVSN",
+            "heading_size": "h2",
             "seo_h_tag": "span"
           }
         },
-        "button_eeL8gN": {
+        "button_G7EXPM": {
           "type": "button",
           "settings": {
-            "button_label": "Tag Us or Submit Your Look",
-            "link": "",
-            "target": false,
-            "button_style": "solid",
-            "button_size": "button--regular",
-            "button_hover": ""
+            "button_label": "shop",
+            "button_link": "shopify://collections/supervsn"
           }
         }
       },
       "block_order": [
-        "text_GmX4wA",
-        "text_rz9tKx",
-        "button_eeL8gN"
+        "heading_Ha3kN8",
+        "button_G7EXPM"
       ],
-      "custom_css": [
-        ".rich-text__text {padding-top: 42px;}"
-      ],
-      "name": "t:sections.rich-text.name",
+      "name": "t:sections.video-background.name",
       "settings": {
-        "heading": "",
-        "seo_h_tag": "h2",
-        "disable_section_title_border": false,
-        "image_aspect_ratio": "1",
-        "image_position": "top no-image",
-        "image_position_mobile": "hide",
-        "image_crop": false,
-        "image_overlap": false,
-        "image_overlay": "rgba(0,0,0,0)",
-        "media_shape": "none",
-        "remove_media_border_radius": true,
-        "text_alignment": "horizontal-center align-content--vertical-top",
-        "spacing": 24,
-        "gutter": "large",
-        "width": "50",
-        "color_scheme": "",
-        "disable_section_bottom_border": false,
-        "color_scheme_card": "",
-        "disable_border": true,
-        "remove_border_radius": true,
-        "remove_padding": false,
-        "add_border": false,
-        "hide_block_if": false
+        "video_object": "shopify://files/videos/SUPERVSN.mp4",
+        "video_height": "var(--window-height)",
+        "text_alignment": "horizontal-center vertical-middle",
+        "custom_text": "#ffffff",
+        "custom_overlay": "rgba(0,0,0,0)"
       }
     },
-    "floating_testimonials_rHJX4d": {
-      "type": "floating-testimonials",
+    "rotating_slider_7yhr3n": {
+      "type": "rotating-slider",
       "blocks": {
-        "testimonial_jhwf4f": {
-          "type": "testimonial",
+        "slide_azUp4a": {
+          "type": "slide",
           "settings": {
-            "image": "shopify://shop_images/apb-website-image-2.png",
-            "avatar": "shopify://shop_images/avatar-user.jpg",
-            "name": "Jessica Smith",
-            "content": "04/10/2025"
+            "image": "shopify://shop_images/OUTERWEARSS.png",
+            "slide_text": "OUTERWEAR",
+            "link": "shopify://collections/outerwear-3"
           }
         },
-        "testimonial_QH9HQx": {
-          "type": "testimonial",
+        "slide_38DjfE": {
+          "type": "slide",
           "settings": {
-            "image": "shopify://shop_images/apb-website-image-1.png",
-            "avatar": "shopify://shop_images/avatar-user.jpg",
-            "name": "Jessica Smith",
-            "content": "04/10/2025"
+            "image": "shopify://shop_images/jaidedenim.jpg",
+            "slide_text": "WOMEN",
+            "link": "shopify://collections/womens-1"
           }
         },
-        "testimonial_xdYTbE": {
-          "type": "testimonial",
+        "slide_FnQCft": {
+          "type": "slide",
           "settings": {
-            "image": "shopify://shop_images/dime4_f0b3e04a-f82d-48f8-805a-08fe8549293e.jpg",
-            "avatar": "shopify://shop_images/avatar-user.jpg",
-            "name": "Jessica Smith",
-            "content": "04/10/2025"
+            "image": "shopify://shop_images/DENIM_SS.png",
+            "slide_text": "PANTS",
+            "link": "shopify://collections/pants"
           }
         },
-        "testimonial_VARxVp": {
-          "type": "testimonial",
+        "slide_VtQDKD": {
+          "type": "slide",
           "settings": {
-            "image": "shopify://shop_images/dimemob2_03a06ba8-0f89-4485-bf87-a98828737114.jpg",
-            "avatar": "shopify://shop_images/avatar-user.jpg",
-            "name": "Jessica Smith",
-            "content": "04/10/2025"
+            "image": "shopify://shop_images/ACC_SS_59c6c6f2-3b5f-4b07-88b2-f00fe2d8db5b.jpg",
+            "slide_text": "ACCESSORIES",
+            "link": "shopify://collections/accessories-1"
           }
         },
-        "testimonial_K6iYQF": {
-          "type": "testimonial",
+        "slide_3bbgCr": {
+          "type": "slide",
           "settings": {
-            "image": "shopify://shop_images/apb-website-image-3.png",
-            "avatar": "shopify://shop_images/avatar-user.jpg",
-            "name": "Jessica Smith",
-            "content": "04/10/2025"
+            "image": "shopify://shop_images/TSHIRTSSS.png",
+            "slide_text": "T-SHIRTS",
+            "link": "shopify://collections/t-shirts-2"
+          }
+        },
+        "slide_VfcA8p": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/HOODSSS.png",
+            "slide_text": "HOODIES",
+            "link": "shopify://collections/hoodies-and-sweatshirts"
           }
         }
       },
       "block_order": [
-        "testimonial_jhwf4f",
-        "testimonial_QH9HQx",
-        "testimonial_xdYTbE",
-        "testimonial_VARxVp",
-        "testimonial_K6iYQF"
+        "slide_azUp4a",
+        "slide_38DjfE",
+        "slide_FnQCft",
+        "slide_VtQDKD",
+        "slide_3bbgCr",
+        "slide_VfcA8p"
+      ],
+      "name": "Rotating Slider",
+      "settings": {
+        "heading": "Collections",
+        "subheading": "Discover Our Curated Collections",
+        "backdrop_text": "Culture",
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "shop_the_look_yJ96E3": {
+      "type": "shop-the-look",
+      "blocks": {
+        "product_KJNpDX": {
+          "type": "product",
+          "settings": {
+            "product": "godspeed-ny-checkmate-ls-tee-black"
+          }
+        },
+        "product_7Fz9xj": {
+          "type": "product",
+          "settings": {
+            "product": "godspeed-ny-og-logo-sweatpant-v2-navy-red"
+          }
+        },
+        "product_qFEUPt": {
+          "type": "product",
+          "settings": {
+            "product": "godspeed-ny-blk-forever-hat"
+          }
+        }
+      },
+      "block_order": [
+        "product_KJNpDX",
+        "product_7Fz9xj",
+        "product_qFEUPt"
+      ],
+      "name": "t:sections.shop-the-look.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/SSGODSPEEDSTLF.png",
+        "desktop_image_positioning": "image-on-left"
+      }
+    },
+    "virtual_try_on_nBhXAa": {
+      "type": "virtual-try-on",
+      "blocks": {
+        "product_Bkmn8g": {
+          "type": "product",
+          "settings": {
+            "product_image": "shopify://shop_images/DSC07530.png",
+            "product_qr_image": "shopify://shop_images/scan-qr.png"
+          }
+        },
+        "product_TmKYFJ": {
+          "type": "product",
+          "settings": {
+            "product_image": "shopify://shop_images/AM95WHITHYPERJADE-4.jpg",
+            "product_qr_image": "shopify://shop_images/WOMEN_SS.png"
+          }
+        },
+        "product_pcCr9i": {
+          "type": "product",
+          "settings": {
+            "product_image": "shopify://shop_images/MADEINUK991V2_BEECHNUT_-1.jpg",
+            "product_qr_image": "shopify://shop_images/HOODSSS.png"
+          }
+        }
+      },
+      "block_order": [
+        "product_Bkmn8g",
+        "product_TmKYFJ",
+        "product_pcCr9i"
+      ],
+      "disabled": true,
+      "name": "Virtual Try-On",
+      "settings": {
+        "heading": "Step In The Culture",
+        "subheading": "<p>VIRTUAL TRY ON AVAILABLE. TRY IT ON IN <strong>AR  </strong></p>"
+      }
+    },
+    "in_store_features_events_PYU3XM": {
+      "type": "in-store-features-events",
+      "blocks": {
+        "blog_block_Qztdqd": {
+          "type": "blog_block",
+          "settings": {
+            "tab_group_name": "Features",
+            "blog": "social-status"
+          }
+        },
+        "events_block_WQY3df": {
+          "type": "events_block",
+          "settings": {
+            "tab_group_name": "Events",
+            "city_name": "HOUSTON",
+            "city_tag": "HOUSTON",
+            "blog": "blog-events"
+          }
+        },
+        "events_block_DB3ERc": {
+          "type": "events_block",
+          "settings": {
+            "tab_group_name": "Events",
+            "city_name": "DETROIT",
+            "city_tag": "DETROIT",
+            "blog": "blog-events"
+          }
+        }
+      },
+      "block_order": [
+        "blog_block_Qztdqd",
+        "events_block_WQY3df",
+        "events_block_DB3ERc"
+      ],
+      "name": "Store Features & Events",
+      "settings": {
+        "main_title": "LATEST FEATURES",
+        "main_title_width": "732",
+        "main_title_align": "left",
+        "sub_title": "& events",
+        "sub_title_align": "right",
+        "arrow_text_1": "culture",
+        "arrow_text_2": "events",
+        "show_tab_list": true,
+        "max_articles": 5,
+        "view_more_label": "View More",
+        "blog_cta_label": "Read Article",
+        "event_cta_label": "Register Now",
+        "no_event_title": "No Event Found",
+        "no_event_info": "This location does not have an event at this time."
+      }
+    },
+    "latest_features_f6y9et": {
+      "type": "latest-features",
+      "blocks": {
+        "city_block_QapD3L": {
+          "type": "city_block",
+          "settings": {
+            "city_name": "CHARLOTTE",
+            "city_tag": ""
+          }
+        },
+        "city_block_zbHgbm": {
+          "type": "city_block",
+          "settings": {
+            "city_name": "GREENSBORO",
+            "city_tag": "GREENSBORO"
+          }
+        },
+        "city_block_XEckYR": {
+          "type": "city_block",
+          "settings": {
+            "city_name": "BALTIMORE",
+            "city_tag": "BALTIMORE"
+          }
+        },
+        "city_block_FHLWWg": {
+          "type": "city_block",
+          "settings": {
+            "city_name": "HOUSTON",
+            "city_tag": "HOUSTON"
+          }
+        },
+        "city_block_fbftV9": {
+          "type": "city_block",
+          "settings": {
+            "city_name": "PITTSBURGH",
+            "city_tag": "PITTSBURGH"
+          }
+        },
+        "city_block_z33ywE": {
+          "type": "city_block",
+          "settings": {
+            "city_name": "DETROIT",
+            "city_tag": "DETROIT"
+          }
+        },
+        "city_block_d4PK9k": {
+          "type": "city_block",
+          "settings": {
+            "city_name": "FREE GAME",
+            "city_tag": "FREEGAME"
+          }
+        }
+      },
+      "block_order": [
+        "city_block_QapD3L",
+        "city_block_zbHgbm",
+        "city_block_XEckYR",
+        "city_block_FHLWWg",
+        "city_block_fbftV9",
+        "city_block_z33ywE",
+        "city_block_d4PK9k"
+      ],
+      "disabled": true,
+      "name": "Latest Features & Events",
+      "settings": {
+        "blog": "blog-events",
+        "main_title": "Latest Events",
+        "main_title_width": "732",
+        "main_title_align": "left",
+        "sub_title": "",
+        "sub_title_align": "right",
+        "arrow_text_1": "Cultutre",
+        "arrow_text_2": "Events",
+        "show_tab_list": true,
+        "max_articles": 5,
+        "view_more_label": "View More",
+        "event_cta_label": "Register Now"
+      }
+    },
+    "image_text_column_rhg67G": {
+      "type": "image-text-column",
+      "blocks": {
+        "image_item_xytTyh": {
+          "type": "image_item",
+          "settings": {
+            "image": "shopify://shop_images/besocial-logo_1.png",
+            "image_width": 50,
+            "image_height": 100,
+            "image_full_width": true
+          }
+        },
+        "text_item_9xrGED": {
+          "type": "text_item",
+          "settings": {
+            "title": "<p>A creative hub and<br/>community space designed to spark authentic connections between Social Status<br/>and its communities. <br/><br/><br/><br/></p>"
+          }
+        },
+        "button_kK4jpN": {
+          "type": "button",
+          "settings": {
+            "button_label": "View More Events",
+            "button_link": "shopify://pages/attend-an-event"
+          }
+        }
+      },
+      "block_order": [
+        "image_item_xytTyh",
+        "text_item_9xrGED",
+        "button_kK4jpN"
+      ],
+      "name": "Image Text Column",
+      "settings": {
+        "image": "shopify://shop_images/image_84.png",
+        "image_position": "right",
+        "padding_top": 60,
+        "padding_bottom": 0,
+        "show_border_below": false,
+        "show_border_top": false
+      }
+    },
+    "floating_testimonials_KCBbUg": {
+      "type": "floating-testimonials",
+      "blocks": {
+        "testimonial_bMcE8X": {
+          "type": "testimonial",
+          "settings": {
+            "name": "Evelyn L. (Verified Google Review)",
+            "quote": "“The Ultimate Hype Beast Haven… From limited edition sneakers to exclusive streetwear, Social Status curates a collection that speaks to the heart of contemporary fashion.”"
+          }
+        },
+        "testimonial_HT3x7E": {
+          "type": "testimonial",
+          "settings": {
+            "name": "Adam S. (Verified Google Review)",
+            "quote": "“Al the general manager was amazing as well as his whole staff. Very helpful with picking shoes and shirts while I was on a business trip… Great selection of clothes and shoes and a great team.”"
+          }
+        },
+        "testimonial_BUDmLh": {
+          "type": "testimonial",
+          "settings": {
+            "name": "Amy A. (Verified Yelp Review)",
+            "quote": "“Staff is amazing. The vibe is great. And they've managed to carry an incredible range of brands without making the space feel crowded.”"
+          }
+        },
+        "testimonial_JeRbJh": {
+          "type": "testimonial",
+          "settings": {
+            "name": "Marcus H. (Verified Google Review)",
+            "quote": "“…This store being in Baltimore is very significant to the local community and sneaker heads in Baltimore 💯 highly recommend.”"
+          }
+        },
+        "testimonial_Gc34Nw": {
+          "type": "testimonial",
+          "settings": {
+            "name": "Katie L. (Verified Google Review)",
+            "quote": "“I had a wonderful experience at the Charlotte Social Status. Marquis was so helpful! He went above and beyond to find the shirt I was interested in purchasing.”"
+          }
+        },
+        "testimonial_axGpDT": {
+          "type": "testimonial",
+          "settings": {
+            "name": "Allie G. (Verified Yelp Review)",
+            "quote": "“Love the vibe, the selection, and prices. Discovered when we were visiting and wish we were local.”"
+          }
+        }
+      },
+      "block_order": [
+        "testimonial_bMcE8X",
+        "testimonial_HT3x7E",
+        "testimonial_BUDmLh",
+        "testimonial_JeRbJh",
+        "testimonial_Gc34Nw",
+        "testimonial_axGpDT"
       ],
       "name": "Floating Testimonials",
       "settings": {
-        "padding_top": 0,
-        "padding_bottom": 20
+        "section_title": "From The Community"
       }
+    },
+    "perspective_slider_VCQ6DF": {
+      "type": "perspective-slider",
+      "blocks": {
+        "slide_item_7jKmFq": {
+          "type": "slide_item",
+          "settings": {
+            "image": "shopify://shop_images/apbNBdesk.jpg",
+            "title": "",
+            "description": "<p>Hoop Club CLT</p>",
+            "button_text": "",
+            "button_url": ""
+          }
+        },
+        "slide_item_7npizU": {
+          "type": "slide_item",
+          "settings": {
+            "image": "shopify://shop_images/desk1_2684acce-cb1a-4db1-8619-0c84d6b4ebdf.jpg",
+            "title": "",
+            "description": "<p>First Mil Ruin Club</p>",
+            "button_text": "",
+            "button_url": ""
+          }
+        },
+        "slide_item_iXW9YU": {
+          "type": "slide_item",
+          "settings": {
+            "image": "shopify://shop_images/desk4_22038680-836f-49df-bd1f-68b683d8a5a1.jpg",
+            "title": "",
+            "description": "<p><strong>press players club: </strong></p><p>album21. doggystyle x</p><p>snoop doggy dogg</p>",
+            "button_text": "",
+            "button_url": ""
+          }
+        },
+        "slide_item_gxQ8Wz": {
+          "type": "slide_item",
+          "settings": {
+            "image": "shopify://shop_images/color38adesk_2_f6a4a77e-2716-4643-9b41-81cf37139b1e.jpg",
+            "title": "",
+            "description": "<p>First Mil Ruin Club</p>",
+            "button_text": "",
+            "button_url": ""
+          }
+        },
+        "slide_item_WYnJ7t": {
+          "type": "slide_item",
+          "settings": {
+            "image": "shopify://shop_images/color38adesk_2_f6a4a77e-2716-4643-9b41-81cf37139b1e.jpg",
+            "title": "",
+            "description": "<p>First Mil Ruin Club</p>",
+            "button_text": "",
+            "button_url": ""
+          }
+        },
+        "slide_item_WrBKdX": {
+          "type": "slide_item",
+          "settings": {
+            "image": "shopify://shop_images/desk4_22038680-836f-49df-bd1f-68b683d8a5a1.jpg",
+            "title": "",
+            "description": "<p>press players club: </p><p>album21. doggystyle x</p><p>snoop doggy dogg</p>",
+            "button_text": "",
+            "button_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "slide_item_7jKmFq",
+        "slide_item_7npizU",
+        "slide_item_iXW9YU",
+        "slide_item_gxQ8Wz",
+        "slide_item_WYnJ7t",
+        "slide_item_WrBKdX"
+      ],
+      "disabled": true,
+      "name": "Perspective Slider",
+      "settings": {
+        "title": "AMM Beach gallery",
+        "auto_play": false,
+        "background_color": "#000000",
+        "slide_overlay_color": "linear-gradient(0deg, rgba(231, 126, 33, 0.68), rgba(231, 126, 33, 0.68) 100%)",
+        "text_color": "#ffffff",
+        "text_color_card": "#ffffff",
+        "path_color": "#757575",
+        "text_alignment": "center"
+      }
+    },
+    "custom_liquid_WyGgiH": {
+      "type": "custom-liquid",
+      "custom_css": [
+        "span {color: var(--heading-color); font-weight: 900;}",
+        "strong {color: var(--brand-primary);}"
+      ],
+      "name": "t:sections.refactor_words.custom_code.name",
+      "settings": {
+        "custom_liquid": "<h1 class=\"h1 heading text-center heading\"><strong>@<strong><span>thesocialstatus</span><h1>",
+        "no_padding": true
+      }
+    },
+    "1756838107933102fa": {
+      "type": "apps",
+      "blocks": {
+        "instafeed_app_block_Lm4dJE": {
+          "type": "shopify://apps/instafeed/blocks/app-block/c447db20-095d-4a10-9725-b5977662c9d5",
+          "settings": {
+            "title": "",
+            "title_color": "",
+            "title_size_v2": 0,
+            "alignment": "center",
+            "instafeed_margin_top": 0,
+            "instafeed_margin_bottom": 50,
+            "instafeed_margin_sides": 0,
+            "show_instagram_link": false,
+            "link_alignment": "center",
+            "link_color": "#ed8933",
+            "background_color": "",
+            "feed_id": "",
+            "html_area": ""
+          }
+        }
+      },
+      "block_order": [
+        "instafeed_app_block_Lm4dJE"
+      ],
+      "settings": {}
     }
   },
   "order": [
-    "9c62f9cb-6847-4a50-ab6a-637fd5978dd3",
-    "924a697c-ea5b-4baa-a03f-488e2b8692e2",
-    "article_highlight_Y8YA4V",
-    "ee5e2bca-9f41-4af0-b0fb-e0bb5733e72a",
-    "rich_text_8MzY9X",
-    "featured_articles_LzdT39",
-    "featured_events_TPia4E",
-    "rich_text_RnHtpg",
-    "floating_testimonials_rHJX4d"
+    "split_screen_slider_R3zQCG",
+    "featured_collection_YCzWJf",
+    "releases_pHU7Rr",
+    "product_masonry_Fnqqrw",
+    "video_background_eCcVXP",
+    "rotating_slider_7yhr3n",
+    "shop_the_look_yJ96E3",
+    "virtual_try_on_nBhXAa",
+    "in_store_features_events_PYU3XM",
+    "latest_features_f6y9et",
+    "image_text_column_rhg67G",
+    "floating_testimonials_KCBbUg",
+    "perspective_slider_VCQ6DF",
+    "custom_liquid_WyGgiH",
+    "1756838107933102fa"
   ]
 }

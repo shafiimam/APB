@@ -11,63 +11,60 @@
   "type": "header",
   "name": "t:sections.refactor_words.labels.header_group",
   "sections": {
-    "header": {
-      "type": "header",
+    "announcement": {
+      "type": "announcement-bar",
       "blocks": {
-        "promo_items_7BknAP": {
-          "type": "promo-items",
+        "content": {
+          "type": "content",
           "settings": {
-            "menu_handle": "shop",
-            "show_promotion_block_1": false,
-            "promotion_image_1": "shopify://shop_images/AF1REALTREEBROWNMIDSOLE-7.jpg",
-            "promotion_image_link_1": "",
-            "promotion_content_1": "Lead customers to your best offers",
-            "promotion_image_button_label_1": "",
-            "promotion_image_button_link_1": "",
-            "promotion_image_button_target_1": false,
-            "show_promotion_block_2": false,
-            "promotion_image_link_2": "",
-            "promotion_content_2": "Link great product stories",
-            "promotion_image_button_label_2": "",
-            "promotion_image_button_link_2": "",
-            "promotion_image_button_target_2": false
+            "text": "FREE US DOMESTIC SHIPPING ONLINE. NOW THROUGH 9.22.",
+            "link": "",
+            "target": false
           }
         }
       },
       "block_order": [
-        "promo_items_7BknAP"
+        "content"
       ],
+      "disabled": true,
       "settings": {
-        "logo_src": "shopify://shop_images/LOOP_LOGO_BLACK.svg",
-        "logo_height": 78,
-        "logo_mobile_src": "shopify://shop_images/LOOP_LOGO_BLACK.svg",
-        "logo_mobile_height": 42,
-        "logo_center_absolute": true,
-        "main_linklist": "header-menu",
-        "style": "one-row",
-        "menu_type": "classic",
-        "alignment": "left",
-        "icons_labels": "icons",
-        "icons_layout": "compact",
-        "header_custom_padding_select": false,
-        "menu_text_size": "text-size--18",
-        "menu_bold_text": false,
-        "submenu_layout": "fourth",
-        "submenu_titles": "em-item",
-        "submenu_bold_text": true,
-        "sticky_header_behavior": "always",
-        "show_search": true,
-        "show_cart": true,
-        "show_account": true,
-        "show_country_selector": true,
-        "show_locale_selector": false,
-        "color_scheme": "scheme1",
-        "disable_section_bottom_border": false,
-        "limit_inner_borders_width": true
+        "visibility": "all",
+        "bar_txtcolor": "#ffffff",
+        "bar_bgcolor": "#111111",
+        "bar_bordercolor": "rgba(0,0,0,0)"
       }
+    },
+    "header": {
+      "type": "header",
+      "settings": {
+        "logo_src": "shopify://shop_images/LOOP_LOGO_2.png",
+        "logo_inverted_src": "shopify://shop_images/SS-logo-white_8d1e4185-4ed3-4f10-9abb-3baac11067ec.png",
+        "logo_height": 50,
+        "main_linklist": "new-menu-2025",
+        "menu_style": "minimal",
+        "menu_sticky": "sticky",
+        "menu_hide_border": true,
+        "collection_linklist": "",
+        "show_collection_image": false,
+        "show_promotion_block": false,
+        "promotion_header": "",
+        "promotion_content": "",
+        "promotion_button_label": "",
+        "promotion_button_link": "",
+        "promotion_color_txt": "#000000",
+        "promotion_color_bg": "#f3f3f3",
+        "show_locale_selector": true,
+        "show_country_selector": true
+      }
+    },
+    "breadcrumb": {
+      "type": "breadcrumb",
+      "settings": {}
     }
   },
   "order": [
-    "header"
+    "announcement",
+    "header",
+    "breadcrumb"
   ]
 }

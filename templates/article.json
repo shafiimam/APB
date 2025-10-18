@@ -9,46 +9,33 @@
  */
 {
   "sections": {
-    "main-article": {
+    "main": {
       "type": "main-article",
+      "blocks": {
+        "social_sharing": {
+          "type": "social_sharing",
+          "settings": {}
+        },
+        "blog_navigation": {
+          "type": "blog_navigation",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "social_sharing",
+        "blog_navigation"
+      ],
       "settings": {
+        "layout": "title-on-left with-image",
+        "mobile_overlay_background": "rgba(0,0,0,0)",
+        "mobile_overlay_text": "rgba(0,0,0,0)",
         "blog_show_date": true,
-        "blog_show_author": true,
-        "blog_show_comments": true,
-        "show_image": true,
-        "image_width": "one-half",
-        "image_alignment": "center",
-        "media_shape": "9999px 9999px 9999px 9999px",
-        "content_width": "one-half",
-        "content_alignment": "center",
-        "text_font": "text-font--body",
-        "text_size": "text-size--40",
-        "text_line_height": "text-line-height--default"
-      }
-    },
-    "main-article-comments": {
-      "type": "main-article-comments",
-      "settings": {
-        "comments_size_limit": 30,
-        "color_scheme": "",
-        "disable_section_bottom_border": false
-      }
-    },
-    "main-article-navigation": {
-      "type": "main-article-navigation",
-      "settings": {
-        "blog_show_image": true,
-        "media_shape": "9999px 9999px 9999px 9999px",
-        "blog_previous": "",
-        "blog_next": "",
-        "color_scheme": "",
-        "disable_section_bottom_border": false
+        "blog_show_author": false,
+        "blog_show_comments": false
       }
     }
   },
   "order": [
-    "main-article",
-    "main-article-comments",
-    "main-article-navigation"
+    "main"
   ]
 }

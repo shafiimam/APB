@@ -13,10 +13,11 @@
       "title": "Halaman tidak ditemukan",
       "subtitle": "Halaman yang Anda cari tidak dapat ditemukan",
       "search_placeholder": "Cari produk...",
-      "continue_browsing": "Lanjutkan menjelajah"
+      "continue_browsing": "Lanjutkan menjelajah",
+      "search": "Cari toko kami"
     },
     "sharing": {
-      "title": "Bagikan:",
+      "title": "Bagikan",
       "facebook": "Facebook",
       "twitter": "X (Twitter)",
       "pinterest": "Pinterest",
@@ -26,8 +27,7 @@
     "newsletter": {
       "email_label": "Masukkan email Anda",
       "submit_label": "Kirim",
-      "confirmation": "Terima kasih sudah berlangganan!",
-      "title": "Buletin"
+      "confirmation": "Terima kasih sudah berlangganan!"
     },
     "contact_form": {
       "title": "Hubungi kami",
@@ -37,7 +37,10 @@
       "message_label": "Pesan",
       "subject_label": "Subjek",
       "submit_label": "Kirim",
-      "success_message": "Terima kasih sudah menghubungi kami! Kami akan menghubungi Anda sesegera mungkin."
+      "success_message": "Terima kasih sudah menghubungi kami! Kami akan menghubungi Anda sesegera mungkin.",
+      "map": {
+        "google_maps_link": "Buka di Google Maps"
+      }
     },
     "password_page": {
       "login_form_heading": "Masuk ke toko menggunakan kata sandi",
@@ -62,20 +65,15 @@
       "logged_out": "Masuk"
     },
     "breadcrumb": {
-      "404": "404",
       "homepage": "Beranda",
       "collections": "Koleksi",
-      "search": "Mencari",
+      "search": "Cari hasil untuk \"{{ terms }}\"",
       "blog": "Blog",
-      "account": {
-        "title": "Akun",
-        "addresses": "Alamat",
-        "orders": "Pesanan"
-      },
+      "account": "Akun",
       "cart": "Keranjang"
     },
     "date_format": {
-      "month_day_year": "%b %d, %Y",
+      "month_day_year": "%m.%d.%Y",
       "days": "Hari",
       "hours": "Jam",
       "minutes": "Menit",
@@ -92,10 +90,10 @@
       "item_added": "Item ditambahkan ke keranjang Anda",
       "increase_quantity": "Tambah kuantitas",
       "decrease_quantity": "Kurangi kuantitas",
-      "open_menu": "Menu",
+      "open_menu": "Buka menu",
       "open_filters": "Buka filter",
       "open_search": "Buka pencarian",
-      "open_cart": "Keranjang Belanja",
+      "open_cart": "Buka keranjang",
       "close_sidebar": "Tutup bilah samping",
       "close_popup": "Tutup sembulan",
       "skip_to_content": "Langsung ke konten",
@@ -104,8 +102,8 @@
       "close": "Tutup",
       "back": "Kembali",
       "play_video": "Putar video",
-      "language_dropdown_label": "Pilih bahasa",
-      "country_dropdown_label": "Pilih mata uang",
+      "language_dropdown_label": "Bahasa",
+      "country_dropdown_label": "Negara/kawasan",
       "quantity": "Kuantitas",
       "price": {
         "regular": "Harga normal",
@@ -120,37 +118,59 @@
       "rating": "nilai",
       "rating_info": "Nilai: {{ rating_value }} dari {{ rating_max }}",
       "form_error": "Kesalahan",
-      "go_to_top": "Ke atas",
+      "go_to_top": "Pergi ke atas",
       "top": "Atas",
       "slide": "Tampilkan slide {{ count }}",
       "next_slide": "Slide berikutnya",
-      "previous_slide": "Slide sebelumnya",
-      "time_left": "Waktu tersisa",
-      "show_more": "Tampilkan lebih banyak",
-      "show_less": "Tampilkan lebih sedikit",
-      "read_less": "Baca lebih sedikit",
-      "read_more": "Baca lebih lanjut",
-      "open_locales": "Pilih bahasa / mata uang"
+      "previous_slide": "Slide sebelumnya"
     },
     "cookies_popup": {
       "title": "Cookie",
       "content": "Situs web ini menggunakan cookie untuk memastikan Anda mendapatkan pengalaman terbaik di perangkat Anda.",
       "button_label": "Terima semua cookie",
-      "button_label_decline": "Tolak semua cookie",
-      "accept_button_label": "Terima",
-      "decline_button_label": "Menolak"
+      "button_label_decline": "Tolak semua cookie"
     },
     "onboarding": {
       "product_title": "Judul produk",
       "collection_title": "Judul koleksi",
       "author_name": "Nama Penulis",
       "article_title": "Judul artikel",
-      "seven_comments": "7 komentar"
+      "seven_comments": "7 komentar",
+      "vendor_name": "Vendor"
     },
-    "form": {
-      "thank_you": "Terima kasih!",
-      "warning": "Peringatan!"
-    }
+    "navigation": {
+      "promotion": "Promosi",
+      "account": "Akun",
+      "login": "Masuk",
+      "logout": "Keluar"
+    },
+    "search": {
+      "title": "Cari",
+      "search_page_title": "Cari toko kami",
+      "search_results_title": "Hasil pencarian",
+      "placeholder": "Masukkan kata kunci",
+      "collection_results_title": "Koleksi",
+      "page_results_title": "Halaman",
+      "article_results_title": "Dari jurnal",
+      "search_for_html": "Cari <strong>\"{{ terms }}\"</strong>",
+      "try_again": "Coba lagi dengan kata kunci yang berbeda.",
+      "search_button_label": "Cari",
+      "search_again_button_label": "Cari lagi",
+      "results_for_html": {
+        "one": "{{ count }} hasil untuk <strong>\"{{ terms }}\"</strong>",
+        "other": "{{ count }} hasil untuk <strong>\"{{ terms }}\"</strong>"
+      }
+    },
+    "paginate": {
+      "next_page": "Halaman Berikutnya",
+      "previous_page": "Halaman Sebelumnya"
+    },
+    "accept": "Terima",
+    "time_left": "Waktu tersisa",
+    "shop_now": "Belanja Sekarang",
+    "share_label": "Bagikan:",
+    "payment_methods": "Metode pembayaran yang didukung",
+    "social_profiles": "Ikuti kami di media sosial"
   },
   "collections": {
     "title": "Koleksi",
@@ -168,24 +188,29 @@
     },
     "max_price_html": "Harga tertinggi adalah {{ price }}",
     "product_count": {
-      "one": "Menampilkan {{ product_count }} dari {{ count }} produk",
-      "other": "Menampilkan {{ product_count }} dari {{ count }} produk"
+      "one": "{{ product_count }} dari {{ count }} produk",
+      "other": "{{ product_count }} dari {{ count }} produk"
     },
     "product_count_simple": {
-      "one": "Menampilkan {{ count }} produk",
-      "other": "Menampilkan {{ count }} produk"
+      "one": "{{ count }} produk",
+      "other": "{{ count }} produk"
     },
     "reset": "Atur ulang",
     "sort_button": "Urutkan",
-    "sort_by_label": "Urutkan berdasarkan",
+    "sort_by_label": "Urutkan berdasarkan:",
     "to": "Ke",
     "use_fewer_filters_html": "Gunakan lebih sedikit filter atau <a class=\"{{ class }}\" href=\"{{ link }}\">hapus semua</a>",
     "view_all_products": "Lihat semua produk",
     "no_collections": "Maaf, saat ini tidak ada koleksi di toko ini.",
     "match_all_label": "Cocokkan semua",
-    "refine": "Perbaiki",
-    "view_all_collections": "Lihat semua lokasi",
-    "active_filters": "Filter aktif:"
+    "navigation": {
+      "previous": "Sebelumnya",
+      "next": "Berikutnya"
+    },
+    "results_with_count": {
+      "one": "{{ count }) hasil",
+      "other": "{{ count }) hasil"
+    }
   },
   "products": {
     "grid": {
@@ -199,13 +224,7 @@
       "save_amount_html": "Hemat {{ amount }}",
       "save_up_to_amount_html": "Hemat hingga {{ amount }}",
       "save_percent": "Hingga {{ percent }}",
-      "choose_variant_first": "Pilih opsi",
-      "select_variant": "Memilih {{ variant }}",
-      "color_variants_count": {
-        "one": "{{ count }} warna tersedia",
-        "other": "{{ count }} warna tersedia"
-      },
-      "loading": "Memuat..."
+      "vendor_html": "oleh {{ vendor }}"
     },
     "page": {
       "sku": "SKU: ",
@@ -215,22 +234,20 @@
       "inventory": {
         "sold_out_variant": "Habis terjual",
         "unavailable_variant": "Tidak tersedia",
-        "one_product": "Hanya satu produk tersisa!",
-        "few_products": "Stok tinggal sedikit! Hanya {{ count }} produk yang tersisa",
+        "one_product": "Hanya tersisa satu produk!",
+        "few_products": "Ada {{ count }} produk yang tersisa",
         "many_products": "Ada {{ count }} produk yang tersisa",
-        "enough_products": "Ada cukup produk tersedia",
-        "no_products": "Sementara stok habis",
-        "preorder": "Produk ini sudah habis, tetapi Anda masih bisa memesannya.",
-        "preoder": "Produk ini sudah habis, tetapi Anda masih bisa memesannya."
+        "enough_products": "Produk ini tersedia",
+        "no_products": "Tidak ada produk yang tersisa",
+        "preorder": "Produk ini sudah habis, tetapi Anda masih bisa memesannya."
       },
       "add_to_cart_button": "Tambahkan ke keranjang",
       "choose_options_button": "Pilih opsi",
       "preorder_button": "Pre-Order",
       "share_link": "Bagikan",
       "reviews_count": {
-        "one": "1 ulasan",
-        "other": "{{ count }} ulasan",
-        "none": "Belum ada ulasan"
+        "one": "{{ count }} ulasan",
+        "other": "{{ count }} ulasan"
       },
       "loading_reviews": "memuat lebih banyak ulasan",
       "include_taxes": "Termasuk pajak.",
@@ -238,30 +255,23 @@
       "required_line_item": "Kolom ini wajib diisi",
       "view_in_space": "Lihat di ruang Anda",
       "view_in_space_label": "Lihat di ruang Anda, muat barang di jendela augmented reality",
-      "sales_amount_html": "Anda menghemat {{ amount }}",
-      "variants": "Varian"
+      "no_reviews": "Tidak ada ulasan untuk produk ini. Jadilah yang pertama meninggalkan ulasan!",
+      "select_variant": "Pilih {{ variant }}"
     },
     "featured_product": {
       "mobile_title": "Produk unggulan",
-      "view_product_details": "Lihat detail produk"
-    },
-    "bundles": {
-      "title": "Isi bundel",
-      "add_product_to_bundle": "Tambahkan pada bundel",
-      "add_bundle_to_cart": "Tambahkan pada troli",
-      "choose_products_first": "Pilih produk terlebih dahulu",
-      "add_all_to_cart": "Tambahkan semua pada troli"
+      "view_product_details": "Lihat halaman produk"
     }
   },
   "cart": {
-    "title": "Troli",
-    "total": "Total",
-    "subtotal": "Subtotal",
+    "title": "Keranjang Belanja",
+    "total": "Total:",
+    "subtotal": "Subtotal:",
     "discount": "Diskon",
-    "discounts": "Diskon",
+    "discounts": "Diskon:",
     "checkout": "Checkout",
     "update": "Perbarui keranjang",
-    "note": "Instruksi pesanan",
+    "note": "Instruksi khusus untuk penjual",
     "policies": {
       "taxes_and_shipping_policy_at_checkout_html": "Pajak dan <a href=\"{{ link }}\">pengiriman</a> dihitung saat checkout",
       "taxes_included_but_shipping_at_checkout": "Sudah termasuk pajak dan biaya pengiriman dihitung saat checkout",
@@ -299,12 +309,7 @@
       "quantity": "Kuantitas",
       "total": "Total"
     },
-    "discount_codes_label": "Kode diskon",
-    "discount_code_error": "Kode diskon tidak dapat diterapkan pada keranjang Anda",
-    "remove_discount_code": "Hapus kode diskon: {{ code }}",
-    "continue_shopping": "Lanjutkan berbelanja",
-    "quick_buy_product": "Beli sekarang",
-    "quick_view_product": "Lihat produk"
+    "quick_buy": "Beli cepat"
   },
   "blog": {
     "grid": {
@@ -312,7 +317,7 @@
         "one": "{{ count }} komentar",
         "other": "{{ count }} komentar"
       },
-      "tags_label": "Tag",
+      "tags_label": "Ditandai dengan:",
       "read_more_label": "Teruskan membaca",
       "no_articles_text": "Saat ini tidak ada artikel di blog ini.",
       "tags_dropdown": {
@@ -320,7 +325,10 @@
       }
     },
     "article": {
-      "comments_list_title": "Komentar",
+      "comments_list_title": {
+        "one": "{{ count }} Komentar",
+        "other": "{{ count }} Komentar"
+      },
       "comment_under_moderation": "Komentar Anda berhasil diposting. Kami akan menerbitkannya sebentar lagi, karena blog kami dimoderasi.",
       "comment_posted": "Komentar Anda berhasil diposting! Terima kasih!",
       "no_comments_message": "Tidak ada komentar untuk artikel ini. Jadilah orang pertama yang meninggalkan pesan!",
@@ -331,7 +339,9 @@
       "comments_form_submit_label": "Kirim Komentar",
       "comments_notice": "Harap diperhatikan: komentar harus disetujui sebelum diterbitkan",
       "previous_article_link": "Artikel sebelumnya",
-      "next_article_link": "Artikel berikutnya"
+      "next_article_link": "Artikel berikutnya",
+      "author": "oleh {{ author }}",
+      "comment_meta_html": "{{ author }} pada {{ date }}"
     },
     "view_all_articles": "Kunjungi blog"
   },
@@ -362,29 +372,26 @@
       "search_button_label": "Cari",
       "search_again_button_label": "Cari lagi",
       "continue_browsing": "Lanjutkan menjelajah"
-    },
-    "drawer": {
-      "title": "Mencari",
-      "placeholder": "Ketik kata kunci..."
     }
   },
   "customers": {
     "account_page": {
-      "title": "Akun",
+      "title": "Akun saya",
       "subtitle": "Riwayat Pesanan",
       "orders_table": {
         "order": "Pesanan",
         "date": "Tanggal",
-        "payment_status": "Pembayaran",
-        "fulfillment_status": "Penyelesaian",
+        "payment_status": "Status Pembayaran",
+        "fulfillment_status": "Status Pemenuhan",
         "total": "Total",
-        "view_order": "Lihat pesanan"
+        "view_order": "Lihat pesanan",
+        "title": "Pesanan"
       },
       "no_orders_message": "Anda belum membuat pesanan.",
       "account_details_title": "Detail Akun",
       "account_details_subtitle": "Alamat",
       "view_addresses_link": "Lihat Alamat",
-      "view_order_button_label": "Lihat pesanan"
+      "return_link": "Kembali"
     },
     "account_activation_page": {
       "title": "Aktifkan Akun",
@@ -401,7 +408,7 @@
       "form_login_button": "Masuk",
       "form_logout_button": "Keluar",
       "forgot_password_check": "Lupa kata sandi Anda?",
-      "new_customer_button": "Pelanggan Baru? Daftar!",
+      "new_customer_button": "Pelanggan baru?",
       "guest_check": "Lanjutkan sebagai tamu",
       "guest_button": "Ayo mulai",
       "password_reset": {
@@ -411,7 +418,8 @@
         "submit_button": "Kirim",
         "cancel_button": "Batal",
         "success_message": "Kami telah mengirim email dengan tautan untuk memperbarui kata sandi Anda."
-      }
+      },
+      "sign_up_label": "Daftar"
     },
     "password_reset_page": {
       "title": "Atur ulang kata sandi Anda",
@@ -432,7 +440,7 @@
       }
     },
     "addresses_page": {
-      "title": "Alamat",
+      "title": "Akun saya",
       "subtitle": "Buku Alamat",
       "add_address_link": "Tambahkan Alamat Baru",
       "edit_address_link": "Edit",
@@ -454,14 +462,15 @@
         "add_button": "Tambahkan Alamat",
         "update_button": "Perbarui Alamat",
         "set_as_default_check": "Tetapkan sebagai Alamat Default?",
-        "delete_check": "Anda yakin ingin menghapus alamat ini?"
+        "delete_check": "Anda yakin ingin menghapus alamat ini?",
+        "cancel_button": "Batal"
       },
       "return": "Kembali ke halaman akun"
     },
     "orders_page": {
-      "title": "Pesanan",
+      "title": "Pesanan {{ name }}",
       "subtitle": "Pesanan",
-      "placed_order": "Dibuat pada",
+      "placed_order": "Dibuat pada {{ date }}",
       "cancelled": "Pesanan Dibatalkan pada {{ date }}",
       "cancelled_reason": "Alasan: {{ reason }}",
       "orders_table": {
@@ -479,7 +488,7 @@
       "billing_title": "Informasi Penagihan",
       "billing_status": "Status Pembayaran",
       "shipping_title": "Informasi Pengiriman",
-      "shipping_status": "Status Pemenuhan:"
+      "shipping_status": "Status Pemenuhan"
     }
   },
   "gift_card": {
@@ -500,16 +509,19 @@
     }
   },
   "store_availability": {
-    "view_store_info": "Detail toko",
+    "view_store_info": "Lihat informasi toko",
     "check_other_stores": "Periksa ketersediaan di toko lain",
     "pick_up_available": "Tersedia pengambilan",
     "pick_up_currently_unavailable": "Pengambilan tidak tersedia saat ini",
     "pick_up_available_at_html": "Pengambilan tersedia di <strong>{{ location_name }}</strong>",
     "pick_up_unavailable_at_html": "Pengambilan saat ini tidak tersedia di <strong>{{ location_name }}</strong>",
     "invalid_location_address": "Hubungi toko untuk mengonfirmasi alamat",
-    "refresh": "Segarkan",
-    "available_for_pickup": "Tersedia untuk diambil",
-    "unavailable_for_pickup": "Produk ini tidak tersedia untuk diambil di toko mana pun",
-    "checking_availability": "Memeriksa ketersediaan pengambilan lokal"
+    "refresh": "Segarkan"
+  },
+  "sidebar": {
+    "menu_title": "Menu",
+    "search_title": "Cari",
+    "filtering_title": "Saring hasil",
+    "cart_title": "Keranjang"
   }
 }

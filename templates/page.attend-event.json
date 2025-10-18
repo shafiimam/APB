@@ -1,0 +1,702 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "layout": "split",
+        "text": ""
+      }
+    },
+    "besocial_hero_zDHDNh": {
+      "type": "besocial-hero",
+      "blocks": {
+        "heading_text_VFq3c4": {
+          "type": "heading_text",
+          "settings": {
+            "heading": "Attend An Event",
+            "text": "<p>beSOCIAL is a creative hub and community space designed to spark authentic connections between Social Status and its communities. From workshops and cultural gatherings to a diverse slate of events, it’s a free space for people to make their own, meeting, sharing ideas, pursuing passions, and building lasting relationships. Remember, Talk Is Free, beSOCIAL.</p>"
+          }
+        },
+        "button_fTDRRw": {
+          "type": "button",
+          "settings": {
+            "button_text": "Upcoming Events",
+            "button_link": "#coming_events",
+            "book_form": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_text_VFq3c4",
+        "button_fTDRRw"
+      ],
+      "name": "Be Social Hero",
+      "settings": {
+        "background_image": "shopify://shop_images/besocial-hero.png",
+        "logo": "shopify://shop_images/besocial-logo-light.png"
+      }
+    },
+    "rich_text_YdCn3T": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_X8Ywhe": {
+          "type": "heading",
+          "settings": {
+            "heading": "Culture lives here.",
+            "seo_h_tag": "h2"
+          }
+        },
+        "text_3yGGyk": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Every month across our spaces we host community driven events that reflect the unique energy of each city. From sneaker drops and performances to book clubs, conversations, and culinary takeovers, Social Status events are built around the pillars that shape culture including innovation, design, conversation, food, sport, lifestyle, and sound. When you attend you are not just showing up. You are joining a collective moment that blends creativity with community. Every event is passion led, authentic, and designed to spark connection. See what is happening next and pull up to an experience where you belong.  When a user selects View More Events, it should go to the Coming Up/Browse All Events sections by city. </p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_X8Ywhe",
+        "text_3yGGyk"
+      ],
+      "custom_css": [
+        "h2 {text-align: center;}"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "title": "",
+        "btn_label": "",
+        "btn_url": "",
+        "desktop_image_positioning": "image-on-left",
+        "bg_overlay": false,
+        "custom_background": "rgba(0,0,0,0)",
+        "custom_text": "rgba(0,0,0,0)",
+        "seo_h_tag": "h2"
+      }
+    },
+    "list_column_mP47Dk": {
+      "type": "list-column",
+      "blocks": {
+        "list_item_kHhH7m": {
+          "type": "list_item",
+          "settings": {
+            "item_text": "Atlanta,",
+            "item_text_2": "GA",
+            "button_link": "/pages/besocial?filter=atlanta",
+            "button_text": "Featured Events",
+            "hover_image": "shopify://shop_images/Atlanta-img.jpg"
+          }
+        },
+        "list_item_UKPF9r": {
+          "type": "list_item",
+          "settings": {
+            "item_text": "BALTIMORE",
+            "item_text_2": ", MD",
+            "button_link": "/pages/besocial?filter=baltimore",
+            "button_text": "Featured Events",
+            "hover_image": "shopify://shop_images/baltimoree.jpg"
+          }
+        },
+        "list_item_VkyMyP": {
+          "type": "list_item",
+          "settings": {
+            "item_text": "Charlotte,",
+            "item_text_2": "NC",
+            "button_link": "/pages/besocial?filter=charlotte",
+            "button_text": "Featured Events",
+            "hover_image": "shopify://shop_images/Charlotte-img.jpg"
+          }
+        },
+        "list_item_nBGzYX": {
+          "type": "list_item",
+          "settings": {
+            "item_text": "DETROIT",
+            "item_text_2": ", MI",
+            "button_link": "/pages/besocial?filter=detroit",
+            "button_text": "Featured Events",
+            "hover_image": "shopify://shop_images/detroitbesocial.jpg"
+          }
+        },
+        "list_item_xbHzbC": {
+          "type": "list_item",
+          "settings": {
+            "item_text": "Greensboro",
+            "item_text_2": ", NC",
+            "button_link": "/pages/besocial?filter=greensboro",
+            "button_text": "Featured Events",
+            "hover_image": "shopify://shop_images/Greensboro-img.jpg"
+          }
+        },
+        "list_item_K6i4nA": {
+          "type": "list_item",
+          "settings": {
+            "item_text": "Houston,",
+            "item_text_2": "TX",
+            "button_link": "/pages/besocial?filter=houston",
+            "button_text": "Featured Events",
+            "hover_image": "shopify://shop_images/Houston-img.jpg"
+          }
+        },
+        "list_item_U8UrwK": {
+          "type": "list_item",
+          "settings": {
+            "item_text": "Pittsburgh",
+            "item_text_2": ", PA",
+            "button_link": "/pages/besocial?filter=pittsburgh",
+            "button_text": "Featured Events",
+            "hover_image": "shopify://shop_images/Pittsburgh-img.jpg"
+          }
+        },
+        "list_item_UwmHaT": {
+          "type": "list_item",
+          "settings": {
+            "item_text": "RALEIGH",
+            "item_text_2": ", NC",
+            "button_link": "/pages/besocial?filter=raleigh",
+            "button_text": "Featured Events",
+            "hover_image": "shopify://shop_images/Raleigh_e585f5a3-dfec-45a6-98c8-cbc95a1e0cb6.png"
+          }
+        },
+        "list_item_XT8qPW": {
+          "type": "list_item",
+          "settings": {
+            "item_text": "TAMPA BAY",
+            "item_text_2": ", FL",
+            "button_link": "shopify://pages/our-stores",
+            "button_text": "Featured Events",
+            "hover_image": "shopify://shop_images/TB_acb88b1b-036e-4fc2-9ef5-1449771fa29e.png"
+          }
+        }
+      },
+      "block_order": [
+        "list_item_kHhH7m",
+        "list_item_UKPF9r",
+        "list_item_VkyMyP",
+        "list_item_nBGzYX",
+        "list_item_xbHzbC",
+        "list_item_K6i4nA",
+        "list_item_U8UrwK",
+        "list_item_UwmHaT",
+        "list_item_XT8qPW"
+      ],
+      "name": "List Column",
+      "settings": {
+        "separate_section_with_border": false
+      }
+    },
+    "events_slider_rF3xgT": {
+      "type": "events-slider",
+      "blocks": {
+        "city_filter_mBEeLf": {
+          "type": "city_filter",
+          "settings": {
+            "btn_text": "CHARLOTTE",
+            "btn_tag": "CHARLOTTE"
+          }
+        },
+        "city_filter_PhprAf": {
+          "type": "city_filter",
+          "settings": {
+            "btn_text": "GREENSBORO",
+            "btn_tag": "GREENSBORO"
+          }
+        },
+        "city_filter_q9VGah": {
+          "type": "city_filter",
+          "settings": {
+            "btn_text": "BALTIMORE",
+            "btn_tag": "BALTIMORE"
+          }
+        },
+        "city_filter_nMDmHg": {
+          "type": "city_filter",
+          "settings": {
+            "btn_text": "HOUSTON",
+            "btn_tag": "HOUSTON"
+          }
+        },
+        "city_filter_MGRTDA": {
+          "type": "city_filter",
+          "settings": {
+            "btn_text": "PITTSBURGH",
+            "btn_tag": "PITTSBURGH"
+          }
+        },
+        "city_filter_3L9NJq": {
+          "type": "city_filter",
+          "settings": {
+            "btn_text": "DETROIT",
+            "btn_tag": "DETROIT"
+          }
+        },
+        "city_filter_gTrJan": {
+          "type": "city_filter",
+          "settings": {
+            "btn_text": "TAMPA",
+            "btn_tag": "TAMPA"
+          }
+        },
+        "city_filter_GzgNTw": {
+          "type": "city_filter",
+          "settings": {
+            "btn_text": "ATLANTA",
+            "btn_tag": "ATLANTA"
+          }
+        }
+      },
+      "block_order": [
+        "city_filter_mBEeLf",
+        "city_filter_PhprAf",
+        "city_filter_q9VGah",
+        "city_filter_nMDmHg",
+        "city_filter_MGRTDA",
+        "city_filter_3L9NJq",
+        "city_filter_gTrJan",
+        "city_filter_GzgNTw"
+      ],
+      "name": "Events Slider",
+      "settings": {
+        "blog": "blog-events",
+        "events_coming": "Upcoming Events",
+        "btn_coming": "Show All Events",
+        "btn_hide_coming": "Hide Upcoming Events",
+        "events_auto_play": false,
+        "events_bg_color": "rgba(0,0,0,0)",
+        "events_overlay_color": "linear-gradient(0deg, rgba(255, 142, 0, 0.2), rgba(0, 0, 0, 0.3) 100%)",
+        "events_text_color": "#ffffff",
+        "events_card_text_color": "#ffffff",
+        "events_path_color": "#bcbcbc",
+        "events_text_alignment": "center",
+        "events_slider_height": 350,
+        "events_slide_width": 400,
+        "events_slide_height": 250,
+        "events_initial_index": 3,
+        "show_events_controls": true,
+        "pagination_limit": 1000
+      }
+    },
+    "flagship_programs_nEJVzL": {
+      "type": "flagship-programs",
+      "blocks": {
+        "flagship_Wx8dpm": {
+          "type": "flagship",
+          "settings": {
+            "title": "<p><strong>BRAND</strong>(ED)</p>",
+            "text": "<p>Creative collaborations with our brand partners to both help the community and raise brand awareness.</p>"
+          }
+        },
+        "flagship_N3gYWT": {
+          "type": "flagship",
+          "settings": {
+            "title": "<p><strong>FREE</strong> GAME</p>",
+            "text": "<p>A platform where we educate our community on topics that aren’t regularly spoken or brought to the forefront.</p>"
+          }
+        },
+        "flagship_VrLR4U": {
+          "type": "flagship",
+          "settings": {
+            "title": "<p><strong>WOMEN </strong>WITHIN</p>",
+            "text": "<p>A series promoting and creating community through hands-on workshops and monthly meet-ups.</p>"
+          }
+        },
+        "flagship_WJKrMP": {
+          "type": "flagship",
+          "settings": {
+            "title": "<p><strong>BAG </strong>TALK</p>",
+            "text": "<p>Programs that focuses on financial literacy through mentorship and education.</p>"
+          }
+        },
+        "flagship_T74fDr": {
+          "type": "flagship",
+          "settings": {
+            "title": "<p><strong>PRODUCT</strong> SWAP</p>",
+            "text": "<p>A program creating pathways to legal entreprenurship for those who desire to leave street activites as means of income.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "flagship_Wx8dpm",
+        "flagship_N3gYWT",
+        "flagship_VrLR4U",
+        "flagship_WJKrMP",
+        "flagship_T74fDr"
+      ],
+      "name": "Flagship Programs",
+      "settings": {
+        "flagship_image": "shopify://shop_images/rad_champion_2_5-18-22_1.jpg",
+        "flagship_title": "FLAGSHIP PROGRAMS"
+      }
+    },
+    "media_grid_tgC8EG": {
+      "type": "media-grid",
+      "blocks": {
+        "image_d6UDMr": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/SSCLUBRUN.png",
+            "column_count": "3",
+            "row_count": 1,
+            "title": "",
+            "heading_tag": "h4",
+            "content": "",
+            "link_text": "",
+            "link_url": "",
+            "link_style": "link",
+            "text_position": "place-self-center text-center",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0
+          }
+        },
+        "image_hqCW89": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/AIR_MAX_SS_0126a272-dc74-4765-882e-d85c3d82eb16.jpg",
+            "column_count": "3",
+            "row_count": 2,
+            "title": "",
+            "heading_tag": "h4",
+            "content": "",
+            "link_text": "",
+            "link_url": "",
+            "link_style": "link",
+            "text_position": "place-self-center text-center",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0
+          }
+        },
+        "image_qaGc3G": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/SSNIKEEVENT.png",
+            "column_count": "3",
+            "row_count": 1,
+            "title": "",
+            "heading_tag": "h4",
+            "content": "",
+            "link_text": "",
+            "link_url": "",
+            "link_style": "link",
+            "text_position": "place-self-center text-center",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0
+          }
+        },
+        "image_q6f3wB": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/SS95.png",
+            "column_count": "3",
+            "row_count": 2,
+            "title": "",
+            "heading_tag": "h4",
+            "content": "",
+            "link_text": "",
+            "link_url": "",
+            "link_style": "link",
+            "text_position": "place-self-center text-center",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0
+          }
+        },
+        "image_m8VDEP": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/SS_Welcome_run.png",
+            "column_count": "3",
+            "row_count": 2,
+            "title": "",
+            "heading_tag": "h4",
+            "content": "",
+            "link_text": "",
+            "link_url": "",
+            "link_style": "link",
+            "text_position": "place-self-center text-center",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0
+          }
+        },
+        "image_3p8x9w": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/SS_RUn_5_5e0e6439-b76e-46a7-a376-b9ebf43cfbc9.jpg",
+            "column_count": "3",
+            "row_count": 2,
+            "title": "",
+            "heading_tag": "h4",
+            "content": "",
+            "link_text": "",
+            "link_url": "",
+            "link_style": "link",
+            "text_position": "place-self-center text-center",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0
+          }
+        },
+        "image_KXNwxz": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/BESOCIAL_a0ce166c-a004-4738-9699-25dab93892b4.jpg",
+            "column_count": "3",
+            "row_count": 1,
+            "title": "",
+            "heading_tag": "h4",
+            "content": "",
+            "link_text": "",
+            "link_url": "",
+            "link_style": "link",
+            "text_position": "place-self-center text-center",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0
+          }
+        },
+        "image_RxXR8A": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/NIKEAMLEVISS.png",
+            "column_count": "3",
+            "row_count": 1,
+            "title": "",
+            "heading_tag": "h4",
+            "content": "",
+            "link_text": "",
+            "link_url": "",
+            "link_style": "link",
+            "text_position": "place-self-center text-center",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0
+          }
+        }
+      },
+      "block_order": [
+        "image_d6UDMr",
+        "image_hqCW89",
+        "image_qaGc3G",
+        "image_q6f3wB",
+        "image_m8VDEP",
+        "image_3p8x9w",
+        "image_KXNwxz",
+        "image_RxXR8A"
+      ],
+      "name": "Media Grid",
+      "settings": {
+        "section_width": "full",
+        "desktop_row_height": 250,
+        "mobile_row_height": 170,
+        "padding_top": 60,
+        "padding_bottom": 0,
+        "spacing": "xs",
+        "subheading": "",
+        "title": "Previous Events",
+        "content": "",
+        "text_alignment": "center"
+      }
+    },
+    "rich_text_XqMPwe": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_QyKDzA": {
+          "type": "heading",
+          "settings": {
+            "heading": "ATTEND AN EVENT",
+            "seo_h_tag": "h2"
+          }
+        },
+        "text_q3yWtp": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Use this text to share information about your brand with your customers. Describe a product, share announcements, or welcome customers to your store.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_QyKDzA",
+        "text_q3yWtp"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "title": "",
+        "btn_label": "",
+        "btn_url": "",
+        "desktop_image_positioning": "image-on-left",
+        "bg_overlay": false,
+        "custom_background": "rgba(0,0,0,0)",
+        "custom_text": "rgba(0,0,0,0)",
+        "seo_h_tag": "h2"
+      }
+    },
+    "besocial_locations_CEAh6p": {
+      "type": "besocial-locations",
+      "blocks": {
+        "af69fdbf-38ca-43b0-a118-c61b2e6eeab8": {
+          "type": "city",
+          "settings": {
+            "anchor": "charlotte",
+            "image": "shopify://shop_images/Charlotte-img.jpg",
+            "city_name": "Charlotte, NC",
+            "city_name_short": "CLT",
+            "gallery_image1": "shopify://shop_images/BESOCIAL_CARES_COOKOUT.jpg",
+            "description1": "<p>BESOCIAL CARES COOKOUT</p>",
+            "gallery_image2": "shopify://shop_images/COFFEE_COMPANY.jpg",
+            "description2": "<p>COFFEE & COMPANY</p>",
+            "gallery_image3": "shopify://shop_images/SIP_WITH_CONFIDENCE.jpg",
+            "description3": "<p>SIP WITH CONFIDENCE</p>",
+            "gallery_image4": "shopify://shop_images/QUARTER_LIFE_CRYSIS.jpg",
+            "description4": "<p>QUARTER LIFE CRYSIS</p>",
+            "description5": ""
+          }
+        },
+        "da7d41d7-001b-4c0a-85fd-20b0eac80de0": {
+          "type": "city",
+          "disabled": true,
+          "settings": {
+            "anchor": "atlanta",
+            "image": "shopify://shop_images/Atlanta-img.jpg",
+            "city_name": "Atlanta, GA",
+            "city_name_short": "ATL",
+            "gallery_image1": "shopify://shop_images/FREE_LUNCH_SCREENING.jpg",
+            "description1": "<p>FREE LUNCH SCREENING</p>",
+            "gallery_image2": "shopify://shop_images/Culture_Myxr-_Women_Appreciation_edition.jpg",
+            "description2": "<p>CULTURE MYXR WOMEN APPRECIATION EDITION</p>",
+            "gallery_image3": "shopify://shop_images/PROJECT_SWISH.jpg",
+            "description3": "<p>PROJECT WISH</p>",
+            "gallery_image4": "shopify://shop_images/WELLNESS_MONDAYS.jpg",
+            "description4": "<p>WELLNESS MONDAYS</p>",
+            "description5": ""
+          }
+        },
+        "0fee217a-3b2d-4fd7-b70c-cd671d14312b": {
+          "type": "city",
+          "disabled": true,
+          "settings": {
+            "anchor": "greensboro",
+            "image": "shopify://shop_images/Greensboro-img.jpg",
+            "city_name": "Greensboro, NC",
+            "city_name_short": "GSO",
+            "description1": "",
+            "gallery_image2": "shopify://shop_images/PAINT_DA_WORLD.jpg",
+            "description2": "<p>PAINT DA WORLD</p>",
+            "gallery_image3": "shopify://shop_images/Gordon_Parks_Documentary_Screening.jpg",
+            "description3": "<p>GORDON PARKS DOCUMENTARY</p>",
+            "gallery_image4": "shopify://shop_images/WORLD_RAN_BY_POWER_LISTENING_SESSION.jpg",
+            "description4": "<p>WORLD RAN BY POWER LISTENING SESSION</p>",
+            "description5": ""
+          }
+        },
+        "2ff55f83-987f-497d-89c2-4382dac5be1b": {
+          "type": "city",
+          "settings": {
+            "anchor": "houston",
+            "image": "shopify://shop_images/Houston-img.jpg",
+            "city_name": "Houston, TX",
+            "city_name_short": "HTX",
+            "gallery_image1": "shopify://shop_images/CHAMPIONSHIP_WATCH_PARTY.jpg",
+            "description1": "<p>CHAMPIONSHIP WATCH PARTY</p>",
+            "gallery_image2": "shopify://shop_images/THE_BEAUTY_OF_PR.jpg",
+            "description2": "<p>THE BEAUTY OF PR</p>",
+            "gallery_image3": "shopify://shop_images/J._REID_POP_UP.jpg",
+            "description3": "<p>J. REID POP UP</p>",
+            "description4": "",
+            "description5": ""
+          }
+        },
+        "33dd5bd0-7cb7-4ebe-aba1-c1cc4d9fb0c0": {
+          "type": "city",
+          "settings": {
+            "anchor": "pittsburgh",
+            "image": "shopify://shop_images/Pittsburgh-img.jpg",
+            "city_name": "Pittsburgh",
+            "city_name_short": "PGH",
+            "gallery_image1": "shopify://shop_images/PAINT_N_SIP.jpg",
+            "description1": "<p>PAINT 'N' SIP</p>",
+            "gallery_image2": "shopify://shop_images/TRAP_BINGO.jpg",
+            "description2": "<p>TRAP BINGO</p>",
+            "gallery_image3": "shopify://shop_images/WORLD_OF_ART_DAY.jpg",
+            "description3": "<p>WORLD OF ART DAY</p>",
+            "description4": "",
+            "description5": ""
+          }
+        }
+      },
+      "block_order": [
+        "af69fdbf-38ca-43b0-a118-c61b2e6eeab8",
+        "da7d41d7-001b-4c0a-85fd-20b0eac80de0",
+        "0fee217a-3b2d-4fd7-b70c-cd671d14312b",
+        "2ff55f83-987f-497d-89c2-4382dac5be1b",
+        "33dd5bd0-7cb7-4ebe-aba1-c1cc4d9fb0c0"
+      ],
+      "disabled": true,
+      "name": "BeSocial Locations",
+      "settings": {
+        "section_title": "City Highlight:"
+      }
+    },
+    "text_columns_with_icons_njggwt": {
+      "type": "text-columns-with-icons",
+      "blocks": {
+        "text_icon_RGCMdU": {
+          "type": "text-icon",
+          "settings": {
+            "title": "Delivery",
+            "body": "<p>Reliable shipping that keeps you in the loop from checkout to doorstep.</p>",
+            "label": "",
+            "link": "",
+            "select_icon": "earth-globe",
+            "custom_icon": "shopify://shop_images/carbon_delivery.png"
+          }
+        },
+        "text_icon_wKtLqz": {
+          "type": "text-icon",
+          "settings": {
+            "title": "RETURNS & EXCHANGES",
+            "body": "<p>A smooth, flexible process designed to match the ease of your shopping experience.</p>",
+            "label": "",
+            "link": "",
+            "select_icon": "earth-globe",
+            "custom_icon": "shopify://shop_images/streamline_return-2.png"
+          }
+        },
+        "text_icon_tP9ANK": {
+          "type": "text-icon",
+          "settings": {
+            "title": "Customer Service",
+            "body": "<p>Real support from real people—ready to help with anything you need.</p>",
+            "label": "",
+            "link": "",
+            "select_icon": "earth-globe",
+            "custom_icon": "shopify://shop_images/ph_chat.png"
+          }
+        }
+      },
+      "block_order": [
+        "text_icon_RGCMdU",
+        "text_icon_wKtLqz",
+        "text_icon_tP9ANK"
+      ],
+      "settings": {
+        "custom_background": "rgba(0,0,0,0)",
+        "custom_text": "rgba(0,0,0,0)",
+        "seo_h_tag": "h3"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "besocial_hero_zDHDNh",
+    "rich_text_YdCn3T",
+    "list_column_mP47Dk",
+    "events_slider_rF3xgT",
+    "flagship_programs_nEJVzL",
+    "media_grid_tgC8EG",
+    "rich_text_XqMPwe",
+    "besocial_locations_CEAh6p",
+    "text_columns_with_icons_njggwt"
+  ]
+}

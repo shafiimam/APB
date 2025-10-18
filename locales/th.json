@@ -13,10 +13,11 @@
       "title": "ไม่พบหน้าเพจ",
       "subtitle": "ไม่พบหน้าที่คุณกำลังค้นหา",
       "search_placeholder": "ค้นหาสินค้า...",
-      "continue_browsing": "เรียกดูต่อไป"
+      "continue_browsing": "เรียกดูต่อไป",
+      "search": "ค้นหาร้านของเรา"
     },
     "sharing": {
-      "title": "แชร์:",
+      "title": "แบ่งปัน",
       "facebook": "Facebook",
       "twitter": "X (Twitter)",
       "pinterest": "Pinterest",
@@ -26,8 +27,7 @@
     "newsletter": {
       "email_label": "ระบุอีเมลของคุณ",
       "submit_label": "ส่ง",
-      "confirmation": "ขอบคุณสำหรับการสมัคร!",
-      "title": "จดหมายข่าว"
+      "confirmation": "ขอบคุณสำหรับการสมัคร!"
     },
     "contact_form": {
       "title": "ส่งข้อความถึงเรา",
@@ -37,7 +37,10 @@
       "message_label": "ข้อความ",
       "subject_label": "หัวข้อ",
       "submit_label": "ส่ง",
-      "success_message": "ขอบคุณที่ติดต่อเรามานะ! เราจะติดต่อกลับคุณโดยเร็วที่สุด"
+      "success_message": "ขอบคุณที่ติดต่อเรามานะ! เราจะติดต่อกลับคุณโดยเร็วที่สุด",
+      "map": {
+        "google_maps_link": "เปิดใน Google Maps"
+      }
     },
     "password_page": {
       "login_form_heading": "เข้าร้านค้าโดยใช้รหัสผ่าน",
@@ -62,20 +65,15 @@
       "logged_out": "ล็อกอิน"
     },
     "breadcrumb": {
-      "404": "404",
       "homepage": "หน้าหลัก",
       "collections": "คอลเลคชัน",
-      "search": "ค้นหา",
+      "search": "ผลการค้นหาสำหรับ \"{{ terms }}\"",
       "blog": "บล็อก",
-      "account": {
-        "title": "บัญชี",
-        "addresses": "ที่อยู่",
-        "orders": "คำสั่งซื้อ"
-      },
+      "account": "บัญชี",
       "cart": "ตะกร้าสินค้า"
     },
     "date_format": {
-      "month_day_year": "%b %d, %Y",
+      "month_day_year": "%m.%d.%Y",
       "days": "วัน",
       "hours": "ชั่วโมง",
       "minutes": "นาที",
@@ -92,10 +90,10 @@
       "item_added": "รายการที่เพิ่มในตะกร้าสินค้าของคุณ",
       "increase_quantity": "เพิ่มจำนวน",
       "decrease_quantity": "ลดจำนวน",
-      "open_menu": "เมนู",
+      "open_menu": "เปิดเมนู",
       "open_filters": "เปิดตัวกรอง",
       "open_search": "เปิดการค้นหา",
-      "open_cart": "รถเข็นสินค้า",
+      "open_cart": "เปิดตะกร้า",
       "close_sidebar": "ปิดแถบด้านข้าง",
       "close_popup": "ปิดป๊อปอัป",
       "skip_to_content": "ข้ามไปยังเนื้อหา",
@@ -104,8 +102,8 @@
       "close": "ปิด",
       "back": "กลับ",
       "play_video": "เล่นวิดีโอ",
-      "language_dropdown_label": "เลือกภาษา",
-      "country_dropdown_label": "เลือกสกุลเงิน",
+      "language_dropdown_label": "ภาษา",
+      "country_dropdown_label": "ประเทศ/ภูมิภาค",
       "quantity": "ปริมาณ",
       "price": {
         "regular": "ราคาปกติ",
@@ -121,36 +119,58 @@
       },
       "rating_info": "คะแนน: {{ rating_value }} จาก {{ rating_max }}",
       "top": "สูงสุด",
-      "go_to_top": "ไปที่ด้านบน",
+      "go_to_top": "สูงสุด",
       "slide": "แสดงสไลด์ {{ count }}",
       "next_slide": "สไลด์ถัดไป",
-      "previous_slide": "สไลด์ก่อนหน้า",
-      "time_left": "เวลาที่เหลือ",
-      "show_more": "แสดงมากขึ้น",
-      "show_less": "แสดงน้อยลง",
-      "read_less": "อ่านน้อยลง",
-      "read_more": "อ่านมากขึ้น",
-      "open_locales": "เลือกภาษา/สกุลเงิน"
+      "previous_slide": "สไลด์ก่อนหน้า"
     },
     "cookies_popup": {
       "title": "คุกกี้",
       "content": "เว็บไซต์นี้ใช้คุกกี้เพื่อให้คุณได้รับประสบการณ์การใช้งานที่ดีที่สุดบนอุปกรณ์ของเรา",
       "button_label": "ยอมรับคุกกี้ทั้งหมด",
-      "button_label_decline": "ปฏิเสธคุกกี้ทั้งหมด",
-      "accept_button_label": "ยอมรับ",
-      "decline_button_label": "ปฏิเสธ"
+      "button_label_decline": "ปฏิเสธคุกกี้ทั้งหมด"
     },
     "onboarding": {
       "product_title": "ชื่อผลิตภัณฑ์",
       "collection_title": "ชื่อคอลเลคชัน",
       "author_name": "ชื่อผู้เขียน",
       "article_title": "ชื่อบทความ",
-      "seven_comments": "7 ความคิดเห็น"
+      "seven_comments": "7 ความคิดเห็น",
+      "vendor_name": "ผู้ขาย"
     },
-    "form": {
-      "thank_you": "ขอบคุณ",
-      "warning": "คำเตือน"
-    }
+    "navigation": {
+      "promotion": "โปรโมชัน",
+      "account": "บัญชี",
+      "login": "ล็อกอิน",
+      "logout": "ออกจากระบบ"
+    },
+    "search": {
+      "title": "ค้นหา",
+      "search_page_title": "ค้นหาร้านของเรา",
+      "search_results_title": "ผลการค้นหา",
+      "placeholder": "ระบุคำสำคัญ",
+      "collection_results_title": "คอลเลคชัน",
+      "page_results_title": "หน้าเพจ",
+      "article_results_title": "จากบันทึก",
+      "search_for_html": "ค้นหา <strong>\"{{ terms }}\"</strong>",
+      "try_again": "ลองอีกครั้งโดยใช้คำค้นหาอื่น",
+      "search_button_label": "ค้นหา",
+      "search_again_button_label": "ค้นหาอีกครั้ง",
+      "results_for_html": {
+        "one": "ผลลัพธ์ {{ count }} รายการสำหรับ <strong>\"{{ terms }}\"</strong>",
+        "other": "ผลลัพธ์ {{ count }} รายการสำหรับ <strong>\"{{ terms }}\"</strong>"
+      }
+    },
+    "paginate": {
+      "next_page": "หน้าถัดไป",
+      "previous_page": "หน้าก่อนหน้า"
+    },
+    "accept": "ยอมรับ",
+    "time_left": "เวลาที่เหลือ",
+    "shop_now": "ซื้อเลย",
+    "share_label": "แชร์:",
+    "payment_methods": "วิธีการชำระเงินที่รองรับ",
+    "social_profiles": "ติดตามเราทางโซเชียลมีเดีย"
   },
   "collections": {
     "title": "คอลเลคชัน",
@@ -168,24 +188,29 @@
     },
     "max_price_html": "ราคาสูงสุดอยู่ที่ {{ price }}",
     "product_count": {
-      "one": "แสดงสินค้า {{ product_count }} จาก {{ count }} ชิ้น",
-      "other": "แสดงสินค้า {{ product_count }} จาก {{ count }} ชิ้น"
+      "one": "สินค้า {{ product_count }} จาก {{ count }} ชิ้น",
+      "other": "สินค้า {{ product_count }} จาก {{ count }} ชิ้น"
     },
     "product_count_simple": {
-      "one": "แสดงสินค้า {{ count }} ชิ้น",
-      "other": "แสดงสินค้า {{ count }} ชิ้น"
+      "one": "สินค้า {{ count }} ชิ้น",
+      "other": "สินค้า {{ count }} ชิ้น"
     },
     "reset": "รีเซ็ต",
     "sort_button": "เรียงลำดับ",
-    "sort_by_label": "เรียงตาม",
+    "sort_by_label": "เรียงตาม:",
     "to": "ไปยัง",
     "use_fewer_filters_html": "ใช้ตัวกรองน้อยลงหรือ <a class=\"{{ class }}\" href=\"{{ link }}\">ล้างทั้งหมด</a>",
     "view_all_products": "ดูผลิตภัณฑ์ทั้งหมด",
     "no_collections": "ขออภัย ขณะนี้ไม่มีคอลเลกชันในร้านค้านี้",
     "match_all_label": "ที่ตรงกันทั้งหมด",
-    "refine": "ปรับแต่ง",
-    "view_all_collections": "ดูคอลเลกชันทั้งหมด",
-    "active_filters": "ตัวกรองที่ใช้งานอยู่:"
+    "navigation": {
+      "next": "ต่อไป",
+      "previous": "ก่อนหน้า"
+    },
+    "results_with_count": {
+      "one": "{{ count }} ผลลัพธ์",
+      "other": "{{ count }} ผลลัพธ์"
+    }
   },
   "products": {
     "grid": {
@@ -199,13 +224,7 @@
       "save_amount_html": "ประหยัด {{ amount }}",
       "save_up_to_amount_html": "ประหยัดสูงสุดถึง {{ amount }}",
       "save_percent": "มากถึง {{ percent }}",
-      "choose_variant_first": "เลือกรูปแบบ",
-      "select_variant": "เลือก {{ variant }}",
-      "color_variants_count": {
-        "one": "{{ count }} สีที่มีอยู่",
-        "other": "{{ count }} สีที่มีอยู่"
-      },
-      "loading": "กำลังโหลด..."
+      "vendor_html": "โดย {{ vendor }}"
     },
     "page": {
       "sku": "รหัสสินค้า: ",
@@ -215,22 +234,20 @@
       "inventory": {
         "sold_out_variant": "หมด",
         "unavailable_variant": "ไม่มี",
-        "one_product": "เหลือสินค้าเพียงชิ้นเดียว",
-        "few_products": "สินค้าเหลือน้อยแล้ว เหลือสินค้าเพียง {{ count }} ชิ้น",
+        "one_product": "เหลือสินค้าอยู่เพียงหนึ่งชิ้น",
+        "few_products": "มีสินค้าเหลืออยู่ {{ count }} ชิ้น",
         "many_products": "มีสินค้าเหลืออยู่ {{ count }} ชิ้น",
-        "enough_products": "สินค้าในสต็อกเพียงพอ",
-        "no_products": "สินค้าหมดชั่วคราว",
-        "preorder": "สินค้าชิ้นนี้หมด แต่คุณยังสามารถสั่งได้",
-        "preoder": "สินค้านี้หมดแล้ว แต่คุณยังสามารถสั่งซื้อได้"
+        "enough_products": "This product is in stock",
+        "no_products": "ไม่มีสินค้าเหลืออยู่",
+        "preorder": "สินค้าชิ้นนี้หมด แต่คุณยังสามารถสั่งได้"
       },
       "add_to_cart_button": "เพิ่มไปยังรถเข็น",
       "choose_options_button": "เลือกตัวเลือก",
       "preorder_button": "พรีออเดอร์",
       "share_link": "แบ่งปัน",
       "reviews_count": {
-        "one": "1 รีวิว",
-        "other": "{{ count }} รีวิว",
-        "none": "ยังไม่มีรีวิว"
+        "one": "{{ count }} รีวิว",
+        "other": "{{ count }} รีวิว"
       },
       "loading_reviews": "กำลังโหลดรีวิวเพิ่มเติม",
       "include_taxes": "รวมภาษีแล้ว",
@@ -238,30 +255,23 @@
       "required_line_item": "ต้องระบุข้อมูลในช่องนี้",
       "view_in_space": "ดูในพื้นที่ของคุณ",
       "view_in_space_label": "ดูในพื้นที่ของคุณ โหลดรายการในหน้าต่างความเป็นจริงส่วนขยาย",
-      "sales_amount_html": "คุณประหยัด {{ amount }}",
-      "variants": "รูปแบบ"
+      "no_reviews": "ไม่มีรีวิวสำหรับผลิตภัณฑ์นี้ เป็นคนแรกที่รีวิว!",
+      "select_variant": "เลือก {{ variant }}"
     },
     "featured_product": {
-      "mobile_title": "สินค้าแนะนำ",
-      "view_product_details": "ดูรายละเอียดสินค้า"
-    },
-    "bundles": {
-      "title": "เนื้อหาชุดรวม",
-      "add_product_to_bundle": "เพิ่มในชุดรวม",
-      "add_bundle_to_cart": "เพิ่มในรถเข็น",
-      "choose_products_first": "เลือกสินค้าก่อน",
-      "add_all_to_cart": "เพิ่มในรถเข็นทั้งหมด"
+      "mobile_title": "ผลิตภัณฑ์ที่แนะนำ",
+      "view_product_details": "ดูหน้าของผลิตภัณฑ์"
     }
   },
   "cart": {
-    "title": "รถเข็น",
-    "total": "รวม",
-    "subtotal": "ยอดรวมย่อย",
+    "title": "รถเข็นสินค้า",
+    "total": "ทั้งหมด:",
+    "subtotal": "ยอดรวม:",
     "discount": "ส่วนลด",
     "discounts": "ส่วนลด",
-    "checkout": "ชำระเงิน",
+    "checkout": "เช็คเอาต์",
     "update": "อัปเดตรถเข็น",
-    "note": "หมายเหตุเกี่ยวกับคำสั่งซื้อ",
+    "note": "คำแนะนำพิเศษสำหรับผู้ขาย",
     "policies": {
       "taxes_and_shipping_policy_at_checkout_html": "ระบบจะคำนวณภาษีและ<a href=\"{{ link }}\">ค่าจัดส่ง</a>ในขั้นตอนการชำระเงิน",
       "taxes_included_but_shipping_at_checkout": "ระบบจะรวมภาษีและคำนวณค่าจัดส่งในขั้นตอนการชำระเงิน",
@@ -299,12 +309,7 @@
       "quantity": "จำนวน",
       "total": "รวม"
     },
-    "discount_codes_label": "รหัสส่วนลด",
-    "discount_code_error": "ไม่สามารถใช้รหัสส่วนลดกับรถเข็นของคุณได้",
-    "remove_discount_code": "ลบรหัสส่วนลด: {{ code }}",
-    "continue_shopping": "เลือกซื้อสินค้าต่อ",
-    "quick_buy_product": "ซื้อเลย",
-    "quick_view_product": "ดูสินค้า"
+    "quick_buy": "ซื้อเลย"
   },
   "blog": {
     "grid": {
@@ -312,7 +317,7 @@
         "one": "{{ count }} ความคิดเห็น",
         "other": "{{ count }} ความคิดเห็น"
       },
-      "tags_label": "แท็ก",
+      "tags_label": "แท็กด้วย:",
       "read_more_label": "อ่านต่อไป",
       "no_articles_text": "ขณะนี้ไม่มีบทความในบล็อกนี้",
       "tags_dropdown": {
@@ -320,7 +325,10 @@
       }
     },
     "article": {
-      "comments_list_title": "ความคิดเห็น",
+      "comments_list_title": {
+        "one": "{{ count }} ความคิดเห็น",
+        "other": "{{ count }} ความคิดเห็น"
+      },
       "comment_under_moderation": "ความคิดเห็นของคุณถูกโพสต์เรียบร้อยแล้ว เราจะเผยแพร่ในอีกสักครู่ เนื่องจากบล็อกของเรามีการตรวจสอบ",
       "comment_posted": "ความคิดเห็นของคุณถูกโพสต์เรียบร้อยแล้ว! ขอบคุณ!",
       "no_comments_message": "ไม่มีความคิดเห็นสำหรับบทความนี้ เป็นคนแรกที่ฝากข้อความ!",
@@ -331,7 +339,9 @@
       "comments_form_submit_label": "ส่งความคิดเห็น",
       "comments_notice": "โปรดทราบ: ความคิดเห็นต้องได้รับการอนุมัติก่อนที่จะเผยแพร่",
       "previous_article_link": "บทความก่อนหน้า",
-      "next_article_link": "บทความถัดไป"
+      "next_article_link": "บทความถัดไป",
+      "author": "โดย {{ author }}",
+      "comment_meta_html": "{{ author }} เมื่อ {{ date }}"
     },
     "view_all_articles": "เยี่ยมชมบล็อก"
   },
@@ -362,29 +372,26 @@
       "search_button_label": "ค้นหา",
       "search_again_button_label": "ค้นหาอีกครั้ง",
       "continue_browsing": "เรียกดูต่อไป"
-    },
-    "drawer": {
-      "title": "ค้นหา",
-      "placeholder": "พิมพ์คีย์เวิร์ด..."
     }
   },
   "customers": {
     "account_page": {
-      "title": "บัญชี",
+      "title": "บัญชีของฉัน",
       "subtitle": "ประวัติการสั่งซื้อ",
       "orders_table": {
         "order": "สั่งซื้อ",
         "date": "วันที่",
-        "payment_status": "การชำระเงิน",
-        "fulfillment_status": "การเติมเต็มคำสั่งซื้อ",
+        "payment_status": "สถานะการชำระเงิน",
+        "fulfillment_status": "สถานะการจัดการคำสั่งซื้อ",
         "total": "ทั้งหมด",
-        "view_order": "ดูคำสั่งซื้อ"
+        "view_order": "ดูคำสั่งซื้อ",
+        "title": "คำสั่งซื้อ"
       },
       "no_orders_message": "คุณยังไม่ได้สั่งซื้อเลย",
       "account_details_title": "รายละเอียดบัญชี",
       "account_details_subtitle": "ที่อยู่",
       "view_addresses_link": "ดูที่อยู่",
-      "view_order_button_label": "ดูคำสั่งซื้อ"
+      "return_link": "กลับ"
     },
     "account_activation_page": {
       "title": "เปิดใช้งานบัญชี",
@@ -401,7 +408,7 @@
       "form_login_button": "ล็อกอิน",
       "form_logout_button": "ออกจากระบบ",
       "forgot_password_check": "ลืมรหัสผ่านหรือไม่",
-      "new_customer_button": "ลูกค้าใหม่ใช่ไหม ลงทะเบียน!",
+      "new_customer_button": "ลูกค้าใหม่ใช่ไหม",
       "guest_check": "ดำเนินการต่อในฐานะผู้มาเยือน",
       "guest_button": "ไปกันเถอะ",
       "password_reset": {
@@ -411,7 +418,8 @@
         "submit_button": "ส่ง",
         "cancel_button": "ยกเลิก",
         "success_message": "เราได้ส่งอีเมลพร้อมลิงก์สำหรับอัปเดตรหัสผ่านของคุณแล้ว"
-      }
+      },
+      "sign_up_label": "ลงทะเบียน"
     },
     "password_reset_page": {
       "title": "รีเซ็ตรหัสผ่านของคุณ",
@@ -432,7 +440,7 @@
       }
     },
     "addresses_page": {
-      "title": "ที่อยู่",
+      "title": "บัญชีของฉัน",
       "subtitle": "สมุดที่อยู่",
       "add_address_link": "เพิ่มที่อยู่ใหม่",
       "edit_address_link": "แก้ไข",
@@ -454,14 +462,15 @@
         "add_button": "เพิ่มที่อยู่",
         "update_button": "อัปเดตที่อยู่",
         "set_as_default_check": "ตั้งเป็นที่อยู่เริ่มต้นหรือไม่",
-        "delete_check": "คุณแน่ใจหรือไม่ว่าต้องการลบที่อยู่นี้"
+        "delete_check": "คุณแน่ใจหรือไม่ว่าต้องการลบที่อยู่นี้",
+        "cancel_button": "ยกเลิก"
       },
       "return": "กลับไปที่หน้าบัญชี"
     },
     "orders_page": {
-      "title": "คำสั่งซื้อ",
+      "title": "คำสั่ง {{ name }}",
       "subtitle": "สั่งซื้อ",
-      "placed_order": "สั่งซื้อแล้วเมื่อ",
+      "placed_order": "วางไว้บน {{ date }}",
       "cancelled": "คำสั่งซื้อถูกยกเลิกวันที่ {{ date }}",
       "cancelled_reason": "เหตุผล: {{ reason }}",
       "orders_table": {
@@ -477,9 +486,9 @@
         "tax": "ภาษี"
       },
       "billing_title": "ข้อมูลการเรียกเก็บเงิน",
-      "billing_status": "สถานะการชำระเงิน:",
+      "billing_status": "สถานะการชำระเงิน",
       "shipping_title": "ข้อมูลการจัดส่ง",
-      "shipping_status": "สถานะคลังสินค้า"
+      "shipping_status": "สถานะการจัดการคำสั่งซื้อ"
     }
   },
   "gift_card": {
@@ -500,16 +509,19 @@
     }
   },
   "store_availability": {
-    "view_store_info": "รายละเอียดร้าน",
-    "check_other_stores": "ตรวจสอบความพร้อมที่ร้านอื่นๆ",
+    "view_store_info": "ดูข้อมูลร้านค้า",
+    "check_other_stores": "ตรวจสอบความพร้อมการให้บริการที่ร้านค้าอื่น ๆ",
     "pick_up_available": "มีจุดรับสินค้า",
     "pick_up_currently_unavailable": "ไม่มีจุดรับสินค้าในขณะนี้",
     "pick_up_available_at_html": "มีจุดรับสินค้าที่ <strong>{{ location_name }}</strong>",
     "pick_up_unavailable_at_html": "ไม่มีจุดรับสินค้าในขณะนี้ที่ <strong>{{ location_name }}</strong>",
     "invalid_location_address": "ติดต่อร้านค้าเพื่อยืนยันที่อยู่",
-    "refresh": "รีเฟรช",
-    "available_for_pickup": "พร้อมรับเองได้",
-    "unavailable_for_pickup": "สินค้านี้ไม่พร้อมรับที่ร้านได้ทุกสาขา",
-    "checking_availability": "การตรวจสอบความพร้อมในการรับสินค้าแต่ละพื้นที่"
+    "refresh": "รีเฟรช"
+  },
+  "sidebar": {
+    "menu_title": "เมนู",
+    "search_title": "ค้นหา",
+    "filtering_title": "ปรับแต่งผลลัพธ์",
+    "cart_title": "ตะกร้าสินค้า"
   }
 }

@@ -8,73 +8,6 @@
  * ------------------------------------------------------------
  */
 {
-  "sections-categories": {
-    "promotions": "促銷活動",
-    "products": "產品",
-    "content": "內容",
-    "brand-trust": "品牌信任",
-    "media-galleries": "媒體與圖庫",
-    "storytelling": "品牌故事",
-    "custom": "自訂",
-    "forms": "表單",
-    "layout": "版面配置",
-    "collections": "商品系列",
-    "presets": {
-      "media_collage": "媒體拼貼",
-      "text_cards_collage": "文字卡片拼貼",
-      "flex_promotion_cards": "彈性促銷卡",
-      "promotion_slider": "促銷滑桿",
-      "search_bar": "搜尋列",
-      "rich_text_with_image": "含圖片的豐富文字",
-      "fullwidth_text_banner": "全寬文字橫幅",
-      "heading_text": "標題文字",
-      "logo_list": "Logo 列表",
-      "logo": "Logo",
-      "fullwidth_media_with_text": "含文字的全寬媒體",
-      "faq": "常見問題",
-      "events_calendar": "活動行事曆"
-    }
-  },
-  "sections-visibility": {
-    "label": "區塊可見性",
-    "options": {
-      "always": "一律顯示",
-      "mobile": "僅在行動裝置顯示",
-      "desktop": "僅在桌面顯示"
-    }
-  },
-  "flex-cards": {
-    "header": "彈性卡片",
-    "settings": {
-      "height": {
-        "desktop": "桌面媒體高度",
-        "auto": "在行動裝置保留媒體高度",
-        "mobile": "行動裝置媒體高度"
-      },
-      "image_visibility": "不顯示媒體",
-      "enhance_first_image": "強化第一張圖片",
-      "star-rating": {
-        "name": "星級評分",
-        "color": "星星顏色"
-      }
-    }
-  },
-  "notes-discounts": {
-    "header": "備註與折扣",
-    "show_discount_code": {
-      "label": "啟用購物車折扣",
-      "text": "折扣文字",
-      "placeholder": "折扣代碼",
-      "collapsible": "使備註與折扣欄位可在購物車抽屜中折疊"
-    }
-  },
-  "back-in-stock-alert": {
-    "header": "補貨通知",
-    "content": "當顧客填寫此表單時，店主將收到電子郵件。店主必須在產品補貨後手動通知顧客。",
-    "info": "當產品缺貨時，此補貨通知表單將顯示。",
-    "succcess_message": "成功訊息",
-    "email_message": "電子郵件內容"
-  },
   "theme_blocks": {
     "group": {
       "name": "內容群組"
@@ -254,11 +187,10 @@
     "sticky_atc_style_floating": "Floating"
   },
   "performance": {
-    "header": "SEO及其他設定",
+    "header": "SEO與效能",
     "name": "效能",
     "label": "懸停時預載連結",
-    "info": "提升頁面加載的感知速度。",
-    "slider_pagination": "在滑塊導航元素內顯示分頁"
+    "info": "提升頁面加載的感知速度。"
   },
   "recently_viewed": {
     "enable_recently_viewed_products": "启用最近浏览过的产品",
@@ -357,7 +289,7 @@
           "label": "媒體長寬比"
         },
         "show_secondary_image": {
-          "label": "將滑鼠懸停在上方時顯示第二個產品的媒體"
+          "label": "停留時顯示第二產品媒體"
         },
         "enhance_featured_products": {
           "label": "強調特色產品",
@@ -411,7 +343,7 @@
       }
     },
     "cart-page": {
-      "name": "購物車",
+      "name": "Cart",
       "settings": {
         "cart_type": {
           "label": "購物車類型",
@@ -654,8 +586,7 @@
       "cart_upsell": {
         "name": "個別產品建議",
         "product": "產品",
-        "info": "動態建議的依據是購物車中的品項。購物建議會隨著時間改變和改進。[瞭解更多](https://help.shopify.com/en/manual/online-store/storefront-search/search-and-discovery-recommendations)",
-        "product_info": "只有具有單一變種的產品才會顯示「快速購買」按鈕。"
+        "info": "動態建議的依據是購物車中的品項。購物建議會隨著時間改變和改進。[瞭解更多](https://help.shopify.com/en/themes/development/recommended-products)"
       },
       "gift_wrapping": {
         "name": "禮品包裝",
@@ -895,7 +826,7 @@
           },
           "icons_list": "動態圖示清單",
           "products-list": {
-            "name": "產品清單"
+            "name": "Products list"
           }
         },
         "embellishments": {
@@ -1638,6 +1569,10 @@
             "options__3": "一律顯示",
             "show_on_mobile": "在行動裝置上顯示"
           }
+        },
+        "borders": {
+          "label": "Borders opacity",
+          "info": "The borders are designed as a divider between sections and they are taking the text color."
         }
       },
       "sections": {
@@ -1659,7 +1594,8 @@
                   "label": "顯示系列影像",
                   "info": "僅在父項目是系列時才適用。"
                 }
-              }
+              },
+              "info_2": "This menu only supports one level of submenus."
             },
             "promotional_block": {
               "name": "促銷訊息區塊",
@@ -1745,8 +1681,266 @@
               "name": "Menu",
               "label": "Menu"
             }
+          },
+          "custom-icon": {
+            "label": "自訂圖示",
+            "info": "需要 128 x 128px .png"
+          }
+        },
+        "testimonials": {
+          "custom_avatar": {
+            "label": "顯示作者的化身",
+            "info": "需要 140 x 140 .png"
+          },
+          "mobile_layout": {
+            "header": "行動裝置版面配置",
+            "label": "在行動裝置上變成水平滑桿"
+          }
+        },
+        "collection-slider": {
+          "name": "精選系列滑桿"
+        },
+        "rich-text": {
+          "overlay": "顯示影像重疊",
+          "image_position": "圖片位置"
+        },
+        "heading": {
+          "settings": {
+            "text_size": {
+              "label": "標題尺寸",
+              "options__1": {
+                "label": "一般"
+              },
+              "options__2": {
+                "label": "大"
+              },
+              "options__3": {
+                "label": "小"
+              }
+            },
+            "line": {
+              "name": "水平線"
+            }
+          }
+        },
+        "image-with-text": {
+          "settings": {
+            "image_height": {
+              "label": "圖片高度",
+              "options__1": "一半",
+              "options__2": "完整高度"
+            },
+            "overlay": {
+              "label": "影像重疊"
+            }
+          }
+        },
+        "apps": {
+          "settings": {
+            "padding": "無填補"
+          }
+        },
+        "video-background": {
+          "settings": {
+            "overlay": "視訊重疊"
+          }
+        },
+        "popup": {
+          "settings": {
+            "image": {
+              "header": "圖片",
+              "label": "圖片",
+              "info": "建議使用 960 x 1200px .jpg",
+              "link": "影像連結",
+              "show_on_mobile": "在行動裝置上顯示影像"
+            }
+          }
+        },
+        "promotions": {
+          "names": {
+            "home": "首頁促銷訊息橫幅",
+            "product": "產品網頁促銷訊息橫幅",
+            "cart": "購物車網頁促銷訊息橫幅"
+          },
+          "settings": {
+            "show": "顯示橫幅",
+            "link": "連結",
+            "link_info": "如果連結是產品或系列，即會變成智慧物件。",
+            "background": "背景顏色",
+            "text": "文字顏色",
+            "product_info": "此主題可以顯示個別產品網頁的唯一內容。[Learn more](https://shopify-support.krownthemes.com/article/864-split-product-page#Setup-unique-promotions-for-product-pages-Sk1AS)"
+          }
+        },
+        "main-collection-page": {
+          "name": "產品列表頁",
+          "settings": {
+            "banner": {
+              "name": "產品系列橫幅",
+              "show": "顯示系列橫幅"
+            },
+            "product_grid": {
+              "name": "產品網格",
+              "products_per_row": "產品列"
+            },
+            "pagination_style": {
+              "label": "分頁樣式",
+              "options__1": "極簡",
+              "options__2": "經典"
+            },
+            "desktop_layout": {
+              "label": "桌面版面配置",
+              "options__1": "分割畫面",
+              "options__2": "全寬",
+              "info": "在行動裝置上，版面配置將一律為全寬"
+            },
+            "mobile_layout": {
+              "overlay_background": "影像重疊背景",
+              "overlay_text": "影像重疊文字",
+              "info": "選擇性色彩控制用於系列影像顯示在文字之後時"
+            }
+          }
+        },
+        "main-collection-navigation": {
+          "name": "系列瀏覽",
+          "settings": {
+            "style": {
+              "label": "版面配置",
+              "options__1": "分割畫面",
+              "options__2": "全寬",
+              "info": "相鄰系列只有存在時才顯示"
+            },
+            "show_image": {
+              "label": "顯示產品系列的圖片",
+              "info": "如果系列沒有影像，則會使用第一個產品的精選影像"
+            }
+          }
+        },
+        "main-page": {
+          "name": "主頁"
+        },
+        "main-404": {
+          "name": "主 404"
+        },
+        "main-contact-page": {
+          "name": "連絡資訊網頁"
+        },
+        "main-blog-page": {
+          "name": "部落格頁"
+        },
+        "main-article-page": {
+          "settings": {
+            "layout": {
+              "label": "版面配置",
+              "options__1": "影像在文字之後",
+              "options__2": "不要顯示影像",
+              "options__3": "沒有文字的影像",
+              "groups__1": "標題在左側",
+              "groups__2": "標題在右側",
+              "info": "在行動裝置上，影像會以全寬列顯示，但會保留文字設定。"
+            },
+            "information": {
+              "header": "文章資訊"
+            }
+          }
+        },
+        "gift-card": {
+          "name": "禮品卡",
+          "logo_width": "標誌圖片寬度"
+        },
+        "map": {
+          "name": "地圖",
+          "settings": {
+            "address_label": "位址和時間",
+            "map": {
+              "enable": "啟用地圖",
+              "address": "地圖位址",
+              "api": {
+                "label": "Google 地圖 API 金鑰",
+                "info": "您需要註冊 [Google Maps API Key](http://shopify-support.krownthemes.com/article/385-generate-an-api-key-for-google-maps) 才能顯示地圖。"
+              },
+              "image": {
+                "label": "圖片",
+                "info": "無法載入地圖時顯示。"
+              },
+              "style": {
+                "label": "地圖樣式",
+                "options__1": "淺色",
+                "options__2": "深色"
+              },
+              "marker": {
+                "label": "地圖自訂釘選",
+                "info": "240 x 240px 透明 .png"
+              }
+            }
+          }
+        },
+        "split-screen-slider": {
+          "name": "投影片",
+          "settings": {
+            "colors": {
+              "background": {
+                "label": "自訂背景顏色",
+                "info": "僅適用於分割畫面版面配置"
+              },
+              "text": "自訂文字顏色",
+              "overlay": {
+                "label": "影像重疊",
+                "info": "僅適用於全寬版面配置"
+              }
+            },
+            "desktop_layout": {
+              "header": "桌面版面配置",
+              "label": "文字位置",
+              "options__1": "左",
+              "options__2": "右"
+            },
+            "mobile_layout": {
+              "header": "行動裝置版面配置",
+              "info": "在行動裝置上，捲動滑桿會變成水平撥動滑桿。",
+              "height": {
+                "label": "滑桿高度",
+                "options__1": "完整",
+                "options__2": "大",
+                "options__3": "小"
+              }
+            },
+            "typography": {
+              "header": "印刷樣式",
+              "headings_size": "標題大小"
+            }
+          },
+          "blocks": {
+            "slide": {
+              "name": "滑動",
+              "settings": {
+                "tagline": "標語",
+                "video": {
+                  "label": "視訊 URL（.mp4 檔案）",
+                  "info": "此外再提供一個遞補影像，在無法播放視訊時顯示。"
+                },
+                "image": {
+                  "label": "圖片",
+                  "info": "最好為分割畫面樣式提供正方形影像，為全寬樣式提供橫向影像。"
+                },
+                "mobile_image": {
+                  "label": "行動裝置影像",
+                  "info": "會顯示在行動裝置上的替代影像"
+                }
+              }
+            }
+          }
+        },
+        "blog-posts": {
+          "settings": {
+            "mobile_layout": "會變成水平撥動滑桿",
+            "slider_colors": "在行動裝置，文字會出現在影像之上。在這種情況下，您可以選擇自訂色彩，以獲得更佳的可見度。"
           }
         }
+      },
+      "product-header-extra": {
+        "name": "移動設備上的位置",
+        "label": "產品圖庫上方",
+        "info": "在移動設備上，您可以選擇在產品圖庫上方顯示產品標題。"
       }
     },
     "main-cart-footer": {
@@ -1758,7 +1952,7 @@
       }
     },
     "main-cart-items": {
-      "name": "購物車商品"
+      "name": "購物車項目"
     },
     "main-list-collections": {
       "name": "產品系列清單頁面",
@@ -1822,8 +2016,7 @@
           "options__6": {
             "label": "產品數，低到高"
           }
-        },
-        "items_per_row": "每行項目數"
+        }
       }
     },
     "sidebar": {
@@ -2229,9 +2422,7 @@
       }
     },
     "image": {
-      "name": "圖片",
-      "mobile_image": "行動裝置圖像 (可選)",
-      "fullwidth": "全寬"
+      "name": "圖片"
     },
     "apps": {
       "name": "應用程式",
@@ -2599,6 +2790,9 @@
         },
         "blog_navigation": {
           "name": "顯示相鄰貼文連結"
+        },
+        "tags": {
+          "label": "文章標籤"
         }
       }
     },
@@ -2731,7 +2925,7 @@
         },
         "header__1": {
           "content": "產品推薦",
-          "info": "動態推薦利用訂單和產品資訊隨時間變化改進。 [進一步了解](https://help.shopify.com/en/manual/online-store/storefront-search/search-and-discovery-recommendations)"
+          "info": "動態推薦利用訂單和產品資訊隨時間變化改進。 [進一步了解](https://help.shopify.com/en/themes/development/recommended-products)"
         }
       }
     },
@@ -3049,6 +3243,9 @@
           "name": "Text"
         }
       }
+    },
+    "cookies": {
+      "cookies_info": "The cookies popover will only be visible if it customer data is set to be collected after consent. [Learn more](https://shopify-support.krownthemes.com/article/790-cookies-popup)."
     }
   },
   "color-schemes": {
@@ -3058,677 +3255,5 @@
     "default_info": "Used to set colors for account pages, 404 pages, and other pages or sections without color scheme settings.",
     "drawers": "Modals/drawers",
     "other": "Other colors"
-  },
-  "1-2-0": {
-    "section_titles": {
-      "header": "內頁",
-      "info": "內頁的節標題與首頁的大小不同",
-      "label": "內頁上的文字大小"
-    },
-    "sliders": {
-      "header": "Sliders",
-      "label": "Show scroll hint",
-      "info": "Show a small portion of the last item to indicate that the content is scrollable."
-    },
-    "content_toggles": {
-      "invert": "在選定的切換上反轉顏色方案"
-    },
-    "mobile_text_size": {
-      "label": "手機上的文字大小"
-    },
-    "hide_image_on_mobile": {
-      "label": "在手機上隱藏圖片"
-    },
-    "invert": "反轉"
-  },
-  "raw-extra-words": {
-    "limit_inner_border": "Limit inner border width to 1px",
-    "go_to_top": "返回頁首",
-    "rotating-badges": {
-      "name": "旋轉徽章",
-      "block": {
-        "name": "徽章",
-        "settings": {
-          "text_info": "文字將根據以下最大字符數設定被截斷。",
-          "max_characters": {
-            "label": "最大字符數",
-            "info": "徽章的大小由使用的字符數決定。"
-          },
-          "characters_spacing": "字符間距",
-          "border": {
-            "single": "單邊",
-            "double": "雙邊"
-          },
-          "rotation_direction": "旋轉方向",
-          "text_scale": "文字比例",
-          "badge_scale": "徽章比例"
-        }
-      }
-    },
-    "new_schema": {
-      "container_margins_horizontal": "水平邊距",
-      "container_margins_vertical": "垂直邊距",
-      "remove_margin_on_mobile": "移除行動裝置上的邊距",
-      "grid_inner_padding": {
-        "label": "內部空白區域"
-      },
-      "boxed_layout": {
-        "label": "居中固定寬度版面",
-        "info": "將容器的寬度限制在 1360 像素以內。"
-      },
-      "borders": {
-        "container": "主要容器",
-        "sections": "區段分隔線",
-        "header": "功能表選項",
-        "drawers": "對話框/抽屜",
-        "drawers_info": "停用抽屜中的邊框",
-        "grid": "網格單元",
-        "primary": "主要邊界",
-        "primary_info": "用於各種類型的網格，以及作為抽屜/功能表內部的分隔線。",
-        "primary_width_info": "主邊框寬度不能超過次要邊框寬度。",
-        "secondary": "次要邊框",
-        "secondary_info": "用於將各個區段互相分隔，並作為抽屜/功能表周圍的主要邊框。",
-        "border_padding": {
-          "horizontal": "為水平邊框新增內邊距",
-          "vertical": "為垂直邊框新增內邊距",
-          "custom_values": {
-            "option_1": "絕不應",
-            "option_2": "主要內容區域",
-            "option_3": "各處"
-          }
-        }
-      },
-      "border_radius": "邊框半徑",
-      "border_radius_info": "邊框圓角半徑僅適用於具有背景的元素。",
-      "section_headings": "區段標題",
-      "page_titles": "頁面標題",
-      "bottom_padding": "底部襯墊",
-      "top_padding": "頂部填充",
-      "text_font": "文字字體",
-      "title_font": "標題字體",
-      "bold_text": "文字粗細 (粗體)",
-      "bold_title": "Title weight (bold)",
-      "italic_text": "文字樣式 (斜體)",
-      "text_transform": "文字轉換 (大寫)",
-      "heading_text_size": "Heading size",
-      "heading_text_weight": "Heading weight (bold)",
-      "behaviour": "表現",
-      "design": "設計",
-      "columns": "列",
-      "rows": "行",
-      "hide_icons": "隱藏圖示",
-      "hide_media": "隱藏媒體",
-      "media_height_info": "桌面上的媒體將根據卡片高度裁剪，以填滿整個卡片。 在行動裝置上，媒體將採用設定的長寬比。",
-      "custom_border_radius": {
-        "name": "自訂邊框半徑",
-        "top_left": "左上角",
-        "top_right": "右上角",
-        "bottom_right": "右下角",
-        "bottom_left": "左下角"
-      },
-      "buttons_size": "按鈕大小",
-      "buttons_border_width": "按鈕邊框大小",
-      "button_hover": {
-        "label": "按鈕懸停",
-        "option_1": "箭頭",
-        "option_2": "強調色"
-      },
-      "alignment": "對齊"
-    },
-    "sections": {
-      "headings": {
-        "alignment": {
-          "option_1": "左",
-          "option_2": "居中",
-          "option_3": "右"
-        }
-      },
-      "main-product-page": {
-        "settings": {
-          "gallery": {
-            "header": "產品圖庫",
-            "layout": "風格和版面",
-            "layout_info": "在行動裝置上預設為 1 列滑塊",
-            "style_scroll": "滾動",
-            "style_slider": "滑桿",
-            "mobile_width": "行動裝置媒體寬度",
-            "desktop_width": "桌面裝置媒體寬度",
-            "show_thumbnails": "顯示縮圖",
-            "border_radius": "媒體邊框半徑",
-            "aspect_ratio": "媒體長寬比"
-          },
-          "reviews": {
-            "header": "評論",
-            "info": "這個設定僅適用於 [Shopify 評論應用程式] (https://apps.shopify.com/product-reviews)。",
-            "label": "評論應用程式",
-            "default_option": "預設",
-            "color": "評分徽章顏色"
-          },
-          "functionality": {
-            "header": "功能性"
-          }
-        }
-      },
-      "product_grid": {
-        "blocks": {
-          "quick_buy": {
-            "settings": {
-              "style": {
-                "label": "變體樣式"
-              },
-              "color_swatches": {
-                "name": "色板",
-                "label": "顯示色板",
-                "info": "這個主題顯示了顏色變體的色板。 [瞭解詳情](https://borders.helpscoutdocs.com/article/756-color-swatches)"
-              },
-              "color_swatches_label": {
-                "label": "色板選項名稱",
-                "info": "寫下想要成為色板的多個選項名稱 (小寫，用逗號分隔)。"
-              },
-              "variant_default": {
-                "label": "預設選擇第一個可用的變體",
-                "info": "若未勾選，使用者必須先選擇一個可用的變體，然後才能購買。"
-              },
-              "unavailable_variants": {
-                "label": "處理無法使用的變體",
-                "option_1": "隱藏",
-                "option_2": "停用",
-                "option_3": "顯示"
-              }
-            }
-          }
-        }
-      },
-      "collections": {
-        "name": "精選頁面",
-        "banner": {
-          "name": "精選圖像橫幅設計",
-          "info": "設定僅在精選集具有特色圖像時才會生效。",
-          "settings": {
-            "height": "橫幅高度"
-          }
-        },
-        "description": {
-          "name": "精選集說明",
-          "info": "這個區段只有在精選集含有描述時才會顯示。"
-        },
-        "promo": {
-          "name": "促銷卡",
-          "settings": {
-            "position_in_results": "在結果中的位置",
-            "position_in_results_info": "在這個位置將促銷卡插入在產品卡之前",
-            "show_on_first_page": "僅在第一頁上顯示",
-            "hide_on_mobile": "在行動裝置上隱藏"
-          }
-        }
-      },
-      "rich-text": {
-        "separate_by_border": "以邊框分隔圖像和文字"
-      },
-      "vertical-slider": {
-        "name": "垂直滑桿",
-        "block": "滑動",
-        "settings": {
-          "blending_modes": {
-            "label": "文字混合模式",
-            "option_1": "顏色減淡",
-            "option_2": "差異",
-            "option_3": "排除",
-            "option_4": "增加亮度",
-            "option_5": "正常"
-          },
-          "aspect_ratio": {
-            "desktop_label": "桌面裝置長寬比",
-            "mobile_label": "行動裝置長寬比",
-            "info": "幻燈片的最大高度受螢幕高度的限制。"
-          },
-          "text": {
-            "title": "標題樣式",
-            "title_heading": "標題標籤",
-            "subtitle": "副標題樣式",
-            "caption": "圖說樣式",
-            "subtitle_heading": "副標題標籤",
-            "text_padding": "文字內容填充"
-          },
-          "animations": {
-            "disable_zoom": "停用縮放效果",
-            "disable_prlx": "停用所有效果",
-            "stack": "堆疊幻燈片"
-          },
-          "navigation": "顯示滑桿導航"
-        }
-      },
-      "main-product": {
-        "blocks": {
-          "tags": {
-            "name": "圖示/標籤清單"
-          },
-          "size_guide": {
-            "header": "尺寸指南",
-            "name": "尺寸指南選項名稱",
-            "info": "在想要顯示尺寸指南的位置寫下多個選項名稱 (小寫，用逗號分隔)。",
-            "label": "尺寸指南標籤"
-          },
-          "add_to_cart": {
-            "preorder": "顯示「預訂」按鈕標籤",
-            "inventory": "顯示庫存通知",
-            "design": "按鈕配色方案"
-          }
-        },
-        "settings": {
-          "gallery": {
-            "name": "圖庫",
-            "add_borders": "為媒體新增邊框",
-            "borders_info": "僅在未使用媒體形狀時才會新增邊框。",
-            "parallax": "為產品滑桿新增視差效果"
-          },
-          "content": {
-            "name": "內容",
-            "hide_inner_borders": "隱藏區塊之間的邊框",
-            "hide_gallery_border": "隱藏圖庫和內容之間的邊框"
-          }
-        }
-      },
-      "header": {
-        "settings": {
-          "logo": {
-            "name": "商標",
-            "desktop_image": "桌面裝置標誌圖像",
-            "desktop_image_height": "桌面裝置標誌圖像最大高度",
-            "mobile_image": "行動裝置標誌圖像",
-            "mobile_image_height": "行動裝置標誌圖像最大高度",
-            "mobile_image_info": "如果沒有上傳行動裝置標誌，則將改用桌面裝置標誌。"
-          },
-          "layout": {
-            "option_1": "一行",
-            "option_2": "兩行"
-          },
-          "menu_style": {
-            "label": "桌面裝置選單樣式",
-            "option_1": "經典 (文字)",
-            "option_2": "最小 (抽屜)",
-            "info": "當桌面裝置版面為「兩行」或在行動裝置上時，或者如果經典選單太寬，經典選單將回退到最小化的抽屜。"
-          },
-          "content": {
-            "search": "顯示搜尋",
-            "account": "顯示帳戶",
-            "account_info": "需要在 [客戶設定] 中啟用客戶帳戶。(/admin/settings/customer_accounts)",
-            "mobile": "在行動裝置上隱藏"
-          },
-          "content_design": {
-            "label": "標題中的按鈕顯示為",
-            "info": "在行動裝置上，按鈕將始終以圖標形式顯示。",
-            "option_1": "圖示",
-            "option_2": "標籤"
-          },
-          "icons_design": {
-            "label": "按鈕版面",
-            "option_1": "緊湊",
-            "option_2": "定期"
-          },
-          "custom_padding": "標題填充保持固定 (不受內部空白區域值的影響)",
-          "menu_design": {
-            "label_menu": "功能表設計",
-            "label_submenu": "子功能表設計",
-            "submenu_layout": {
-              "label": "經典子功能表版面",
-              "option_1": "四列，小字",
-              "option_2": "兩列，大字"
-            },
-            "submenu_titles": {
-              "label": "強調選單名稱 (較大的字體)",
-              "option_1": "第一級的子功能表",
-              "option_2": "第二級子功能表"
-            },
-            "arrow_links": "在子功能表連結上懸停時顯示箭頭"
-          },
-          "promotion_blocks_info": "將此區塊連接到功能表選項，以在其中顯示促銷活動。 [瞭解詳情](https://borders.helpscoutdocs.com/article/757-header#promotion-block)。"
-        },
-        "promotion": {
-          "header_1": "促銷 1",
-          "header_2": "促銷 2",
-          "show": "顯示促銷"
-        },
-        "promotion_block": {
-          "image_link": "圖像連結"
-        }
-      },
-      "footer-bar": {
-        "name": "版權欄"
-      },
-      "promotion_blocks": {
-        "name": "促銷區塊"
-      },
-      "rich_blocks": {
-        "name": "豐富的區塊",
-        "block": "區塊"
-      },
-      "empty-space": {
-        "name": "空白空間",
-        "option": "高度"
-      }
-    },
-    "drawers": {
-      "name": "抽屜群組",
-      "navigation": {
-        "name": "導航抽屜",
-        "info": "設定在行動裝置上或根據相應設定顯示的功能表內容。",
-        "settings": {
-          "menu": "功能表",
-          "title": "功能表標題",
-          "title_size": "功能表標題大小",
-          "title_weight": "功能表標題字體粗細",
-          "show_social_links": "顯示社交連結"
-        }
-      },
-      "search": {
-        "name": "搜尋抽屜",
-        "settings": {
-          "menu_title": "精選連結",
-          "menu_info_1": "此功能表不會顯示下拉項。",
-          "menu_info_2": "顯示功能表標題"
-        }
-      },
-      "cart": {
-        "name": "購物車抽屜",
-        "info_1": "只有在主題設置中將購物車類型設置為抽屜時，購物車抽屜才會顯示給您的客戶。"
-      }
-    },
-    "settings_schema": {
-      "options": {
-        "default": "預設",
-        "extra_small": "極小",
-        "small": "小",
-        "regular": "定期",
-        "medium": "中等",
-        "large": "大",
-        "extra_large": "極大",
-        "huge": "巨大",
-        "extra_huge": "極大",
-        "above": "上方",
-        "below": "下方",
-        "hide": "隱藏",
-        "list": "清單",
-        "three_quarters": "四分之三"
-      },
-      "labels": {
-        "overlayg": "覆蓋群組",
-        "newsletter": "電子報",
-        "newsletter_info": "訂閱客戶的電子郵件地址將新增到「接受行銷」[客戶清單]中 (/admin/customers?query=&amp;accepts_marketing=1)。",
-        "cookies": "Cookies",
-        "cookies_info": "只有當客戶數據設定為在獲得同意後收集時，才會顯示 cookie 彈出視窗。 [瞭解詳情](https://borders.helpscoutdocs.com/article/755-popovers)。",
-        "popovers": "彈出視窗",
-        "button": "按鈕",
-        "button_url": "按鈕連結",
-        "button_text": "按鈕標籤",
-        "show_filters_as": "將篩選器顯示為",
-        "options": {
-          "option_1": "邊欄",
-          "option_2": "清單",
-          "option_8": "一半",
-          "option_9": "三分之二"
-        },
-        "spacing": "文字間距",
-        "email": "電子郵件",
-        "collection_navigation": "精選集導航",
-        "show_collection_image": "顯示精選圖像",
-        "show_collection_image_info": "如果精選集沒有圖像，則將使用第一個產品的特色圖像",
-        "rotating_images": "旋轉圖像",
-        "rotating_speed": "旋轉速度",
-        "comment_size_limit": "評論字數限制",
-        "article_meta": "文章元數據",
-        "text": "文字",
-        "tabs": "標籤",
-        "tab_1": "標籤 1",
-        "tab_2": "標籤 2",
-        "tab_3": "標籤 3",
-        "section_footer": "區段頁腳",
-        "image_text": "圖像文字",
-        "image_alignment": "圖像對齊",
-        "desktop_layout": "桌面裝置版面",
-        "show_tags": "顯示標籤",
-        "show_date": "顯示日期",
-        "show_comments": "顯示評論",
-        "show_author": "顯示作者",
-        "show_excerpt": "Show excerpt",
-        "details": "細節",
-        "number_of_posts": "貼文數目",
-        "content": "內容",
-        "content_alignment": "內容對齊",
-        "content_width": "內容寬度",
-        "show_image": "顯示圖像",
-        "show_products_number": "顯示產品編號",
-        "show_link_to_collections": "顯示所有精選集的連結",
-        "centered_content": "居中內容",
-        "media_aspect_ratio": "媒體長寬比",
-        "media_position_on_desktop": "桌面裝置上的媒體位置",
-        "media_position_on_mobile": "行動裝置上的媒體位置",
-        "media_shape": "媒體形狀",
-        "media_shape_options": {
-          "option_0": "無",
-          "option_1": "頂部圓角",
-          "option_2": "右側圓角",
-          "option_3": "底部圓角",
-          "option_4": "左側圓角",
-          "option_5": "完全圓角"
-        },
-        "image_overlay": "圖像疊加",
-        "media_overlay": "媒體疊加",
-        "media_overlay_opacity": "疊加不透明度",
-        "fill_height_with_media": "使用媒體填滿整個高度",
-        "overlap_media": "在桌面上重疊內容",
-        "media": "媒體",
-        "container": "容器",
-        "header": "標題",
-        "grid": "網格",
-        "hide_image_icon": "隱藏圖像/圖示",
-        "buttons": "按鈕",
-        "breadcrumbs": "麵包屑導航",
-        "animations": "動畫",
-        "text_style": "文字樣式",
-        "text_size": "文字大小",
-        "content_text_size": "Content text size",
-        "settings": "設定",
-        "truncate_testimonial_words": "截斷推薦詞 (字數)",
-        "image_cropped": "圖像將被裁剪以填滿整個螢幕的高度。",
-        "hide_section": "如果動態內容不存在，則隱藏此區段",
-        "show_cart": "顯示購物車",
-        "center_logo_image_on_mobile": "在行動裝置上居中標誌圖像",
-        "center_logo_image_on_mobile_info": "僅適用於居中標題對齊方式",
-        "custom_image_info": "建議使用 1200 x1200 像素的 jpg 格式。"
-      },
-      "typography": {
-        "letter_spacing": {
-          "heading": "字母間距"
-        }
-      },
-      "product_grid": {
-        "thumbnail": "媒體縮圖",
-        "grid": "產品網格設計",
-        "quick_buy": "快速購買卡",
-        "quick_buy_info": "新增即時「加入購物車」按鈕。 如果產品有變體，則會顯示「快速購買」卡。",
-        "animations": {
-          "label": "將滑鼠懸停在動畫上",
-          "option_1": "無",
-          "option_2a": "放大",
-          "option_2b": "縮小",
-          "option_3": "次要圖像",
-          "option_4": "重複 (樣式 1)",
-          "option_5": "重複 (樣式 2)"
-        },
-        "locations": {
-          "button": "快速購買按鈕位置",
-          "badges": "徽章位置"
-        },
-        "extra_caption": {
-          "label": "動態字幕",
-          "info": "這個主題可讓您新增帶有動態內容的額外標題。 [瞭解詳情](https://borders.helpscoutdocs.com/article/758-product-grid)。",
-          "position": {
-            "label": "位置",
-            "option_1": "標題上方",
-            "option_2": "標題下方"
-          }
-        }
-      },
-      "product_card": {
-        "badges": {
-          "settings": {
-            "discount_badge_option__3": "節省金額"
-          }
-        }
-      },
-      "embellishments": {
-        "image_loading": {
-          "label": "圖像加載視覺效果",
-          "option_2": "像素化",
-          "option_3": "純色",
-          "option_4": "無"
-        },
-        "image_animations": {
-          "label": "圖像滑鼠懸停在動畫上",
-          "info": "適用於一些具有連結 (除了產品項目) 的圖像。"
-        },
-        "text_links": {
-          "name": "文字連結"
-        },
-        "text_underline": {
-          "label": "滑鼠懸停效果",
-          "option_1": "強調 (強調色)",
-          "option_2": "底線 (文字顏色)",
-          "option_3": "斜體的"
-        },
-        "link_arrow": {
-          "label": "懸停時顯示箭頭",
-          "info": "用於子功能表、抽屜和其他一些區域中的連結。"
-        },
-        "card_hover": {
-          "label": "卡片懸停效果",
-          "option_1": "無",
-          "option_2": "強調色"
-        },
-        "parallax": {
-          "label": "滾動效果",
-          "option_1": "將特定區域動畫化呈現",
-          "option_2": "為圖像添加細微的縮放效果",
-          "mobile_info": "由於性能原因，效果在行動裝置上不起作用。"
-        }
-      },
-      "info_messages": {
-        "fill_height_with_media": "桌面上的媒體將根據卡片高度裁剪，以填滿整個卡片。 在行動裝置上，媒體將始終完整顯示。"
-      },
-      "borders": {
-        "name": "邊框",
-        "show": "顯示邊框",
-        "border_color": "邊框顏色",
-        "border_width": "邊框寬度",
-        "border_style": {
-          "label": "邊框樣式",
-          "option_1": "實心",
-          "option_2": "虛線",
-          "option_3": "點線"
-        },
-        "border_padding": "增加邊框內的空白區域",
-        "remove": {
-          "hide_borders": "隱藏邊框",
-          "hide_section_title_border": "隱藏標題邊框",
-          "hide_section_bottom_border": "隱藏區段底部邊框",
-          "padding": "移除內部空白區域",
-          "radius": "移除邊框圓角",
-          "padding_and_border": "移除內部空白區域和邊框圓角"
-        }
-      },
-      "colors": {
-        "header_section": "區段設計",
-        "header_inner": "內部內容設計",
-        "header_block": "方塊設計",
-        "options": {
-          "body_background": "主體背景",
-          "foreground": "前景"
-        }
-      },
-      "layout_labels": {
-        "mobile_layout": "行動裝置版面",
-        "style": "樣式",
-        "layout": "版面",
-        "content": "內容",
-        "section_heading": {
-          "label": "區段標題"
-        },
-        "section_heading_navigation": {
-          "label": "在桌面裝置顯示內部的滑桿導航元素",
-          "info": "在行動裝置上，滑桿導航將始終顯示在該區段下方"
-        },
-        "none": "無"
-      },
-      "icons": {
-        "no_icon": "無圖示",
-        "value": "地球-星球",
-        "earth_globe": "地球星球",
-        "flag": "旗",
-        "helpline": "諮詢專線",
-        "like_hand": "點讚手勢",
-        "map_marker": "地圖標記",
-        "security_shield": "安全防護",
-        "star": "星星",
-        "appointment": "預約",
-        "archive_box": "存檔盒",
-        "box": "盒",
-        "checkout_cart": "結帳購物車",
-        "currency": "貨幣",
-        "delivery": "交貨",
-        "delivery_time": "交貨時間",
-        "giftbox": "禮品盒",
-        "label": "標籤",
-        "open_24_hours": "24 小時營業",
-        "open_box": "開箱",
-        "paper_bag": "紙袋",
-        "shipping_truck": "運輸卡車",
-        "store": "商店",
-        "time": "時間",
-        "time_limit": "時間限制",
-        "wallet": "錢包",
-        "group": {
-          "commerce": "商業",
-          "business": "商家"
-        }
-      },
-      "aspect_ratio": {
-        "label": "長寬比",
-        "label_minimum": "最小長寬比",
-        "landscape": "橫向 (16:9)",
-        "standard": "標準 (3:2)",
-        "wide": "寬度 (2:1)",
-        "ultra_wide": "超寬 (21:9)"
-      },
-      "cart": {
-        "other_settings": "功能性",
-        "cart_actions": {
-          "label": "抽屜購物車操作",
-          "option_1": "顯示「查看購物車」按鈕",
-          "option_2": "顯示「結帳」按鈕",
-          "option_3": "顯示兩者"
-        },
-        "checkout_buttons_info": "加速結帳按鈕僅會在頁面初次載入時執行，在任何購物車操作後即會消失。",
-        "recommendations": "購物車建議",
-        "recommendations_info": "產品推薦由 Shopify 自動匯總。 若要最佳化清單，請新增「搜尋和探索」應用程式。 [瞭解詳情](https://help.shopify.com/manual/online-store/search-and-discovery/product-recommendations)"
-      },
-      "buttons_forms": {
-        "name": "按鈕和表單",
-        "border_radius": {
-          "label": "邊角圓弧度",
-          "option_1": "無",
-          "option_2": "略微圓角",
-          "option_3": "圓角",
-          "option_4": "完全圓角"
-        },
-        "text_transform": "按鈕使用大寫標籤"
-      }
-    }
-  },
-  "footer-menu-items": {
-    "open_links_in_new_window": "在新視窗中開啟連結",
-    "language_country_selector": {
-      "name": "語言和國家選擇器"
-    }
   }
 }

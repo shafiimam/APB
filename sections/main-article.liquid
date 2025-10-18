@@ -1,111 +1,344 @@
-{{ 'section-main-article.css' | asset_url | stylesheet_tag }}
-{{ 'component-blog-item.css' | asset_url | stylesheet_tag }}
-
 {%- assign date_format = 'general.date_format.month_day_year' | t -%}
+{{ 'section-main-article.css' | asset_url | stylesheet_tag }}
 
-{% # theme-check-disable %}
-{% capture content %}
-  {% if section.settings.blog_show_date or section.settings.blog_show_author or section.settings.blog_show_comments %}
-    <div class="blog-item__meta">
-
-      {%- if section.settings.blog_show_date -%}
-        <span class="blog-item__date text-size--16">{{ article.published_at | date: date_format }}</span>
-      {%- endif -%}
-
-      {%- if section.settings.blog_show_author -%}
-        <span class="blog-item__author text-size--16">{{ article.author | escape }}</span>
-      {%- endif -%}
-
-      {%- if section.settings.blog_show_comments -%}
-        <span class="blog-item__date text-size--16">{{ 'blog.grid.comments_count' | t: count: article.comments_count }}</span>
-      {%- endif -%}
-      
-    </div>
-  {% endif %}
-{% endcapture %}
-{% # theme-check-enable %}
-
-<div class="article" data-js-prlx-parent>
-  {%- render 'page-heading', title: article.title | escape, content: content, content_style: 'gutter-top--small  remove-empty-space', custom_margin: 'gutter-bottom--regular' -%}
-
-  <div style="padding:0 var(--grid-padding)">
-    {%- if article.image and section.settings.show_image -%}
-      {%- render 'media-shape', shape: section.settings.media_shape, is_article: true, id: section.id -%}
-
-      <div
-        class="
-          article__featured-image-wrapper
-          article__featured-image-wrapper--{{ section.settings.image_alignment }}
-          article__featured-image-wrapper--{{ section.settings.image_width }}
-        "
-      >
-        <div class="article__featured-image" data-js-prlx-children>
-          {%- if section.settings.image_width == 'full' %}
-            {%- liquid
-              if settings.page_boxed_layout
-                assign sizes = 'sizes="(max-width: 1360px) 100vw, 1360px"'
-              else
-                assign sizes = 'sizes="100vw"'
-              endif
-            -%}
-          {%- else -%}
-            {%- if section.settings.image_width == 'one-half' -%}
-              {%- liquid
-                if settings.page_boxed_layout
-                  assign sizes = 'sizes="(max-width: 1023px) 100vw, (max-width: 1360px) 50vw, 680px"'
-                else
-                  assign sizes = 'sizes="(max-width: 1023px) 100vw, 50vw"'
-                endif
-              -%}
-            {%- else -%}
-              {%- liquid
-                if settings.page_boxed_layout
-                  assign sizes = 'sizes="(max-width: 1023px) 100vw, (max-width: 1360px) 75vw, 1020px"'
-                else
-                  assign sizes = 'sizes="(max-width: 1023px) 100vw, 75vw"'
-                endif
-              -%}
-            {%- endif -%}
-          {%- endif -%}
-
-          {%- liquid
-            assign aspect_ratio = article.image.aspect_ratio
-            render 'lazy-image', image: article.image.src, alt: article.title, ratio: aspect_ratio, sizes: sizes, class: 'lazy-image--to-reveal', preload: 'high', prlx: true
-          %}
-        </div>
+<div class="site-box-container container--fullscreen box--can-stick">
+  <div
+    class="site-box box--big lap--box--small-fl-auto box--typo-big box--top-align box--column-flow box__heading"
+    data-order="0"
+  >
+    <div class="reduce-top-margin">
+      <div class="site-box-content">
+        {%- unless section.settings.layout contains 'title-on-right' and article.image != blank -%}
+          <h1 class="title h1 heading" style="color: #fff;">{{ article.title }}</h1>
+          {% for tag in article.tags %}
+            {% if tag contains 'event-date::' %}
+              <!-- FORMAT!!! event-date::2020-12-31T00:00:00-05:00 -->
+              {% assign _date = tag | remove: 'event-date::' %}
+              {% assign time = _date | date: '%I:%M %P' %}
+              {% break %}
+            {% endif %}
+          {% endfor %}
+          {% if _date and blog.handle == 'blog-events' %}
+            <p class="event-blog-date">
+              {{ _date | date: '%b %d' }}
+            </p>
+          {% else %}
+            <div class="subtitle article-meta text-size--smaller">
+              {%- if section.settings.blog_show_date -%}
+                <span class="article-meta__date">{{ article.published_at | date: date_format }}</span>
+              {%- endif -%}
+              {%- if section.settings.blog_show_author -%}
+                <span class="article-meta__author">{{ 'blog.article.author' | t: author: article.author }}</span>
+              {%- endif -%}
+              {%- if section.settings.blog_show_comments and blog.comments_enabled? -%}
+                <span class="article-meta__comments"
+                  ><a href="#comments">
+                    {{ 'blog.grid.comments_count' | t: count: article.comments_count }}
+                  </a></span
+                >
+              {%- endif -%}
+            </div>
+          {% endif %}
+          {% if _date and blog.handle == 'blog-events' %}
+            <div class="event-meta">
+              <div class="event-meta-date">
+                <h2 class="h1">{{ _date | date: '%A' }}</h2>
+                <p>{{ _date | date: '%m.%d.%Y' }}</p>
+                <p>{{ time }}</p>
+              </div>
+              <div class="event-meta-tags">
+                <p>
+                  {% for tag in article.tags %}
+                    {% if tag contains '#' %}
+                      {{ tag -}}
+                      <br>
+                    {% endif %}
+                  {% endfor %}
+                </p>
+              </div>
+            </div>
+          {% endif %}
+          {%- if settings.headings_hr -%}<hr>{%- endif -%}
+        {%- endunless -%}
       </div>
-    {%- endif -%}
 
-    <div
-      class="
-        article__content-wrapper gutter-top--regular
-        article__content-wrapper--{{ section.settings.content_width }}
-        article__content-wrapper--{{ section.settings.content_alignment }}
-      "
-    >
-      <div
-        class="
-          article__content rte gutter-bottom--regular remove-empty-space
-          {{ section.settings.text_font }} {{ section.settings.text_line_height }} {{ section.settings.text_size }}
-        "
-      >
-        {{ article.content }}
+      {%- if section.settings.layout contains 'with-image' and article.image -%}
+        <span
+          class="site-box-background {% if section.settings.mobile_overlay_background != "rgba(0,0,0,0)" %} with-image {% endif %}"
+          aria-hidden="true"
+        >
+          {%- liquid
+            render 'lazy-image', image: article.image, id: section.id, sizes: '(max-width: 1024px) and (orientation: portrait) max(100vw, 60vh), (max-width: 768px) max(100vw, 60vh), max(50vw, 100vh)', preload: true
+            if settings.show_preloader and section.settings.layout contains 'title-on-right'
+              render 'preloader'
+            endif
+          -%}
+        </span>
+      {%- endif -%}
+    </div>
+  </div>
+
+  <div
+    class="site-box box--big lap--box--bigger box__text box--typo-big box--top-align box--column-flow scroll-movers-parent"
+    data-order="1"
+  >
+    <div class="site-box-content reduce-top-margin">
+      <div>
+        {%- if section.settings.layout contains 'title-on-right' and article.image != blank -%}
+          <div class="article-right-side-title">
+            <h1 class="title">{{ article.title }}</h1>
+
+            <div class="subtitle article-meta text-size--smaller">
+              {%- if section.settings.blog_show_date -%}
+                <span class="article-meta__date">{{ article.published_at | date: date_format }}</span>
+              {%- endif -%}
+              {%- if section.settings.blog_show_author -%}
+                <span class="article-meta__author">{{ 'blog.article.author' | t: author: article.author }}</span>
+              {%- endif -%}
+              {%- if section.settings.blog_show_comments and blog.comments_enabled? -%}
+                <span class="article-meta__comments"
+                  ><a href="#comments">
+                    {{ 'blog.grid.comments_count' | t: count: article.comments_count }}
+                  </a></span
+                >
+              {%- endif -%}
+            </div>
+          </div>
+        {%- endif -%}
+
+        <div class="rte">
+          {{ article.content }}
+        </div>
+
+        {%- for block in section.blocks -%}
+          {%- case block.type -%}
+            {%- when 'social_sharing' -%}
+              <aside class="article-sharing">
+                {%- render 'share', title: article.title, url: article.url, image: article.image -%}
+              </aside>
+
+            {%- when 'blog_tags' -%}
+              {%- unless article.tags == blank -%}
+                <div class="article-tags rte">
+                  <span class="title">{{ 'blog.grid.tags_label' | t }}</span>
+                  {%- for tag in article.tags -%}
+                    <span class="tag"
+                      ><a href="{{ blog.url }}/tagged/{{ tag.handle }}">{{ tag }}</a></span
+                    >
+                  {%- endfor -%}
+                </div>
+              {%- endunless -%}
+
+            {%- when 'blog_navigation' -%}
+              {%- if blog.next_article or blog.previous_article -%}
+                {% if blog.handle != 'blog-events' %}
+                  <nav class="post-navigation">
+                    {% if blog.previous_article %}
+                      <a class="left" href="{{ blog.previous_article }}">
+                        <span aria-hidden="true" role="img">
+                          {%- render 'theme-symbols', icon: 'arrow_icon_smaller' -%}
+                        </span>
+                        <span class="underline-animation">{{ 'blog.article.previous_article_link' | t }}</span>
+                      </a>
+                    {% endif %}
+                    {%- if blog.next_article -%}
+                      <a class="right" href="{{ blog.next_article }}">
+                        <span class="underline-animation">{{ 'blog.article.next_article_link' | t }} </span>
+                        <span aria-hidden="true" role="img">
+                          {%- render 'theme-symbols', icon: 'arrow_icon_smaller' -%}
+                        </span>
+                      </a>
+                    {% endif %}
+                  </nav>
+                {% endif %}
+              {%- endif -%}
+          {%- endcase -%}
+        {%- endfor -%}
+
+        {%- if blog.comments_enabled? -%}
+          <div id="comments" class="comments">
+            <h3 class="simple-title h4">{{ 'blog.article.comments_list_title' | t: count: article.comments_count }}</h3>
+
+            {%- paginate article.comments by 10 -%}
+              {%- if comment and comment.created_at -%}
+                <p class="note form-success">
+                  {%- if blog.moderated? -%}
+                    {{ 'blog.article.comment_under_moderation' | t }}
+                  {%- else -%}
+                    {{ 'blog.article.comment_posted' | t }}
+                  {%- endif -%}
+                </p>
+              {%- endif -%}
+
+              {%- if article.comments_count > 0 -%}
+                <ul class="comments-list">
+                  {%- for comment in article.comments -%}
+                    <li id="{{ comment.id }}" class="comment">
+                      <div class="rte">
+                        {{ comment.content }}
+                      </div>
+
+                      <span class="text-size--smaller">
+                        {%- capture author -%}<strong>{{ comment.author }}</strong>{%- endcapture -%}
+                        {%- capture date %}<strong><time datetime="{{ comment.created_at | date: '%Y-%m-%d' }}">{{ comment.created_at | date: date_format }}</time></strong>{%- endcapture -%}
+                        {{ 'blog.article.comment_meta_html' | t: author: author, date: date }}
+                      </span>
+                    </li>
+                  {% endfor %}
+                </ul>
+
+                {%- render 'pagination', paginate: paginate -%}
+
+              {%- else -%}
+                <p>{{ 'blog.article.no_comments_message' | t }}</p>
+              {%- endif -%}
+
+              <div class="form-vertical">
+                {%- form 'new_comment', article -%}
+                  <div class="simple-grid">
+                    <div class="grid__item one-whole">
+                      <h3 class="simple-title h4" id="AddCommentTitle" style="margin-bottom:0">
+                        {{ 'blog.article.comments_form_title' | t }}
+                      </h3>
+                    </div>
+
+                    {%- if form.errors -%}
+                      <div class="grid__item one-whole">
+                        {%- render 'form-errors', form: form -%}
+                      </div>
+                    {%- endif -%}
+
+                    <div class="grid__item one-half portable--one-whole">
+                      <label for="CommentAuthor" class="hidden-label">
+                        {{- 'blog.article.comments_form_name_label' | t -}}
+                      </label>
+                      <input
+                        type="text"
+                        name="comment[author]"
+                        id="CommentAuthor"
+                        class="input-full{% if form.errors contains 'author' %} error{% endif %}"
+                        placeholder="{{ 'blog.article.comments_form_name_label' | t }}"
+                        value="{{ form.author }}"
+                        autocapitalize="words"
+                      >
+                    </div>
+
+                    <div class="grid__item one-half portable--one-whole">
+                      <label for="CommentEmail" class="hidden-label">
+                        {{- 'blog.article.comments_form_email_label' | t -}}
+                      </label>
+                      <input
+                        type="email"
+                        name="comment[email]"
+                        id="CommentEmail"
+                        class="input-full{% if form.errors contains 'email' %} error{% endif %}"
+                        placeholder="{{ 'blog.article.comments_form_email_label' | t }}"
+                        value="{{ form.email }}"
+                        autocorrect="off"
+                        autocapitalize="off"
+                      >
+                    </div>
+
+                    <div class="grid__item one-whole">
+                      <label for="CommentBody" class="hidden-label">
+                        {{- 'blog.article.comments_form_message_label' | t -}}
+                      </label>
+                      <textarea
+                        name="comment[body]"
+                        id="CommentBody"
+                        class="input-full{% if form.errors contains 'body' %} error{% endif %}"
+                        placeholder="{{ 'blog.article.comments_form_message_label' | t }}"
+                      >{{ form.body }}</textarea>
+                    </div>
+
+                    <div class="grid__item" one-whole>
+                      <button type="submit" class="button button--solid">
+                        <span class="button-scroll-in">{{ 'blog.article.comments_form_submit_label' | t }}</span>
+                      </button>
+                    </div>
+                  </div>
+
+                  {%- if blog.moderated? -%}
+                    <span class="text-size--smaller" style="margin-top:2em;display:block">
+                      {{- 'blog.article.comments_notice' | t -}}
+                    </span>
+                  {%- endif -%}
+                {%- endform -%}
+              </div>
+            {%- endpaginate -%}
+          </div>
+        {%- endif -%}
       </div>
     </div>
   </div>
 </div>
 
-{%- render 'color-scheme', color_scheme: blank, hide_section_bottom_border: false, prlx: true -%}
+{%- if section.settings.mobile_overlay_text != 'rgba(0,0,0,0)'
+  and section.settings.layout contains 'with-image'
+  and article.image
+-%}
+  {% style %}
+    #shopify-section-{{ section.id }} .box__heading,
+    #shopify-section-{{ section.id }} .box__heading a {
+      color: {{ section.settings.mobile_overlay_text }};
+    }
+  {% endstyle %}
+{%- endif -%}
+{%- if section.settings.mobile_overlay_background != 'rgba(0,0,0,0)' -%}
+  {% style %}
+    #shopify-section-{{ section.id }} .site-box-background.with-image:after {
+      background: {{ section.settings.mobile_overlay_background }};
+    }
+  {% endstyle %}
+{%- endif -%}
 
 {% schema %}
 {
-  "name": "t:sections.local-extra-words.sections.main-article.name",
-  "class": "article element--has-section-borders",
+  "name": "t:sections.main-article.name",
   "tag": "article",
   "settings": [
     {
+      "type": "select",
+      "id": "layout",
+      "label": "t:sections.split-extra-words.sections.main-article-page.settings.layout.label",
+      "options": [
+        {
+          "value": "title-on-left with-image",
+          "label": "t:sections.split-extra-words.sections.main-article-page.settings.layout.options__1",
+          "group": "t:sections.split-extra-words.sections.main-article-page.settings.layout.groups__1"
+        },
+        {
+          "value": "title-on-left no-image",
+          "label": "t:sections.split-extra-words.sections.main-article-page.settings.layout.options__2",
+          "group": "t:sections.split-extra-words.sections.main-article-page.settings.layout.groups__1"
+        },
+        {
+          "value": "title-on-right with-image",
+          "label": "t:sections.split-extra-words.sections.main-article-page.settings.layout.options__3",
+          "group": "t:sections.split-extra-words.sections.main-article-page.settings.layout.groups__2"
+        }
+      ],
+      "default": "title-on-left with-image"
+    },
+    {
+      "type": "paragraph",
+      "content": "t:sections.split-extra-words.sections.main-article-page.settings.layout.info"
+    },
+    {
+      "id": "mobile_overlay_background",
+      "type": "color",
+      "label": "t:sections.split-extra-words.sections.main-collection-page.settings.mobile_layout.overlay_background",
+      "default": "rgba(0,0,0,0)"
+    },
+    {
+      "id": "mobile_overlay_text",
+      "type": "color",
+      "label": "t:sections.split-extra-words.sections.main-collection-page.settings.mobile_layout.overlay_text",
+      "default": "rgba(0,0,0,0)"
+    },
+    {
       "type": "header",
-      "content": "t:raw-extra-words.settings_schema.labels.article_meta"
+      "content": "t:sections.split-extra-words.sections.main-article-page.settings.information.header"
     },
     {
       "type": "checkbox",
@@ -124,196 +357,23 @@
       "id": "blog_show_comments",
       "label": "t:sections.main-article.blocks.title.settings.blog_show_comments.label",
       "default": false
+    }
+  ],
+  "blocks": [
+    {
+      "type": "social_sharing",
+      "name": "t:sections.main-article.blocks.social_sharing.name",
+      "limit": 1
     },
     {
-      "type": "header",
-      "content": "t:sections.main-article.blocks.featured_image.name"
+      "type": "blog_navigation",
+      "name": "t:sections.main-article.blocks.blog_navigation.name",
+      "limit": 1
     },
     {
-      "type": "checkbox",
-      "id": "show_image",
-      "label": "t:raw-extra-words.settings_schema.labels.show_image",
-      "default": true
-    },
-    {
-      "type": "select",
-      "id": "image_width",
-      "label": "t:sections.local-extra-words.sections.image-section.settings.image_size.label",
-      "options": [
-        {
-          "value": "one-half",
-          "label": "t:raw-extra-words.settings_schema.labels.options.option_8"
-        },
-        {
-          "value": "three-quarters",
-          "label": "t:raw-extra-words.settings_schema.options.three_quarters"
-        },
-        {
-          "value": "full",
-          "label": "t:sections.image.fullwidth"
-        }
-      ],
-      "default": "one-half"
-    },
-    {
-      "type": "select",
-      "id": "image_alignment",
-      "label": "t:raw-extra-words.new_schema.alignment",
-      "options": [
-        {
-          "value": "left",
-          "label": "t:raw-extra-words.sections.headings.alignment.option_1"
-        },
-        {
-          "value": "center",
-          "label": "t:raw-extra-words.sections.headings.alignment.option_2"
-        },
-        {
-          "value": "right",
-          "label": "t:raw-extra-words.sections.headings.alignment.option_3"
-        }
-      ],
-      "default": "center"
-    },
-    {
-      "type": "select",
-      "id": "media_shape",
-      "label": "t:raw-extra-words.settings_schema.labels.media_shape",
-      "options": [
-        {
-          "value": "none",
-          "label": "t:raw-extra-words.settings_schema.labels.media_shape_options.option_0"
-        },
-        {
-          "value": "9999px 9999px var(--brg) var(--brg)",
-          "label": "t:raw-extra-words.settings_schema.labels.media_shape_options.option_1"
-        },
-        {
-          "value": "var(--brg) 9999px 9999px var(--brg)",
-          "label": "t:raw-extra-words.settings_schema.labels.media_shape_options.option_2"
-        },
-        {
-          "value": "var(--brg) var(--brg) 9999px 9999px",
-          "label": "t:raw-extra-words.settings_schema.labels.media_shape_options.option_3"
-        },
-        {
-          "value": "9999px var(--brg) var(--brg) 9999px",
-          "label": "t:raw-extra-words.settings_schema.labels.media_shape_options.option_4"
-        },
-        {
-          "value": "9999px 9999px 9999px 9999px",
-          "label": "t:raw-extra-words.settings_schema.labels.media_shape_options.option_5"
-        }
-      ],
-      "default": "none"
-    },
-    {
-      "type": "header",
-      "content": "t:raw-extra-words.settings_schema.labels.content"
-    },
-    {
-      "type": "select",
-      "id": "content_width",
-      "label": "t:sections.local-extra-words.settings_schema.borders.settings.width",
-      "options": [
-        {
-          "value": "one-half",
-          "label": "t:raw-extra-words.settings_schema.labels.options.option_8"
-        },
-        {
-          "value": "three-quarters",
-          "label": "t:raw-extra-words.settings_schema.options.three_quarters"
-        },
-        {
-          "value": "full",
-          "label": "t:sections.image.fullwidth"
-        }
-      ],
-      "default": "one-half"
-    },
-    {
-      "type": "select",
-      "id": "content_alignment",
-      "label": "t:raw-extra-words.new_schema.alignment",
-      "options": [
-        {
-          "value": "left",
-          "label": "t:raw-extra-words.sections.headings.alignment.option_1"
-        },
-        {
-          "value": "center",
-          "label": "t:raw-extra-words.sections.headings.alignment.option_2"
-        },
-        {
-          "value": "right",
-          "label": "t:raw-extra-words.sections.headings.alignment.option_3"
-        }
-      ],
-      "default": "center"
-    },
-    {
-      "type": "select",
-      "id": "text_font",
-      "label": "t:raw-extra-words.new_schema.text_font",
-      "options": [
-        {
-          "value": "text-font--body",
-          "label": "t:sections.split-extra-words.settings_schema.typography.headings.body"
-        },
-        {
-          "value": "text-font--headings",
-          "label": "t:sections.split-extra-words.settings_schema.typography.headings.headings"
-        }
-      ],
-      "default": "text-font--body"
-    },
-    {
-      "type": "select",
-      "id": "text_size",
-      "label": "t:sections.footer.blocks.text.settings.text_size.label",
-      "options": [
-        {
-          "value": "text-size--20",
-          "label": "t:raw-extra-words.settings_schema.options.extra_small"
-        },
-        {
-          "value": "text-size--30",
-          "label": "t:raw-extra-words.settings_schema.options.small"
-        },
-        {
-          "value": "text-size--40",
-          "label": "t:raw-extra-words.settings_schema.options.regular"
-        },
-        {
-          "value": "text-size--60",
-          "label": "t:raw-extra-words.settings_schema.options.large"
-        }
-      ],
-      "default": "text-size--20"
-    },
-    {
-      "type": "select",
-      "id": "text_line_height",
-      "label": "t:sections.split-extra-words.settings_schema.typography.settings.line_height",
-      "options": [
-        {
-          "value": "text-line-height--default",
-          "label": "t:raw-extra-words.settings_schema.options.default"
-        },
-        {
-          "value": "text-line-height--custom-small",
-          "label": "t:raw-extra-words.settings_schema.options.small"
-        },
-        {
-          "value": "text-line-height--custom-medium",
-          "label": "t:raw-extra-words.settings_schema.options.medium"
-        },
-        {
-          "value": "text-line-height--custom-large",
-          "label": "t:raw-extra-words.settings_schema.options.large"
-        }
-      ],
-      "default": "text-line-height--default"
+      "type": "blog_tags",
+      "name": "t:sections.main-article.blocks.tags.label",
+      "limit": 1
     }
   ]
 }

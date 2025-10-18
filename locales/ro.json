@@ -13,10 +13,11 @@
       "title": "Pagina nu a fost găsită",
       "subtitle": "Pagina pe care o cauți nu poate fi găsită",
       "search_placeholder": "Caută produse...",
-      "continue_browsing": "Continuă navigarea"
+      "continue_browsing": "Continuă navigarea",
+      "search": "Caută "
     },
     "sharing": {
-      "title": "Partajare:",
+      "title": "Partajați",
       "facebook": "Facebook",
       "twitter": "X (Twitter)",
       "pinterest": "Pinterest",
@@ -26,8 +27,7 @@
     "newsletter": {
       "email_label": "Introdu adresa ta de e-mail",
       "submit_label": "Trimitere",
-      "confirmation": "Îți mulțumim că te-ai abonat!",
-      "title": "Buletin informativ"
+      "confirmation": "Îți mulțumim că te-ai abonat!"
     },
     "contact_form": {
       "title": "Trimite-ne un mesaj",
@@ -37,7 +37,10 @@
       "message_label": "Mesaj",
       "subject_label": "Subiect",
       "submit_label": "Trimitere",
-      "success_message": "Îți mulțumim că ne-ai contactat! Îți vom răspunde cât mai repede posibil."
+      "success_message": "Îți mulțumim că ne-ai contactat! Îți vom răspunde cât mai repede posibil.",
+      "map": {
+        "google_maps_link": "Deschide în Google Maps"
+      }
     },
     "password_page": {
       "login_form_heading": "Intră în magazin folosind parola",
@@ -62,20 +65,15 @@
       "logged_out": "Conectare"
     },
     "breadcrumb": {
-      "404": "404",
       "homepage": "Acasă",
       "collections": "Colecții",
-      "search": "Căutare",
+      "search": "Rezultatele căutării pentru \"{{ terms }}\"",
       "blog": "Blog",
-      "account": {
-        "title": "Cont",
-        "addresses": "Adrese",
-        "orders": "Comenzi"
-      },
+      "account": "Cont",
       "cart": "Coș"
     },
     "date_format": {
-      "month_day_year": "%b %d, %Y",
+      "month_day_year": "%d %b, %Y",
       "days": "Zile",
       "hours": "Ore",
       "minutes": "Minute",
@@ -92,10 +90,10 @@
       "item_added": "Articolul a fost adăugat în coș",
       "increase_quantity": "Măriți cantitatea",
       "decrease_quantity": "Scădeți cantitatea",
-      "open_menu": "Meniu",
+      "open_menu": "Deschideți meniul",
       "open_filters": "Deschideți filtrele",
       "open_search": "Deschideți căutarea",
-      "open_cart": "Coș",
+      "open_cart": "Deschideți coșul",
       "close_sidebar": "Închideți bara laterală",
       "close_popup": "Închideți popup-ul",
       "skip_to_content": "Salt la conținut",
@@ -104,8 +102,8 @@
       "close": "Închidere",
       "back": "Înapoi",
       "play_video": "Redare clip video",
-      "language_dropdown_label": "Alegeți limba",
-      "country_dropdown_label": "Alegeți moneda",
+      "language_dropdown_label": "Limbă",
+      "country_dropdown_label": "Țară/Regiune",
       "quantity": "Cantitate",
       "price": {
         "regular": "Preț obișnuit",
@@ -121,36 +119,58 @@
       },
       "rating_info": "Evaluare: {{ rating_value }} din {{ rating_max }}",
       "top": "Sus",
-      "go_to_top": "Mergeți la începutul paginii",
+      "go_to_top": "Sus",
       "slide": "Afișează slide-ul {{ count }}",
       "next_slide": "Slide-ul următor",
-      "previous_slide": "Slide-ul anterior",
-      "time_left": "Timp rămas",
-      "show_more": "Afișați mai mult",
-      "show_less": "Afișați mai puțin",
-      "read_less": "Citiți mai puțin",
-      "read_more": "Citiți mai mult",
-      "open_locales": "Alegeți limba / moneda"
+      "previous_slide": "Slide-ul anterior"
     },
     "cookies_popup": {
       "title": "Cookie-uri",
       "content": "Acest site web utilizează cookie-uri pentru a se asigura că vă oferă cea mai bună experiență pe dispozitivul nostru.",
       "button_label": "Acceptați toate modulele cookie",
-      "button_label_decline": "Refuză toate modulele cookie",
-      "accept_button_label": "Acceptare",
-      "decline_button_label": "Respingere"
+      "button_label_decline": "Refuză toate modulele cookie"
     },
     "onboarding": {
       "product_title": "Titlul produsului",
       "collection_title": "Titlul colecției",
       "author_name": "Numele autorului",
       "article_title": "Titlul articolului",
-      "seven_comments": "7 comentarii"
+      "seven_comments": "7 comentarii",
+      "vendor_name": "Vânzător"
     },
-    "form": {
-      "thank_you": "Vă mulțumesc!",
-      "warning": "Avertisment!"
-    }
+    "navigation": {
+      "promotion": "Promoție",
+      "account": "Cont",
+      "login": "Autentificare",
+      "logout": "Deconectați-vă"
+    },
+    "search": {
+      "title": "Căutați în magazinul nostru",
+      "search_page_title": "Caută ",
+      "search_results_title": "Rezultatele căutării",
+      "placeholder": "Introduceți un cuvânt cheie",
+      "collection_results_title": "Colecții",
+      "page_results_title": "Pagini",
+      "search_for_html": "Caută după <strong>\"{{ terms }}\"</strong>",
+      "try_again": "Încearcă din nou cu un cuvânt diferit.",
+      "article_results_title": "Din jurnal",
+      "search_button_label": "Caută ",
+      "search_again_button_label": "Caută din nou",
+      "results_for_html": {
+        "one": "{{ count }} Rezultatul pentru \"{{ terms }}\"",
+        "other": "{{ count }} Rezultatele pentru \"{{ terms }}\""
+      }
+    },
+    "paginate": {
+      "next_page": "Pagina urmatoare",
+      "previous_page": "Pagina precedentă"
+    },
+    "accept": "Accept",
+    "time_left": "Timpul rămas",
+    "shop_now": "Cumpără acum",
+    "share_label": "Distribuie:",
+    "payment_methods": "Metode de plată acceptate",
+    "social_profiles": "Urmariți-ne pe rețelele sociale"
   },
   "collections": {
     "title": "Colecții",
@@ -168,24 +188,29 @@
     },
     "max_price_html": "Cel mai mare preț este {{ price }}",
     "product_count": {
-      "one": "Prezentarea {{ product_count }} {{ count }} produsului",
-      "other": "Prezentarea {{ product_count }} {{ count }} produselor"
+      "one": "{{ product_count }} din {{ count }} produs",
+      "other": "{{ product_count }} din {{ count }} produse"
     },
     "product_count_simple": {
-      "one": "Prezentarea {{ count }} produsului",
-      "other": "Prezentarea {{ count }} produselor"
+      "one": "{{ count }} produs",
+      "other": "{{ count }} produse"
     },
     "reset": "Resetare",
     "sort_button": "Sortare",
-    "sort_by_label": "Sortare după",
+    "sort_by_label": "Sortare după:",
     "to": "Către",
     "use_fewer_filters_html": "Folosește mai puține filtre sau <a class=\"{{ class }}\" href=\"{{ link }}\">clear all</a>",
     "view_all_products": "Vizualizați toate produsele",
     "no_collections": "Ne pare rău, dar magazinul nu are nicio colecție în acest moment.",
     "match_all_label": "Potrivește-le pe toate",
-    "refine": "Rafinare",
-    "view_all_collections": "Vizualizare toate colecțiile",
-    "active_filters": "Filtre active:"
+    "navigation": {
+      "previous": "Anteriorul",
+      "next": "Următorul"
+    },
+    "results_with_count": {
+      "one": "{{ count }} rezultat",
+      "other": "{{ count }} rezultate"
+    }
   },
   "products": {
     "grid": {
@@ -199,13 +224,7 @@
       "save_amount_html": "Economisiți {{ amount }}",
       "save_up_to_amount_html": "Economisiți până la {{ amount }}",
       "save_percent": "Până la {{ percent }}",
-      "choose_variant_first": "Selectați opțiunile",
-      "select_variant": "Alegeți {{ variant }}",
-      "color_variants_count": {
-        "one": "{{ count }} culoare disponibilă",
-        "other": "{{ count }} culori disponibile"
-      },
-      "loading": "Încărcare..."
+      "vendor_html": "de {{ vendor }}"
     },
     "page": {
       "sku": "SKU: ",
@@ -216,21 +235,19 @@
         "sold_out_variant": "Epuizat",
         "unavailable_variant": "Indisponibil",
         "one_product": "A mai rămas un singur produs!",
-        "few_products": "Stoc redus! Au mai rămas doar {{ count }} produse",
+        "few_products": "Au mai rămas {{ count }} produse",
         "many_products": "Au mai rămas {{ count }} produse",
-        "enough_products": "Suficiente produse în stoc",
-        "no_products": "Stoc temporar inexistent",
-        "preorder": "Acest produs nu mai este în stoc, dar îl poți comanda.",
-        "preoder": "Acest produs este epuizat, dar îl puteți comanda în continuare."
+        "enough_products": "Acest produs este în stoc",
+        "no_products": "Nu a mai rămas niciun produs",
+        "preorder": "Acest produs nu mai este în stoc, dar îl poți comanda."
       },
       "add_to_cart_button": "Adăugare în coș",
       "choose_options_button": "Alegeți opțiuni",
       "preorder_button": "Precomandă",
       "share_link": "Partajare",
       "reviews_count": {
-        "one": "1 recenzie",
-        "other": "{{ count }} recenzii",
-        "none": "Încă nu există recenzii"
+        "one": "{{ count }} recenzie",
+        "other": "{{ count }} recenzii"
       },
       "loading_reviews": "Se încarcă mai multe recenzii",
       "include_taxes": "Incluzând taxele.",
@@ -238,30 +255,23 @@
       "required_line_item": "Acest câmp este obligatoriu",
       "view_in_space": "Vizualizează în spațiul tău",
       "view_in_space_label": "\"Vizualizează în spațiul tău\" încarcă elementul în fereastra de realitate augmentată",
-      "sales_amount_html": "economisiți {{ amount }}",
-      "variants": "Variante"
+      "no_reviews": "Nu există recenzii pentru acest produs. Fii primul care lasă unul!",
+      "select_variant": "Selctează {{ variant }}"
     },
     "featured_product": {
       "mobile_title": "Produs recomandat",
-      "view_product_details": "Vizualizați detaliile produsului"
-    },
-    "bundles": {
-      "title": "Conținutul pachetului",
-      "add_product_to_bundle": "Adăugați la pachetul de produse",
-      "add_bundle_to_cart": "Adăugați la coş",
-      "choose_products_first": "Alegeți mai întâi produsele",
-      "add_all_to_cart": "Adăugați toate produsele la coş"
+      "view_product_details": "Vezi pagina produsului"
     }
   },
   "cart": {
-    "title": "Coș",
-    "total": "Total",
-    "subtotal": "Subtotal",
+    "title": "Coșul dvs.",
+    "total": "Total:",
+    "subtotal": "Subtotal:",
     "discount": "Reducere",
-    "discounts": "Reduceri",
-    "checkout": "Finalizare plată",
+    "discounts": "Reduceri:",
+    "checkout": "Finalizare comandă",
     "update": "Actualizare coș",
-    "note": "Instrucțiuni pentru a comanda",
+    "note": "Instrucțiuni speciale pentru vânzător",
     "policies": {
       "taxes_and_shipping_policy_at_checkout_html": "Taxele și <a href=\"{{ link }}\">transportul</a> sunt calculate la finalizarea comenzii",
       "taxes_included_but_shipping_at_checkout": "Taxele sunt incluse și transportul este calculat la finalizarea comenzii",
@@ -299,12 +309,7 @@
       "quantity": "Cantitate",
       "total": "Total"
     },
-    "discount_codes_label": "Coduri de reducere",
-    "discount_code_error": "Codul de reducere nu poate fi aplicat coșului tău",
-    "remove_discount_code": "Șterge codul de reducere: {{ code }}",
-    "continue_shopping": "Continuați cumpărăturile",
-    "quick_buy_product": "Cumpărați acum",
-    "quick_view_product": "Vizualizați produsul"
+    "quick_buy": "Cumpără"
   },
   "blog": {
     "grid": {
@@ -312,7 +317,7 @@
         "one": "{{ count }} comentariu",
         "other": "{{ count }} comentarii"
       },
-      "tags_label": "Etichete",
+      "tags_label": "Etichetat cu:",
       "read_more_label": "Citiți în continuare",
       "no_articles_text": "Momentan, nu există articole în acest blog.",
       "tags_dropdown": {
@@ -320,7 +325,10 @@
       }
     },
     "article": {
-      "comments_list_title": "Comentarii",
+      "comments_list_title": {
+        "one": "{{ count }} Comentariu",
+        "other": "{{ count }} Comentarii"
+      },
       "comment_under_moderation": "Comentariul tău a fost publicat cu succes. O să-l publicăm în scurt timp, deoarece blog-ul nostru este moderat.",
       "comment_posted": "Comentariul tău a fost publicat cu succes! Îți mulțumim!",
       "no_comments_message": "Nu există comentarii la acest articol. Fii primul care lasă un mesaj!",
@@ -331,7 +339,9 @@
       "comments_form_submit_label": "Trimite comentariul",
       "comments_notice": "Atenție: comentariile trebuie aprobate înainte de publicare",
       "previous_article_link": "Articolul precedent",
-      "next_article_link": "Articolul următor"
+      "next_article_link": "Articolul următor",
+      "author": "de {{ author }}",
+      "comment_meta_html": "{{ author }} la {{ date }}"
     },
     "view_all_articles": "Vizitați blogul"
   },
@@ -362,29 +372,26 @@
       "search_button_label": "Căutare",
       "search_again_button_label": "Caută din nou",
       "continue_browsing": "Continuă navigarea"
-    },
-    "drawer": {
-      "title": "Căutare",
-      "placeholder": "Tastați un cuvânt cheie..."
     }
   },
   "customers": {
     "account_page": {
-      "title": "Cont",
+      "title": "Contul meu",
       "subtitle": "Istoric comenzi",
       "orders_table": {
         "order": "Comandă",
         "date": "Dată",
-        "payment_status": "Plată",
-        "fulfillment_status": "Finalizare",
+        "payment_status": "Stare plată",
+        "fulfillment_status": "Stare procesare",
         "total": "Total",
-        "view_order": "Vezi comanda"
+        "view_order": "Vezi comanda",
+        "title": "Comenzi"
       },
       "no_orders_message": "Încă nu ai făcut nicio comandă.",
       "account_details_title": "Detalii cont",
       "account_details_subtitle": "Adrese",
       "view_addresses_link": "Vizualizare adrese",
-      "view_order_button_label": "Vizualizați comanda"
+      "return_link": "Înapoi"
     },
     "account_activation_page": {
       "title": "Activare cont",
@@ -401,7 +408,7 @@
       "form_login_button": "Conectare",
       "form_logout_button": "Deconectare",
       "forgot_password_check": "Ai uitat parola?",
-      "new_customer_button": "Client nou? Înscrieți-vă!",
+      "new_customer_button": "Client nou?",
       "guest_check": "Continuare ca vizitator",
       "guest_button": "Să începem",
       "password_reset": {
@@ -411,7 +418,8 @@
         "submit_button": "Trimitere",
         "cancel_button": "Anulare",
         "success_message": "Ți-am trimis un mesaj e-mail care conține un link pentru a-ți actualiza parola."
-      }
+      },
+      "sign_up_label": "Înscrie"
     },
     "password_reset_page": {
       "title": "Resetează-ți parola",
@@ -432,7 +440,7 @@
       }
     },
     "addresses_page": {
-      "title": "Adrese",
+      "title": "Contul meu",
       "subtitle": "Agendă",
       "add_address_link": "Adăugați adresă nouă",
       "edit_address_link": "Modificare",
@@ -454,14 +462,15 @@
         "add_button": "Adăugare adresă",
         "update_button": "Actualizare adresă",
         "set_as_default_check": "Stabiliți ca adresă implicită?",
-        "delete_check": "Sigur doriți să ștergeți această adresă?"
+        "delete_check": "Sigur doriți să ștergeți această adresă?",
+        "cancel_button": "Renunță"
       },
       "return": "Reveniţi la pagina contului"
     },
     "orders_page": {
-      "title": "Comenzi",
+      "title": "Comanda {{ name }}",
       "subtitle": "Comandă",
-      "placed_order": "Plasat pe",
+      "placed_order": "Comandat la {{ date }}",
       "cancelled": "Comandă anulată în {{ date }}",
       "cancelled_reason": "Motiv: {{ reason }}",
       "orders_table": {
@@ -477,9 +486,9 @@
         "tax": "Taxă"
       },
       "billing_title": "Informații facturare",
-      "billing_status": "Statusul plății",
+      "billing_status": "Stare Plată",
       "shipping_title": "Informații transport",
-      "shipping_status": "Statusul finalizării"
+      "shipping_status": "Stare Livrare"
     }
   },
   "gift_card": {
@@ -500,16 +509,19 @@
     }
   },
   "store_availability": {
-    "view_store_info": "Detalii magazin",
-    "check_other_stores": "Verificați disponibilitatea la alte magazine",
+    "view_store_info": "Vizualizare informații magazin",
+    "check_other_stores": "Verifică disponibilitatea în alte magazine",
     "pick_up_available": "Ridicare disponibilă",
     "pick_up_currently_unavailable": "Ridicare indisponibilă în acest moment",
     "pick_up_available_at_html": "Ridicare disponibilă la <strong>{{ location_name }}</strong>",
     "pick_up_unavailable_at_html": "Ridicare indisponibilă în acest moment la <strong>{{ location_name }}</strong>",
     "invalid_location_address": "Contactează magazinul pentru a confirma adresa",
-    "refresh": "Împrospătare",
-    "available_for_pickup": "Disponibil pentru ridicare",
-    "unavailable_for_pickup": "Acest produs nu este disponibil pentru ridicare din niciun magazin",
-    "checking_availability": "Verificare disponibilitate locală pentru ridicare"
+    "refresh": "Împrospătare"
+  },
+  "sidebar": {
+    "menu_title": "Meniu",
+    "search_title": "Caută",
+    "filtering_title": "Filtrează rezultatele",
+    "cart_title": "Coș"
   }
 }

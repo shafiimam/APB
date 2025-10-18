@@ -8,73 +8,6 @@
  * ------------------------------------------------------------
  */
 {
-  "sections-categories": {
-    "promotions": "Promocje",
-    "products": "Produkty",
-    "content": "Treść",
-    "brand-trust": "Zaufanie do marki",
-    "media-galleries": "Media i galerie",
-    "storytelling": "Opowiadanie historii",
-    "custom": "Niestandardowe",
-    "forms": "Formularze",
-    "layout": "Układ",
-    "collections": "Kolekcje",
-    "presets": {
-      "media_collage": "Kolaż mediów",
-      "text_cards_collage": "Kolaż kart tekstowych",
-      "flex_promotion_cards": "Elastyczne karty promocyjne",
-      "promotion_slider": "Suwak promocji",
-      "search_bar": "Pasek wyszukiwania",
-      "rich_text_with_image": "Tekst sformatowany z obrazem",
-      "fullwidth_text_banner": "Baner tekstowy na pełną szerokość",
-      "heading_text": "Nagłówek z tekstem",
-      "logo_list": "Lista logotypów",
-      "logo": "Logo",
-      "fullwidth_media_with_text": "Multimedia na pełnej szerokości z tekstem",
-      "faq": "Najczęstsze pytania",
-      "events_calendar": "Kalendarz wydarzeń"
-    }
-  },
-  "sections-visibility": {
-    "label": "Widoczność sekcji",
-    "options": {
-      "always": "Zawsze wyświetlaj",
-      "mobile": "Wyświetlaj tylko na urządzeniach mobilnych",
-      "desktop": "Wyświetlaj tylko na komputerze"
-    }
-  },
-  "flex-cards": {
-    "header": "Elastyczne karty",
-    "settings": {
-      "height": {
-        "desktop": "Wysokość mediów na komputerze",
-        "auto": "Zachowaj wysokość mediów na urządzeniach mobilnych",
-        "mobile": "Wysokość mediów na urządzeniach mobilnych"
-      },
-      "image_visibility": "Nie pokazuj multimediów",
-      "enhance_first_image": "Ulepsz pierwszy obraz",
-      "star-rating": {
-        "name": "Ocena w gwiazdkach",
-        "color": "Kolor gwiazdki"
-      }
-    }
-  },
-  "notes-discounts": {
-    "header": "Notatki i rabaty",
-    "show_discount_code": {
-      "label": "Włącz rabaty w koszyku",
-      "text": "Tekst rabatu",
-      "placeholder": "Kod rabatowy",
-      "collapsible": "Umożliw zwijanie pól notatek i rabatów w szufladzie koszyka"
-    }
-  },
-  "back-in-stock-alert": {
-    "header": "Alert o dostępności produktu",
-    "content": "Właściciel sklepu otrzyma e-mail, gdy klient wypełni ten formularz. Właściciel sklepu musi ręcznie powiadomić klienta, gdy produkt będzie ponownie dostępny.",
-    "info": "Ten formularz alertu o dostępności produktu pojawi się, gdy produkt jest niedostępny.",
-    "succcess_message": "Komunikat o sukcesie",
-    "email_message": "Wiadomość e-mail"
-  },
   "theme_blocks": {
     "group": {
       "name": "Grupa treści"
@@ -254,11 +187,10 @@
     "sticky_atc_style_floating": "Floating"
   },
   "performance": {
-    "header": "SEO i inne ustawienia",
+    "header": "SEO i wydajność",
     "name": "Wydajność",
     "label": "Wstępne ładowanie linków po najechaniu",
-    "info": "Zwiększa postrzeganą szybkość ładowania stron.",
-    "slider_pagination": "Pokaż paginację wewnątrz elementów nawigacji suwaka"
+    "info": "Zwiększa postrzeganą szybkość ładowania stron."
   },
   "recently_viewed": {
     "enable_recently_viewed_products": "Włącz niedawno przeglądane produkty",
@@ -357,7 +289,7 @@
           "label": "Proporcje multimediów"
         },
         "show_secondary_image": {
-          "label": "Pokaż media drugiego produktu po najechaniu myszką"
+          "label": "Pokaż dodatkowe multimedia produktu po najechaniu"
         },
         "enhance_featured_products": {
           "label": "Wyeksponuj wyróżnione produkty",
@@ -411,7 +343,7 @@
       }
     },
     "cart-page": {
-      "name": "Koszyk",
+      "name": "Cart",
       "settings": {
         "cart_type": {
           "label": "Typ koszyka",
@@ -654,8 +586,7 @@
       "cart_upsell": {
         "name": "Indywidualne rekomendacje produktów",
         "product": "Produkt",
-        "info": "Dynamiczne rekomendacje opierają się na produktach w koszyku. Zmieniają się i poprawiają z czasem. [Dowiedz się więcej](https://help.shopify.com/en/manual/online-store/storefront-search/search-and-discovery-recommendations)",
-        "product_info": "Tylko produkty z jednym wariantem będą miały przycisk \"Szybkiego zakupu\"."
+        "info": "Dynamiczne rekomendacje opierają się na produktach w koszyku. Zmieniają się i poprawiają z czasem. [Dowiedz się więcej](https://help.shopify.com/en/themes/development/recommended-products)"
       },
       "gift_wrapping": {
         "name": "Pakowanie prezentu",
@@ -895,7 +826,7 @@
           },
           "icons_list": "Lista ikon dynamicznych",
           "products-list": {
-            "name": "Lista produktów"
+            "name": "Products list"
           }
         },
         "embellishments": {
@@ -1638,6 +1569,10 @@
             "options__3": "Zawsze widoczne",
             "show_on_mobile": "Pokaż na urządzeniu mobilnym"
           }
+        },
+        "borders": {
+          "label": "Borders opacity",
+          "info": "The borders are designed as a divider between sections and they are taking the text color."
         }
       },
       "sections": {
@@ -1659,7 +1594,8 @@
                   "label": "Pokaż obrazy kolekcji",
                   "info": "Ma zastosowanie wyłącznie wtedy, gdy produkty nadrzędne stanowią kolekcję."
                 }
-              }
+              },
+              "info_2": "This menu only supports one level of submenus."
             },
             "promotional_block": {
               "name": "Blok promocji",
@@ -1704,6 +1640,10 @@
               "name": "Menu",
               "label": "Menu"
             }
+          },
+          "custom-icon": {
+            "label": "Własna ikonka",
+            "info": "Wymagany plik PNG o wymiarach 128 x 128 px"
           }
         },
         "main-product": {
@@ -1746,7 +1686,261 @@
             "countdown_timezone": "Strefa czasowa",
             "size": "Wysokość banera"
           }
+        },
+        "testimonials": {
+          "custom_avatar": {
+            "label": "Pokaż awatar autora",
+            "info": "Wymagany plik PNG o wymiarach 140 x 140"
+          },
+          "mobile_layout": {
+            "header": "Layout na urządzeniu mobilnym",
+            "label": "Zmień w poziomy suwak na urządzeniach mobilnych"
+          }
+        },
+        "collection-slider": {
+          "name": "Suwak wyróżnionej kolekcji"
+        },
+        "rich-text": {
+          "overlay": "Pokaż nakładkę obrazu",
+          "image_position": "Położenie obrazu"
+        },
+        "heading": {
+          "settings": {
+            "text_size": {
+              "label": "Wielkość nagłówka",
+              "options__1": {
+                "label": "Zwykły"
+              },
+              "options__2": {
+                "label": "Duży"
+              },
+              "options__3": {
+                "label": "Mały"
+              }
+            },
+            "line": {
+              "name": "Linia pozioma"
+            }
+          }
+        },
+        "image-with-text": {
+          "settings": {
+            "image_height": {
+              "label": "Wysokość obrazu",
+              "options__1": "Połowa",
+              "options__2": "Pełna wysokość"
+            },
+            "overlay": {
+              "label": "Nakładka obrazu"
+            }
+          }
+        },
+        "apps": {
+          "settings": {
+            "padding": "Bez odstępu"
+          }
+        },
+        "video-background": {
+          "settings": {
+            "overlay": "Nakładka wideo"
+          }
+        },
+        "popup": {
+          "settings": {
+            "image": {
+              "header": "Obraz",
+              "label": "Obraz",
+              "info": "Zalecany plik JPG o wymiarach 960 x 1200 px",
+              "link": "Link obrazu",
+              "show_on_mobile": "Pokaż obraz na urządzeniu mobilnym"
+            }
+          }
+        },
+        "promotions": {
+          "names": {
+            "home": "Baner promocyjny na stronie głównej",
+            "product": "Baner promocyjny na stronie produktu",
+            "cart": "Baner promocyjny na stronie koszyka"
+          },
+          "settings": {
+            "show": "Pokaż baner",
+            "link": "Link",
+            "link_info": "Link zmieni się w obiekt inteligentny, jeśli dotyczy produktu lub kolekcji.",
+            "background": "Kolor tła",
+            "text": "Kolor tekstu",
+            "product_info": "Ten motyw może pokazywać unikalną zawartość dla stron poszczególnych produktów. [Learn more](https://shopify-support.krownthemes.com/article/864-split-product-page#Setup-unique-promotions-for-product-pages-Sk1AS)"
+          }
+        },
+        "main-collection-page": {
+          "name": "Strona kolekcji",
+          "settings": {
+            "banner": {
+              "name": "Baner kolekcji",
+              "show": "Pokaż baner kolekcji"
+            },
+            "product_grid": {
+              "name": "Siatka produktu",
+              "products_per_row": "Wiersze produktu"
+            },
+            "pagination_style": {
+              "label": "Styl paginacji",
+              "options__1": "Minimalistyczny",
+              "options__2": "Klasyczny"
+            },
+            "desktop_layout": {
+              "label": "Layout na desktopie",
+              "options__1": "Dzielenie ekranu",
+              "options__2": "Pełna szerokość",
+              "info": "Na urządzeniach mobilnych layout zawsze będzie miał pełną szerokość"
+            },
+            "mobile_layout": {
+              "overlay_background": "Tło nakładki obrazu",
+              "overlay_text": "Tekst nakładki obrazu",
+              "info": "Opcjonalne ustawienie koloru, w przypadku gdy obrazy kolekcji są pokazywane za tekstem"
+            }
+          }
+        },
+        "main-collection-navigation": {
+          "name": "Nawigacja kolekcji",
+          "settings": {
+            "style": {
+              "label": "Layout",
+              "options__1": "Dzielenie ekranu",
+              "options__2": "Pełna szerokość",
+              "info": "Sąsiednie kolekcje pojawiają się, tylko jeśli istnieją"
+            },
+            "show_image": {
+              "label": "Pokaż obraz kolekcji",
+              "info": "Jeśli kolekcja nie ma obrazu, zostanie użyty wyróżniony obraz pierwszego produktu"
+            }
+          }
+        },
+        "main-page": {
+          "name": "Strona główna"
+        },
+        "main-404": {
+          "name": "Główna 404"
+        },
+        "main-contact-page": {
+          "name": "Strona kontaktowa"
+        },
+        "main-blog-page": {
+          "name": "Strona bloga"
+        },
+        "main-article-page": {
+          "settings": {
+            "layout": {
+              "label": "Layout",
+              "options__1": "Obraz za tekstem",
+              "options__2": "Nie pokazuj obrazu",
+              "options__3": "Obraz bez tekstu",
+              "groups__1": "Tytuł po lewej",
+              "groups__2": "Tytuł po prawej",
+              "info": "Na urządzeniach mobilnych obraz będzie w wierszu o pełnej szerokości, ale ustawienia tekstu zostaną zachowane."
+            },
+            "information": {
+              "header": "Informacje o artykule"
+            }
+          }
+        },
+        "gift-card": {
+          "name": "Karta podarunkowa",
+          "logo_width": "Szerokość obrazu logo"
+        },
+        "map": {
+          "name": "Mapa",
+          "settings": {
+            "address_label": "Adres i godziny",
+            "map": {
+              "enable": "Włącz mapę",
+              "address": "Adres na mapie",
+              "api": {
+                "label": "Klucz API Map Google",
+                "info": "Musisz zarejestrować [Google Maps API Key](http://shopify-support.krownthemes.com/article/385-generate-an-api-key-for-google-maps), aby wyświetlić mapę."
+              },
+              "image": {
+                "label": "Obraz",
+                "info": "Wyświetlane, gdy nie można wczytać mapy."
+              },
+              "style": {
+                "label": "Styl mapy",
+                "options__1": "Jasny",
+                "options__2": "Ciemny"
+              },
+              "marker": {
+                "label": "Własna pinezka na mapie",
+                "info": "Przezroczysty obraz w formacie PNG o wymiarach 240 x 240 px"
+              }
+            }
+          }
+        },
+        "split-screen-slider": {
+          "name": "Pokaz slajdów",
+          "settings": {
+            "colors": {
+              "background": {
+                "label": "Własny kolor tła",
+                "info": "Tylko dla layoutu z podzielonym ekranem"
+              },
+              "text": "Własny kolor tekstu",
+              "overlay": {
+                "label": "Nakładka obrazu",
+                "info": "Tylko dla layoutu o pełnej szerokości"
+              }
+            },
+            "desktop_layout": {
+              "header": "Layout na desktopie",
+              "label": "Położenie tekstu",
+              "options__1": "Po lewej",
+              "options__2": "Po prawej"
+            },
+            "mobile_layout": {
+              "header": "Layout na urządzeniu mobilnym",
+              "info": "Na urządzeniach mobilnych suwak przewijania zmieni się w poziomy suwak przeciągania.",
+              "height": {
+                "label": "Wysokość suwaka",
+                "options__1": "Pełna",
+                "options__2": "Duży",
+                "options__3": "Mały"
+              }
+            },
+            "typography": {
+              "header": "Typografia",
+              "headings_size": "Wielkość nagłówków"
+            }
+          },
+          "blocks": {
+            "slide": {
+              "name": "Slajd",
+              "settings": {
+                "tagline": "Slogan",
+                "video": {
+                  "label": "Adres URL pliku wideo (plik MP4)",
+                  "info": "Prześlij także obraz zastępczy, który pokaże się, jeśli nie będzie można odtworzyć pliku wideo."
+                },
+                "image": {
+                  "label": "Obraz",
+                  "info": "Najlepiej przesłać obraz kwadratowy dla stylu z podzielonym ekranem i obraz prostokątny o poziomej orientacji dla stylu o pełnej szerokości."
+                },
+                "mobile_image": {
+                  "label": "Obraz na urządzeniu mobilnym",
+                  "info": "Alternatywny obraz, który będzie pokazywany na urządzeniach mobilnych"
+                }
+              }
+            }
+          }
+        },
+        "blog-posts": {
+          "settings": {
+            "mobile_layout": "Zmieni się w poziomy suwak przeciągania",
+            "slider_colors": "Na urządzeniach mobilnych tekst będzie nad obrazem. W tym przypadku możesz wybrać własne kolory dla lepszej widoczności."
+          }
         }
+      },
+      "product-header-extra": {
+        "name": "Pozycja na urządzeniach mobilnych",
+        "label": "Nad galerią produktów",
+        "info": "Na urządzeniach mobilnych możesz wybrać wyświetlanie nagłówka produktu nad galerią produktów."
       }
     },
     "main-cart-footer": {
@@ -1822,8 +2016,7 @@
           "options__6": {
             "label": "Liczba produktów, od niskiej do wysokiej"
           }
-        },
-        "items_per_row": "Liczba produktów na wiersz"
+        }
       }
     },
     "sidebar": {
@@ -2229,9 +2422,7 @@
       }
     },
     "image": {
-      "name": "Obraz",
-      "mobile_image": "Obraz mobilny (opcjonalnie)",
-      "fullwidth": "Pełna szerokość"
+      "name": "Obraz"
     },
     "apps": {
       "name": "Aplikacje",
@@ -2599,6 +2790,9 @@
         },
         "blog_navigation": {
           "name": "Linki do sąsiadujących postów"
+        },
+        "tags": {
+          "label": "Tagi artykułu"
         }
       }
     },
@@ -2731,7 +2925,7 @@
         },
         "header__1": {
           "content": "Rekomendacje produktu",
-          "info": "W dynamicznych rekomendacjach kolejność produktów i informacja o nich wykorzystywane są do ciągłego wprowadzania zmian i ulepszeń. [Learn more](https://help.shopify.com/en/manual/online-store/storefront-search/search-and-discovery-recommendations)"
+          "info": "W dynamicznych rekomendacjach kolejność produktów i informacja o nich wykorzystywane są do ciągłego wprowadzania zmian i ulepszeń. [Learn more](https://help.shopify.com/en/themes/development/recommended-products)"
         }
       }
     },
@@ -3049,6 +3243,9 @@
           "name": "Text"
         }
       }
+    },
+    "cookies": {
+      "cookies_info": "The cookies popover will only be visible if it customer data is set to be collected after consent. [Learn more](https://shopify-support.krownthemes.com/article/790-cookies-popup)."
     }
   },
   "color-schemes": {
@@ -3058,677 +3255,5 @@
     "default_info": "Used to set colors for account pages, 404 pages, and other pages or sections without color scheme settings.",
     "drawers": "Modals/drawers",
     "other": "Other colors"
-  },
-  "1-2-0": {
-    "section_titles": {
-      "header": "Strony wewnętrzne",
-      "info": "Tytuły sekcji mają inną wielkość na stronach wewnętrznych niż na stronie głównej",
-      "label": "Rozmiar tekstu na stronach wewnętrznych"
-    },
-    "sliders": {
-      "header": "Sliders",
-      "label": "Show scroll hint",
-      "info": "Show a small portion of the last item to indicate that the content is scrollable."
-    },
-    "content_toggles": {
-      "invert": "Odwróć schemat kolorów na wybranych przełącznikach"
-    },
-    "mobile_text_size": {
-      "label": "Rozmiar tekstu na urządzeniach mobilnych"
-    },
-    "hide_image_on_mobile": {
-      "label": "Ukryj obraz na urządzeniu mobilnym"
-    },
-    "invert": "Odwrócić"
-  },
-  "raw-extra-words": {
-    "limit_inner_border": "Limit inner border width to 1px",
-    "go_to_top": "Idź w górę",
-    "rotating-badges": {
-      "name": "Obracające się odznaki",
-      "block": {
-        "name": "Odznaka",
-        "settings": {
-          "text_info": "Tekst zostanie skrócony na podstawie ustawienia maksymalnej liczby znaków poniżej.",
-          "max_characters": {
-            "label": "Maksymalna liczba znaków",
-            "info": "Rozmiar odznaki jest określony przez liczbę użytych znaków."
-          },
-          "characters_spacing": "Odstępy między znakami",
-          "border": {
-            "single": "Pojedyncza",
-            "double": "Podwójna"
-          },
-          "rotation_direction": "Kierunek obrotu",
-          "text_scale": "Skala tekstu",
-          "badge_scale": "Skala odznaki"
-        }
-      }
-    },
-    "new_schema": {
-      "container_margins_horizontal": "Margines poziomy",
-      "container_margins_vertical": "Margines pionowy",
-      "remove_margin_on_mobile": "Usuń marginesy na urządzeniu mobilnym",
-      "grid_inner_padding": {
-        "label": "Wewnętrzne wypełnienie"
-      },
-      "boxed_layout": {
-        "label": "Wyśrodkowany układ o stałej szerokości",
-        "info": "Ogranicza szerokość kontenera do maksymalnie 1360 pikseli."
-      },
-      "borders": {
-        "container": "Główny kontener",
-        "sections": "Dzielniki sekcji",
-        "header": "Elementy menu",
-        "drawers": "Modale/szuflady",
-        "drawers_info": "Wyłącz obramowania w szufladach",
-        "grid": "Elementy siatki",
-        "primary": "Granice podstawowe",
-        "primary_info": "Stosowane wewnątrz wszelkiego rodzaju siatek oraz jako wewnętrzne dzielniki wewnątrz szuflad/menu.",
-        "primary_width_info": "Szerokość obramowania podstawowego nie może przekraczać szerokości obramowania dodatkowego.",
-        "secondary": "Granice dodatkowe",
-        "secondary_info": "Służy do oddzielania sekcji od siebie oraz jako główne obramowanie wokół szuflad/menu.",
-        "border_padding": {
-          "horizontal": "Dodaj wypełnienie do krawędzi poziomych",
-          "vertical": "Dodaj wypełnienie do krawędzi pionowych",
-          "custom_values": {
-            "option_1": "Nigdy",
-            "option_2": "Główny obszar treści",
-            "option_3": "Wszędzie"
-          }
-        }
-      },
-      "border_radius": "Promień obramowania",
-      "border_radius_info": "Promień obramowania dotyczy wyłącznie elementów z tłem.",
-      "section_headings": "Nagłówki sekcji",
-      "page_titles": "Tytuły stron",
-      "bottom_padding": "Dolne wypełnienie",
-      "top_padding": "Górne wypełnienie",
-      "text_font": "Czcionka tekstowa",
-      "title_font": "Czcionka tytułu",
-      "bold_text": "Grubość tekstu (pogrubienie)",
-      "bold_title": "Title weight (bold)",
-      "italic_text": "Styl tekstu (kursywa)",
-      "text_transform": "Transformacja tekstu (wielkie litery)",
-      "heading_text_size": "Heading size",
-      "heading_text_weight": "Heading weight (bold)",
-      "behaviour": "Zachowanie",
-      "design": "Projekt",
-      "columns": "Kolumny",
-      "rows": "Wiersze",
-      "hide_icons": "Ukryj ikony",
-      "hide_media": "Ukryj media",
-      "media_height_info": "Multimedia zostaną przycięte, aby wypełnić całą wysokość karty na pulpicie. Na urządzeniach mobilnych multimedia przyjmą podane proporcje.",
-      "custom_border_radius": {
-        "name": "Niestandardowy promień obramowania",
-        "top_left": "Lewy górny",
-        "top_right": "Prawy górny",
-        "bottom_right": "Prawy dolny",
-        "bottom_left": "Lewy dolny"
-      },
-      "buttons_size": "Rozmiar przycisku",
-      "buttons_border_width": "Rozmiar obramowania przycisków",
-      "button_hover": {
-        "label": "Przycisk aktywny",
-        "option_1": "Strzałka",
-        "option_2": "Akcent"
-      },
-      "alignment": "Wyrównanie"
-    },
-    "sections": {
-      "headings": {
-        "alignment": {
-          "option_1": "Do lewej",
-          "option_2": "Do środka",
-          "option_3": "Do prawej"
-        }
-      },
-      "main-product-page": {
-        "settings": {
-          "gallery": {
-            "header": "Galeria produktów",
-            "layout": "Styl i układ",
-            "layout_info": "Domyślnie suwak z jedną kolumną na urządzeniach mobilnych",
-            "style_scroll": "Przewijanie",
-            "style_slider": "Suwak",
-            "mobile_width": "Szerokość multimediów mobilnych",
-            "desktop_width": "Szerokość multimediów na pulpicie",
-            "show_thumbnails": "Pokaż miniaturki",
-            "border_radius": "Promień granicy mediów",
-            "aspect_ratio": "Proporcje mediów"
-          },
-          "reviews": {
-            "header": "Opinie",
-            "info": "To ustawienie jest dostępne tylko dla [aplikacji Shopify Reviews](https://apps.shopify.com/product-reviews).",
-            "label": "Aplikacja z opiniami",
-            "default_option": "Domyślnie",
-            "color": "Kolor odznaki oceny"
-          },
-          "functionality": {
-            "header": "Funkcja"
-          }
-        }
-      },
-      "product_grid": {
-        "blocks": {
-          "quick_buy": {
-            "settings": {
-              "style": {
-                "label": "Warianty stylu"
-              },
-              "color_swatches": {
-                "name": "Próbki kolorów",
-                "label": "Pokaż próbki kolorów",
-                "info": "Ten motyw pokazuje próbki kolorów dla wariantów kolorystycznych. [Dowiedz się więcej](https://borders.helpscoutdocs.com/article/756-color-swatches)"
-              },
-              "color_swatches_label": {
-                "label": "Nazwy opcji próbek kolorów",
-                "info": "Wpisz wiele nazw opcji (małe litery, oddzielone przecinkami), które mają stać się próbkami kolorów."
-              },
-              "variant_default": {
-                "label": "Domyślnie wybierz pierwszy dostępny wariant",
-                "info": "Jeśli ta opcja nie jest zaznaczona, użytkownik będzie musiał wybrać dostępny wariant, zanim będzie mógł dokonać zakupu."
-              },
-              "unavailable_variants": {
-                "label": "Obsługuj niedostępne warianty",
-                "option_1": "Ukryj",
-                "option_2": "Wyłącz",
-                "option_3": "Pokaż"
-              }
-            }
-          }
-        }
-      },
-      "collections": {
-        "name": "Strona kolekcji",
-        "banner": {
-          "name": "Projekt banera obrazu kolekcji",
-          "info": "Ustawienia zaczną obowiązywać tylko wtedy, gdy kolekcja zawiera wyróżniony obraz.",
-          "settings": {
-            "height": "Wysokość banera"
-          }
-        },
-        "description": {
-          "name": "Opis kolekcji",
-          "info": "Ta sekcja pojawia się tylko wtedy, gdy kolekcja posiada opis."
-        },
-        "promo": {
-          "name": "Karta promocyjna",
-          "settings": {
-            "position_in_results": "Pozycja w wynikach",
-            "position_in_results_info": "W tej pozycji wstawiana jest promocja przed kartą produktu",
-            "show_on_first_page": "Pokaż tylko na pierwszej stronie",
-            "hide_on_mobile": "Ukryj na urządzeniach mobilnych"
-          }
-        }
-      },
-      "rich-text": {
-        "separate_by_border": "Oddziel obraz i tekst obramowaniem"
-      },
-      "vertical-slider": {
-        "name": "Suwak pionowy",
-        "block": "Slajd",
-        "settings": {
-          "blending_modes": {
-            "label": "Tryb mieszania tekstu",
-            "option_1": "Rozjaśnienie",
-            "option_2": "Różnica",
-            "option_3": "Wykluczenie",
-            "option_4": "Jaśniejszy",
-            "option_5": "Zwykły"
-          },
-          "aspect_ratio": {
-            "desktop_label": "Współczynnik proporcji pulpitu",
-            "mobile_label": "Współczynnik proporcji ekranu mobilnego",
-            "info": "Maksymalna wysokość slajdów jest ograniczona do wysokości ekranu."
-          },
-          "text": {
-            "title": "Styl tytułu",
-            "title_heading": "Znacznik nagłówka tytułu",
-            "subtitle": "Styl napisów",
-            "caption": "Styl podpisu",
-            "subtitle_heading": "Znacznik nagłówka napisów",
-            "text_padding": "Wypełnienie treści tekstowej"
-          },
-          "animations": {
-            "disable_zoom": "Wyłącz efekt powiększenia",
-            "disable_prlx": "Wyłącz wszystkie efekty",
-            "stack": "Układaj slajdy"
-          },
-          "navigation": "Pokaż nawigację suwakową"
-        }
-      },
-      "main-product": {
-        "blocks": {
-          "tags": {
-            "name": "Lista ikon/tagów"
-          },
-          "size_guide": {
-            "header": "Tabela rozmiarów",
-            "name": "Nazwy opcji przewodnika po rozmiarach",
-            "info": "Wpisz wiele nazw opcji (małe litery, oddzielone przecinkami) w miejscach, w których ma się pojawić przewodnik po rozmiarach.",
-            "label": "Etykieta z przewodnikiem po rozmiarach"
-          },
-          "add_to_cart": {
-            "preorder": "Pokaż etykietę przycisku „Zamów w przedsprzedaży”.",
-            "inventory": "Pokaż powiadomienia o zapasach",
-            "design": "Schemat kolorów przycisków"
-          }
-        },
-        "settings": {
-          "gallery": {
-            "name": "Galeria",
-            "add_borders": "Dodaj obramowania do multimediów",
-            "borders_info": "Obramowania zostaną dodane tylko wtedy, gdy kształty multimediów nie są używane.",
-            "parallax": "Dodaj efekt paralaksy do suwaków produktów"
-          },
-          "content": {
-            "name": "Treść",
-            "hide_inner_borders": "Ukryj obramowanie między blokami",
-            "hide_gallery_border": "Ukryj obramowanie między galerią a treścią"
-          }
-        }
-      },
-      "header": {
-        "settings": {
-          "logo": {
-            "name": "Logo",
-            "desktop_image": "Obraz logo pulpitu",
-            "desktop_image_height": "Maksymalna wysokość obrazu logo pulpitu",
-            "mobile_image": "Obraz logo mobilnego",
-            "mobile_image_height": "Maksymalna wysokość obrazu logo mobilnego",
-            "mobile_image_info": "Jeśli nie zostanie przesłane logo na urządzenia przenośne, zamiast niego zostanie użyte logo na komputery stacjonarne."
-          },
-          "layout": {
-            "option_1": "Jeden wiersz",
-            "option_2": "Dwa wiersze"
-          },
-          "menu_style": {
-            "label": "Styl menu pulpitu",
-            "option_1": "Klasyczny (tekst)",
-            "option_2": "Minimalny (szuflada)",
-            "info": "Gdy układ pulpitu to \"dwa rzędy\" lub na urządzeniach mobilnych, lub jeśli klasyczne menu jest zbyt szerokie, klasyczne menu zostanie przeniesione do minimalnej szuflady."
-          },
-          "content": {
-            "search": "Pokaż wyszukiwanie",
-            "account": "Pokaż konto",
-            "account_info": "Konta klientów muszą być włączone w [ustawieniach klienta.](/admin/settings/customer_accounts)",
-            "mobile": "Ukryte na urządzeniu mobilnym"
-          },
-          "content_design": {
-            "label": "Przyciski w nagłówku są wyświetlane jako",
-            "info": "Na urządzeniach mobilnych przyciski są zawsze wyświetlane jako ikony.",
-            "option_1": "Ikony",
-            "option_2": "Etykiety"
-          },
-          "icons_design": {
-            "label": "Układ przycisków",
-            "option_1": "Kompaktowy",
-            "option_2": "Regularny"
-          },
-          "custom_padding": "Zachowaj statyczne wypełnienie nagłówka (nie przestrzegaj wartości wypełnienia wewnętrznego)",
-          "menu_design": {
-            "label_menu": "Projekt menu",
-            "label_submenu": "Projekt podmenu",
-            "submenu_layout": {
-              "label": "Klasyczny układ podmenu",
-              "option_1": "Cztery kolumny, mały tekst",
-              "option_2": "Dwie kolumny, duży tekst"
-            },
-            "submenu_titles": {
-              "label": "Podkreśl nazwę menu (większy tekst)",
-              "option_1": "Podmenu pierwszego poziomu",
-              "option_2": "Podmenu drugiego poziomu"
-            },
-            "arrow_links": "Pokaż strzałkę po najechaniu myszką, aby wyświetlić linki do podmenu"
-          },
-          "promotion_blocks_info": "Połącz ten blok z pozycją menu, aby wyświetlić w nim promocje. [Dowiedz się więcej](https://borders.helpscoutdocs.com/article/757-header#promotion-block)."
-        },
-        "promotion": {
-          "header_1": "Promocja 1",
-          "header_2": "Promocja 2",
-          "show": "Pokaż promocję"
-        },
-        "promotion_block": {
-          "image_link": "Link do obrazu"
-        }
-      },
-      "footer-bar": {
-        "name": "Pasek praw autorskich"
-      },
-      "promotion_blocks": {
-        "name": "Blok promocyjny"
-      },
-      "rich_blocks": {
-        "name": "Bloki zaawansowane",
-        "block": "Blok"
-      },
-      "empty-space": {
-        "name": "Pusta przestrzeń",
-        "option": "Wysokość"
-      }
-    },
-    "drawers": {
-      "name": "Grupa szuflad",
-      "navigation": {
-        "name": "Szuflada nawigacyjna",
-        "info": "Skonfiguruj zawartość menu wyświetlanego na urządzeniach mobilnych lub po odpowiedniej konfiguracji.",
-        "settings": {
-          "menu": "Menu",
-          "title": "Tytuł menu",
-          "title_size": "Rozmiar tytułu menu",
-          "title_weight": "Waga tytułu menu",
-          "show_social_links": "Pokaż linki społecznościowe"
-        }
-      },
-      "search": {
-        "name": "Szukaj w szufladzie",
-        "settings": {
-          "menu_title": "Polecane linki",
-          "menu_info_1": "To menu nie będzie wyświetlać elementów rozwijanych.",
-          "menu_info_2": "Pokaż tytuł menu"
-        }
-      },
-      "cart": {
-        "name": "Szuflada koszyka",
-        "info_1": "Szuflada koszyka będzie widoczna dla klientów tylko wtedy, gdy w ustawieniach motywu ustawiony zostanie typ koszyka na Szuflada."
-      }
-    },
-    "settings_schema": {
-      "options": {
-        "default": "Domyślny",
-        "extra_small": "Bardzo mały",
-        "small": "Mały",
-        "regular": "Regularny",
-        "medium": "Średni",
-        "large": "Duży",
-        "extra_large": "Bardzo duży",
-        "huge": "Ogromny",
-        "extra_huge": "Przeogromny",
-        "above": "Powyżej",
-        "below": "Poniżej",
-        "hide": "Ukryj",
-        "list": "Lista",
-        "three_quarters": "Trzy czwarte"
-      },
-      "labels": {
-        "overlayg": "Grupa nakładek",
-        "newsletter": "Newsletter",
-        "newsletter_info": "Adresy e-mail klientów, którzy subskrybują, zostaną dodane do kategorii \"klientów akceptujących zgody marketingowe\" [lista klientów](/admin/customers?query=&amp;accepts_marketing=1).",
-        "cookies": "Ciasteczka",
-        "cookies_info": "Wyskakujące okienko dotyczące plików cookie będzie widoczne tylko wtedy, gdy dane klienta mają być gromadzone po wyrażeniu zgody. [Dowiedz się więcej](https://borders.helpscoutdocs.com/article/755-popovers).",
-        "popovers": "Menu rozwijane",
-        "button": "Przycisk",
-        "button_url": "Link do przycisku",
-        "button_text": "Etykieta przycisku",
-        "show_filters_as": "Pokaż filtry jako",
-        "options": {
-          "option_1": "Pasek boczny",
-          "option_2": "Lista",
-          "option_8": "Połowa",
-          "option_9": "Dwie trzecie"
-        },
-        "spacing": "Odstępy w tekście",
-        "email": "E-mail",
-        "collection_navigation": "Nawigacja po kolekcji",
-        "show_collection_image": "Pokaż obraz kolekcji",
-        "show_collection_image_info": "Jeśli kolekcja nie zawiera obrazu, zostanie użyty wyróżniony obraz pierwszego produktu",
-        "rotating_images": "Obracanie obrazów",
-        "rotating_speed": "Prędkość obracania",
-        "comment_size_limit": "Limit rozmiaru komentarza",
-        "article_meta": "Artykuł meta",
-        "text": "Tekst",
-        "tabs": "Zakładki",
-        "tab_1": "Zakładka 1",
-        "tab_2": "Zakładka 2",
-        "tab_3": "Zakładka 3",
-        "section_footer": "Stopka sekcji",
-        "image_text": "Tekst obrazu",
-        "image_alignment": "Wyrównanie obrazu",
-        "desktop_layout": "Układ pulpitu",
-        "show_tags": "Pokaż tagi",
-        "show_date": "Pokaż datę",
-        "show_comments": "Pokaż komentarze",
-        "show_author": "Pokaż autora",
-        "show_excerpt": "Show excerpt",
-        "details": "Szczegóły",
-        "number_of_posts": "Liczba postów",
-        "content": "Treść",
-        "content_alignment": "Wyrównanie treści",
-        "content_width": "Szerokość treści",
-        "show_image": "Pokaż obraz",
-        "show_products_number": "Pokaż numer produktów",
-        "show_link_to_collections": "Pokaż link do wszystkich kolekcji",
-        "centered_content": "Wyśrodkowana treść",
-        "media_aspect_ratio": "Proporcje mediów",
-        "media_position_on_desktop": "Pozycja multimediów na pulpicie",
-        "media_position_on_mobile": "Pozycja multimediów na urządzeniach mobilnych",
-        "media_shape": "Kształt multimediów",
-        "media_shape_options": {
-          "option_0": "Brak",
-          "option_1": "Góra zaokrąglona",
-          "option_2": "Zaokrąglenie po prawej",
-          "option_3": "Dół zaokrąglony",
-          "option_4": "Zaokrąglenie po lewej",
-          "option_5": "W pełni zaokrąglone"
-        },
-        "image_overlay": "Nakładka obrazu",
-        "media_overlay": "Nakładka multimediów",
-        "media_overlay_opacity": "Nieprzezroczystość nakładki",
-        "fill_height_with_media": "Wypełnij całą wysokość mediami",
-        "overlap_media": "Nakładanie się treści na pulpicie",
-        "media": "Multimedia",
-        "container": "Kontener",
-        "header": "Nagłówek",
-        "grid": "Siatka",
-        "hide_image_icon": "Ukryj obrazy/ikony",
-        "buttons": "Przyciski",
-        "breadcrumbs": "Struktura nawigacyjna",
-        "animations": "Animacje",
-        "text_style": "Styl tekstu",
-        "text_size": "Rozmiar czcionki",
-        "content_text_size": "Content text size",
-        "settings": "Ustawienia",
-        "truncate_testimonial_words": "Okrój referencje (słowa)",
-        "image_cropped": "Obraz zostanie przycięty tak, aby wypełnił całą wysokość ekranu.",
-        "hide_section": "Ukryj sekcję, jeśli nie ma zawartości dynamicznej",
-        "show_cart": "Pokaż koszyk",
-        "center_logo_image_on_mobile": "Wyśrodkuj obraz logo na urządzeniu mobilnym",
-        "center_logo_image_on_mobile_info": "Działa tylko przy wyśrodkowaniu nagłówka",
-        "custom_image_info": "Zalecany rozmiar .jpg 1200 x 1200 pikseli."
-      },
-      "typography": {
-        "letter_spacing": {
-          "heading": "Odstępy między literami"
-        }
-      },
-      "product_grid": {
-        "thumbnail": "Miniatura multimediów",
-        "grid": "Projekt siatek produktowych",
-        "quick_buy": "Karta szybkiego zakupu",
-        "quick_buy_info": "Dodaje natychmiastowy przycisk \"Dodaj do koszyka\". Jeśli produkt ma warianty, wyświetli się karta \"Szybkiego zakupu\".",
-        "animations": {
-          "label": "Najedź kursorem na animację",
-          "option_1": "Brak",
-          "option_2a": "Powiększ",
-          "option_2b": "Zmniejsz",
-          "option_3": "Obraz dodatkowy",
-          "option_4": "Powtórzenie (styl 1)",
-          "option_5": "Powtórzenie (styl 2)"
-        },
-        "locations": {
-          "button": "Pozycja przycisku szybkiego zakupu",
-          "badges": "Pozycja odznak"
-        },
-        "extra_caption": {
-          "label": "Dynamiczny podpis",
-          "info": "Ten motyw umożliwia dodanie dodatkowego podpisu z dynamiczną zawartością. [Dowiedz się więcej](https://borders.helpscoutdocs.com/article/758-product-grid).",
-          "position": {
-            "label": "Pozycja",
-            "option_1": "Nad tytułem",
-            "option_2": "Poniżej tytułu"
-          }
-        }
-      },
-      "product_card": {
-        "badges": {
-          "settings": {
-            "discount_badge_option__3": "Zaoszczędzona kwota"
-          }
-        }
-      },
-      "embellishments": {
-        "image_loading": {
-          "label": "Wizualizacje ładowania obrazu",
-          "option_2": "Piksele",
-          "option_3": "Jednolity kolor",
-          "option_4": "Brak"
-        },
-        "image_animations": {
-          "label": "Obraz kursora myszy nad animacjami",
-          "info": "Dotyczy niektórych obrazów zawierających linki (innych niż produkty)."
-        },
-        "text_links": {
-          "name": "Linki tekstowe"
-        },
-        "text_underline": {
-          "label": "Efekt najechania kursorem myszy",
-          "option_1": "Podświetlenie (kolor akcentujący)",
-          "option_2": "Podkreślenie (kolor tekstu)",
-          "option_3": "Kursywa"
-        },
-        "link_arrow": {
-          "label": "Pokaż strzałkę po najechaniu myszką",
-          "info": "Linki w podmenu, szufladach i kilku innych sekcjach."
-        },
-        "card_hover": {
-          "label": "Efekt aktywowania karty",
-          "option_1": "Brak",
-          "option_2": "Kolor akcentujący"
-        },
-        "parallax": {
-          "label": "Efekty przewijania",
-          "option_1": "Animuj określone sekcje w widoku",
-          "option_2": "Dodaj delikatne powiększenie do zdjęć",
-          "mobile_info": "Efekty nie działają na urządzeniach mobilnych ze względu na wydajność."
-        }
-      },
-      "info_messages": {
-        "fill_height_with_media": "Multimedia zostaną przycięte, aby wypełnić całą wysokość karty na pulpicie. Na urządzeniach mobilnych multimedia są zawsze wyświetlane w całości."
-      },
-      "borders": {
-        "name": "Obramowania",
-        "show": "Pokaż obramowanie",
-        "border_color": "Kolor obramowania",
-        "border_width": "Szerokość obramowania",
-        "border_style": {
-          "label": "Styl obramowania",
-          "option_1": "Pełne",
-          "option_2": "Przerywane",
-          "option_3": "Kropkowane"
-        },
-        "border_padding": "Dodaj wypełnienie do obramowania",
-        "remove": {
-          "hide_borders": "Ukryj obramowanie",
-          "hide_section_title_border": "Ukryj obramowanie nagłówka",
-          "hide_section_bottom_border": "Ukryj dolne obramowanie granicę sekcji",
-          "padding": "Usuń wewnętrzne wypełnienie",
-          "radius": "Usuń promień obramowania",
-          "padding_and_border": "Usuń wewnętrzne wypełnienie i promień obramowania"
-        }
-      },
-      "colors": {
-        "header_section": "Projekt sekcji",
-        "header_inner": "Projekt zawartości wewnętrznej",
-        "header_block": "Projekt bloku",
-        "options": {
-          "body_background": "Tło zawartości",
-          "foreground": "Pierwszy plan"
-        }
-      },
-      "layout_labels": {
-        "mobile_layout": "Układ mobilny",
-        "style": "Styl",
-        "layout": "Układ",
-        "content": "Treść",
-        "section_heading": {
-          "label": "Nagłówek sekcji"
-        },
-        "section_heading_navigation": {
-          "label": "Pokaż elementy nawigacyjne suwaka na pulpicie",
-          "info": "Na urządzeniach mobilnych nawigacja za pomocą suwaka jest zawsze widoczna poniżej sekcji"
-        },
-        "none": "Brak"
-      },
-      "icons": {
-        "no_icon": "Brak ikony",
-        "value": "kula ziemska",
-        "earth_globe": "Kula ziemska",
-        "flag": "Zgłoś",
-        "helpline": "Linia obsługi klienta",
-        "like_hand": "Kciuk w górę",
-        "map_marker": "Znacznik mapy",
-        "security_shield": "Tarcza bezpieczeństwa",
-        "star": "Gwiazda",
-        "appointment": "Spotkanie",
-        "archive_box": "Archiwum",
-        "box": "Pudełko",
-        "checkout_cart": "Koszyk w kasie",
-        "currency": "Waluta",
-        "delivery": "Dostawa",
-        "delivery_time": "Czas dostawy",
-        "giftbox": "Pudełko na prezent",
-        "label": "Etykieta",
-        "open_24_hours": "Czynne 24 godziny",
-        "open_box": "Otwórz pudełko",
-        "paper_bag": "Papierowa torba",
-        "shipping_truck": "Ciężarówka transportowa",
-        "store": "Sklep",
-        "time": "Czas",
-        "time_limit": "Limit czasu",
-        "wallet": "Portfel",
-        "group": {
-          "commerce": "Handel",
-          "business": "Biznes"
-        }
-      },
-      "aspect_ratio": {
-        "label": "Proporcje",
-        "label_minimum": "Minimalny współczynnik proporcji",
-        "landscape": "Krajobraz (16:9)",
-        "standard": "Standardowy (3:2)",
-        "wide": "Szeroki (2:1)",
-        "ultra_wide": "Ultraszeroki (21:9)"
-      },
-      "cart": {
-        "other_settings": "Funkcja",
-        "cart_actions": {
-          "label": "Działania wózka z szufladami",
-          "option_1": "Pokaż przycisk \"Wyświetl koszyk\"",
-          "option_2": "Pokaż przycisk \"Do kasy\"",
-          "option_3": "Pokaż oba"
-        },
-        "checkout_buttons_info": "Przyciski przyspieszonej realizacji transakcji działają tylko przy pierwszym ładowaniu strony i znikają po każdej interakcji z koszykiem.",
-        "recommendations": "Rekomendacje, co dodać do koszyka",
-        "recommendations_info": "Rekomendacje produktów są automatycznie wybierane przez Shopify. Aby zawęzić listę, dodaj aplikację Search & Discovery. [Dowiedz się więcej](https://help.shopify.com/manual/online-store/search-and-discovery/product-recommendations)"
-      },
-      "buttons_forms": {
-        "name": "Przyciski i formularze",
-        "border_radius": {
-          "label": "Zaokrąglenie rogów",
-          "option_1": "Brak",
-          "option_2": "Lekkie zaokrąglenie",
-          "option_3": "Zaokrąglenie",
-          "option_4": "W pełni zaokrąglone"
-        },
-        "text_transform": "Używaj etykiet z wersalikami dla przycisków"
-      }
-    }
-  },
-  "footer-menu-items": {
-    "open_links_in_new_window": "Otwórz link w nowym oknie",
-    "language_country_selector": {
-      "name": "Wybór języka i kraju"
-    }
   }
 }

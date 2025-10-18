@@ -1,186 +1,170 @@
-{{ 'section-account.css' | asset_url | stylesheet_tag }}
+{%- if section.settings.enable_shop_login_button == false -%}
+  {%- assign hide_shop_login_button = true -%}
+{%- endif -%}
 
-{%- render 'page-heading',
-  title: 'customers.account_page.title',
-  title_is_translation: true,
-  custom_margin: 'gutter-bottom--small'
--%}
+<div id="section-login" class="site-box-container container--fullscreen box--can-stick">
 
-<div class="gutter--grid-padding gutter-top--regular gutter-bottom--regular">
-  <div class="account">
-    {%- form 'customer_login' -%}
-      <h2 class="text-size--30 text-font--headings text-weight--bold">{{ 'customers.login_page.title' | t }}</h2>
-
-      <div id="resetSuccess" style="display:none;">
-        {%- liquid
-          assign message = 'customers.login_page.password_reset.success_message' | t
-          render 'form-success', message: message
-        -%}
+  <div class="site-box box--big lap--box--small-fl-auto box--typo-big box--top-align box--column-flow box__heading" data-order="0">
+    <div class="reduce-top-margin">
+      <div class="site-box-content">
+        <h1 class="title h1" id="LoginRecoverTitle" class="title" data-password_recovery="{{ 'customers.login_page.password_reset.title' | t }}" data-login="{{ 'customers.login_page.title' | t }}">{{ 'customers.login_page.title' | t }}</h1> 
+        {%- if settings.headings_hr -%} <hr /> {%- endif -%}
       </div>
+    </div>
+  </div>
 
-      {%- render 'form-errors', form: form -%}
+  <div class="site-box box--big lap--box--bigger box--top-align box--column-flow box__text" data-order="1">
 
-      <div class="account__form-block ">
-        <div class="account__form-row">
-          <label for="customer_email" class="hide--force">{{ 'customers.login_page.form_email_label' | t }}</label>
-          <input
-            type="email"
-            value=""
-            name="customer[email]"
-            id="customer_email"
-            placeholder="{{ 'customers.login_page.form_email_label' | t }}"
-            {% if form.errors contains 'email' %}
-              class="error"
-            {% endif %}
-            autocorrect="off"
-            autocapitalize="off"
-            autofocus
-          >
+    <div class="site-box-content reduce-top-margin">
+
+      <div class="customer-login-form-container">
+
+        <div class="alert alert--success" id="ResetSuccess" style="display:none;">
+          {{ 'customers.login_page.password_reset.success_message' | t }}
         </div>
 
-        {%- if form.password_needed -%}
-          <div class="account__form-row">
-            <label for="customer_password" class="hide--force">
-              {{- 'customers.login_page.form_password_label' | t -}}
-            </label>
-            <input
-              type="password"
-              value=""
-              name="customer[password]"
-              id="customer_password"
-              placeholder="{{ 'customers.login_page.form_password_label' | t }}"
-              {% if form.errors contains 'password' %}
-                class="error"
+        <div id="CustomerLoginForm" class="simple-grid">
+
+          {% form 'customer_login' %}
+
+            <div class="grid__item one-whole">{%- render 'form-errors', form: form -%}</div>
+
+            <div class="grid__item one-whole" name="sign-in-with-shop-provider" {% if hide_shop_login_button %} style="display:none;" {% endif %}>
+              {{ shop | login_button: hide_button: hide_shop_login_button }}
+      
+              {%- unless hide_shop_login_button -%}
+                <span>{{  'general.prefixes.or' | t }}</span>
+              {%- endunless -%}
+            </div>
+
+            <div class="grid__item one-whole">
+              <label for="CustomerEmail" class="hidden-label">{{ 'customers.login_page.form_email_label' | t }}</label>
+              <input type="email" name="customer[email]" id="CustomerEmail" class="input-full{% if form.errors contains 'email' %} error{% endif %}" placeholder="{{ 'customers.login_page.form_email_label' | t }}" autocorrect="off" autocapitalize="off" autofocus>
+            </div>
+
+            <div class="grid__item one-whole">
+              {% if form.password_needed %}
+                <label for="CustomerPassword" class="hidden-label">{{ 'customers.login_page.form_password_label' | t }}</label>
+                <input type="password" value="" name="customer[password]" id="CustomerPassword" class="input-full{% if form.errors contains 'password' %} error{% endif %}" placeholder="{{ 'customers.login_page.form_password_label' | t }}">
               {% endif %}
-            >
+            </div>
+
+            <div class="grid__item one-whole">
+
+              <button type="submit" class="button button--solid" style="margin-right:25px">
+                <span class="button-scroll-in">{{ 'customers.login_page.form_login_button' | t }}</span>
+              </button>
+
+              <div class="helper">
+                {% if form.password_needed %}
+                  <p style="margin-bottom: 0;">
+                    <a href="#recover" id="RecoverPassword" onclick="showRecoverPasswordForm();return false;">
+                      <span class="underline-animation">{{ 'customers.login_page.forgot_password_check' | t }}</span>
+                    </a></p>
+                {% endif %}
+                {% assign customer_register_text = 'customers.login_page.sign_up_label' | t | prepend: '<span class="underline-animation">' | append: '</span>' %}
+                <p href="#"><span style="opacity: .62">{{ 'customers.login_page.new_customer_button' | t }}</span> {{ customer_register_text | customer_register_link }}</p>
+              </div>
+
+            </div>
+
+          {% endform %}
+
+        </div>
+
+        <div id="RecoverPasswordForm" style="display: none;">
+
+          <div class="simple-grid">
+
+            {%- form 'recover_customer_password' -%}
+
+              <div class="grid__item one-whole">{%- render 'form-errors', form: form -%}</div>
+
+
+              {% # theme-check-disable VariableName %}
+              {%- if form.posted_successfully? -%}
+                {%- assign resetPassword = true -%}
+              {%- endif -%}
+              {% # theme-check-enable VariableName %}
+
+              <p class="grid__item one-whole caption">{{ 'customers.login_page.password_reset.subtitle' | t }}</p>
+
+              <div class="grid__item one-whole">
+                <label for="RecoverEmail" class="hidden-label">{{ 'customers.login_page.password_reset.email_label' | t }}</label>
+                <input type="email" value="" name="email" id="RecoverEmail" class="input-full" placeholder="{{ 'customers.login_page.password_reset.email_label' | t }}" autocorrect="off" autocapitalize="off">
+              </div>
+
+              <div class="grid__item one-whole">
+                <div class="buttons-holder">
+                  <button type="submit" class="button button--solid">
+                    <span class="button-scroll-in">{{ 'customers.login_page.password_reset.submit_button' | t }}</span>
+                  </button>  
+                  <button onclick="hideRecoverPasswordForm();return false;" class="button button--outline" id="HideRecoverPasswordLink">
+                    <span class="button-scroll-in">{{ 'customers.login_page.password_reset.cancel_button' | t }}</span>
+                  </button>
+                </div>
+              </div>
+
+            {%- endform -%}
+
           </div>
+
+        </div>
+
+        {%- if shop.checkout.guest_login -%}
+
+          {%- form 'guest_login' -%}
+            <button type="submit" class="button button--solid">
+              <span class="button-scroll-in">{{ 'customers.login_page.guest_check' | t }}</span>
+            </button>
+          {% endform %}
+
         {%- endif -%}
 
-        <div class="form-actions">
-          {%- render 'button',
-            style: 'solid',
-            label: 'customers.login_page.form_login_button',
-            label_is_translation: true,
-            is_submit: true,
-            type: 'button',
-            class: 'button--fullwidth'
-          -%}
-
-          <div class="gutter-top--regular">
-            {%- if form.password_needed -%}
-              <span style="display: block; margin-bottom: .5em;" class="text-size--16">
-                <a style="border-bottom:1px solid" href="#recover" onclick="showRecoverPasswordForm();return false;">
-                  <span class="text-animation--underline">{{ 'customers.login_page.forgot_password_check' | t }}</span>
-                </a>
-              </span>
-            {%- endif -%}
-            <span style="display: block;">
-              <a style="border-bottom:1px solid" href="{{ routes.account_register_url }}">
-                <span class="text-animation--underline">{{ 'customers.login_page.new_customer_button' | t }}</span>
-              </a>
-            </span>
-          </div>
-        </div>
       </div>
-    {%- endform -%}
 
-    <div id="recover_password" style="display: none;">
-      <h3 class="text-size--30 text-font--headings text-weight--bold">
-        {{ 'customers.login_page.password_reset.title' | t }}
-      </h3>
-
-      <span class="alert alert--note margin-bottom--large">
-        {{ 'customers.login_page.password_reset.subtitle' | t }}
-      </span>
-
-      {% form 'recover_customer_password', class: 'simple-form' %}
-        {% render 'form-errors', form: form %}
-
-        {% if form.posted_successfully? %}
-          {% assign reset_success = true %}
-        {% endif %}
-
-        <div class="account__form-block ">
-          <div class="account__form-row">
-            <label for="recover-email" class="hide--force">
-              {{- 'customers.login_page.password_reset.email_label' | t -}}
-            </label>
-            <input
-              type="email"
-              value=""
-              name="email"
-              id="recover-email"
-              placeholder="{{ 'customers.login_page.password_reset.email_label' | t }}"
-              autocorrect="off"
-              autocapitalize="off"
-            >
-          </div>
-
-          <div class="account__form-row form-actions flex-buttons">
-            {%- render 'button',
-              style: 'solid',
-              label: 'customers.login_page.password_reset.submit_button',
-              label_is_translation: true,
-              is_submit: true,
-              type: 'button'
-            -%}
-            {%- render 'button',
-              style: 'outline',
-              label: 'customers.login_page.password_reset.cancel_button',
-              label_is_translation: true,
-              attribute: 'onclick="hideRecoverPasswordForm();return false;"'
-            -%}
-          </div>
-        </div>
-      {% endform %}
     </div>
 
-    {%- if shop.checkout.guest_login -%}
-      <h3 class="title h0" style="margin-top: 2em;">{{ 'customers.login_page.guest_check' | t }}</h3>
-
-      {%- form 'guest_login' -%}
-        {%- render 'button',
-          style: 'solid',
-          label: 'customers.login_page.guest_button',
-          label_is_translation: true,
-          is_submit: true,
-          type: 'button'
-        -%}
-      {%- endform -%}
-    {%- endif -%}
   </div>
+
 </div>
 
 <script>
+
   function showRecoverPasswordForm() {
-    document.getElementById('recover_password').style.display = 'block';
-    document.getElementById('customer_login').style.display = 'none';
+    document.getElementById('RecoverPasswordForm').style.display = 'block';
+    document.getElementById('CustomerLoginForm').style.display='none';
   }
 
   function hideRecoverPasswordForm() {
-    document.getElementById('recover_password').style.display = 'none';
-    document.getElementById('customer_login').style.display = 'block';
+    document.getElementById('RecoverPasswordForm').style.display = 'none';
+    document.getElementById('CustomerLoginForm').style.display = 'block';
   }
 
-  if (window.location.hash == '#recover') {
-    showRecoverPasswordForm();
-  }
+  if (window.location.hash == '#recover') { showRecoverPasswordForm() }
+
 </script>
 
-{% if reset_success %}
-  <style type="text/css">
-    #resetSuccess {
+{%- if resetPassword -%}
+  <style>
+    #ResetSuccess { 
       display: block !important;
-      margin-top: 25px;
+      margin-bottom: 30px;
     }
   </style>
-{% endif %}
-
-{%- render 'color-scheme', color_scheme: blank, hide_section_bottom_border: false -%}
+{%- endif -%}
 
 {% schema %}
-{
-  "name": "t:sections.local-extra-words.sections.customers.login.name",
-  "class": "element--has-section-borders"
-}
+  {
+    "name": "t:sections.local-extra-words.sections.customers.login.name",
+    "class": "section--remove-bottom-margin-after",
+    "settings": [
+      {
+        "type": "checkbox",
+        "id": "enable_shop_login_button",
+        "label": "t:sections.local-extra-words.sections.customers.login.shop_login_button.enable",
+        "default": true
+      }
+    ]
+  }
 {% endschema %}

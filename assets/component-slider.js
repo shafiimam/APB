@@ -21,7 +21,6 @@ if ( typeof CSSSlider !== 'function' ) {
             <span class="css-slider-button css-slider-next" style="display:none">→</span>`,
           thumbnails: true,
           thumbnailsDOM: `<div class="css-slider-dot-navigation" style="display:none"></div>`,
-          thumbnailsNoInteraction: false,
           indexNav: false,
           indexNavDOM: `<div class="css-slider-index-navigation"><span class="css-slider-current">1</span> / <span class="css-slider-total">1</span></div>`,
           watchCSS: false,
@@ -30,7 +29,6 @@ if ( typeof CSSSlider !== 'function' ) {
           listenScroll: false,
           observer: true,
           disableMouseDownEvent: true,
-          disableTabNavigation: false,
           autoplay: 0
         }, ...JSON.parse(this.dataset.options)
       };
@@ -80,7 +78,7 @@ if ( typeof CSSSlider !== 'function' ) {
       this.classList.add('css-slider');
       this.originalHTML = this.innerHTML;
       this.innerHTML = `<div class="css-slider-viewport">
-        <div class="css-slider-holder" ${this.o.disableTabNavigation ? 'tabindex="-1"' : ''}>
+        <div class="css-slider-holder">
           <div class="css-slider-container">
             ${this.originalHTML}
           </div>
@@ -115,9 +113,7 @@ if ( typeof CSSSlider !== 'function' ) {
 
       if ( this.o.disableMouseDownEvent ) {
         this.querySelector('.css-slider-container').addEventListener('mousedown', e=>{
-          if ( e.target.tagName !== 'SELECT' ) {
-            e.preventDefault();
-          }
+          e.preventDefault();
         })
       }
       
@@ -130,55 +126,26 @@ if ( typeof CSSSlider !== 'function' ) {
 
       if ( this.o.navigation || this.o.thumbnails || this.indexNav ) {
 
-        const navigationElements = new DOMParser().parseFromString(this.o.navigationDOM, 'text/html');
         let container = document.createElement('div');
         container.classList.add('css-slider-navigation-container');
         container.innerHTML = `
-          ${(this.o.navigation ? navigationElements.querySelector('.css-slider-prev').outerHTML : '')}
+          ${(this.o.navigation ? this.o.navigationDOM : '')}
           ${(this.o.thumbnails ? this.o.thumbnailsDOM : '')}
-          ${(this.o.navigation ? navigationElements.querySelector('.css-slider-next').outerHTML : '')}
           ${(this.o.indexNav ? this.o.indexNavDOM : '')}`;
 
         if ( this.o.navigation ) {
-
           this.prevEl = container.querySelector('.css-slider-prev');
-          this.prevEl.setAttribute('tabindex', 0);
-          this.prevEl.setAttribute('role', 'button');
           this.prevEl.addEventListener('click', e=>{
             e.preventDefault();
             this.changeSlide('prev');
             this.dispatchEvent(this._navEvent);
           });
-          this.prevEl.addEventListener('keydown', e=>{
-				    if ( e.keyCode == window.KEYCODES.RETURN ) {
-              this.prevEl.click();
-            }
-          });
-          this.prevEl.querySelector('svg').setAttribute('aria-hidden', 'true');
-          const prevElA11y = document.createElement('span');
-          prevElA11y.textContent = window.KROWN.settings.locales.slider_prev_button_label;
-          prevElA11y.classList.add('visually-hidden');
-          this.prevEl.appendChild(prevElA11y);
-
           this.nextEl = container.querySelector('.css-slider-next');
-          this.nextEl.setAttribute('tabindex', 0);
-          this.nextEl.setAttribute('role', 'button');
           this.nextEl.addEventListener('click', e=>{
             e.preventDefault();
             this.changeSlide('next');
             this.dispatchEvent(this._navEvent);
           });
-          this.nextEl.addEventListener('keydown', e=>{
-				    if ( e.keyCode == window.KEYCODES.RETURN ) {
-              this.nextEl.click();
-            }
-          });
-          this.nextEl.querySelector('svg').setAttribute('aria-hidden', 'true');
-          const nextElA11y = document.createElement('span');
-          nextElA11y.textContent = window.KROWN.settings.locales.slider_next_button_label;
-          nextElA11y.classList.add('visually-hidden');
-          this.nextEl.appendChild(nextElA11y);
-
         }
 
         if ( this.o.thumbnails ) {
@@ -392,24 +359,12 @@ if ( typeof CSSSlider !== 'function' ) {
       this.indexedItems.forEach((elm,i)=>{
         if ( i == this.index ) {
           elm.classList.add('css-slide-active');
+          elm.setAttribute('tabindex', 0);
         } else {
           elm.classList.remove('css-slide-active');
+          elm.setAttribute('tabindex', -1);
         }
       });
-
-      if ( ! this.o.disableTabNavigation ) {
-        const maxStart = Math.max(0, this.items.length - this.slidesPerPage); 
-        const start = this.index * this.slidesPerPage;
-        const adjustedStart = Math.min(start, maxStart);
-        const end = adjustedStart + this.slidesPerPage;
-        this.items.forEach((elm) => {
-          elm.setAttribute('inert', '');
-        });
-        for ( let i = adjustedStart; i < end && i < this.items.length; i++ ) {
-          const elm = this.items[i];
-          elm.removeAttribute('inert');
-        }
-      } 
 
       if ( parseInt(this.o.autoplay) > 0 ) {
         this._initAutoplay();
@@ -500,19 +455,9 @@ if ( typeof CSSSlider !== 'function' ) {
           dot.classList.add('css-slider-dot');
           dot.dataset.index = i;
           this.thumbnailsEl.appendChild(dot);
-          if ( ! this.o.thumbnailsNoInteraction ) {
-            dot.addEventListener('click', (e)=>{
-              this.changeSlide(e.target.dataset.index);
-            });
-            dot.setAttribute('aria-label', window.KROWN.settings.locales.slider_thumbnail_label.replace('{{ count }}', i+1));
-            dot.setAttribute('role', 'button');
-            dot.setAttribute('tabindex', 0);
-            dot.addEventListener('keydown', e=>{
-              if ( e.keyCode == window.KEYCODES.RETURN ) {
-                dot.click();
-              }
-            });
-          }
+          dot.addEventListener('click', (e)=>{
+            this.changeSlide(e.target.dataset.index);
+          });
         }
         this.thumbnailsEl.style.setProperty('--size', this.length);
         this.thumbnails = this.thumbnailsEl.querySelectorAll('.css-slider-dot');

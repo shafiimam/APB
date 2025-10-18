@@ -1,0 +1,209 @@
+<div class="virtual-try-on-section">
+  <div class="vto-container">
+    <div class="vto-header">
+      <h1 class="h1 text-center heading">{{ section.settings.heading }}</h1>
+      <div class="text-subdued text-center">{{ section.settings.subheading }}</div>
+    </div>
+    <!-- Left Column: Vertical Slider -->
+    <div class="vto-content-container">
+      <div class="vto-slider">
+        <div class="vto-slider-inner">
+          {% for block in section.blocks %}
+            <div class="vto-slide" {{ block.shopify_attributes }}>
+              {% if block.settings.product_image %}
+                <img
+                  id="product-image-{{ block.id }}"
+                  src="{{ block.settings.product_image | image_url: width: 600 }}"
+                  alt="Slide Image"
+                  loading="lazy"
+                  width="600"
+                  height="600" 
+                >
+              {% else %}
+                <div class="vto-slide-placeholder">No Image</div>
+              {% endif %}
+            </div>
+          {% endfor %}
+        </div>
+      </div>
+
+      <!-- Right Column: Static Image -->
+      <div class="vto-qr-container">
+        {% for block in section.blocks %}
+          {% if block.settings.product_qr_image %}
+            <img
+              class="vto-qr-image {% if forloop.first %}active-slide{% endif %}"
+              id="product-qr-image-{{ block.id }}"
+              src="{{ block.settings.product_qr_image | image_url: width: 600 }}"
+              alt="Product QR Image"
+              loading="lazy"
+              width="600"
+              height="600"
+            >
+          {% else %}
+            <div class="vto-qr-placeholder {% if forloop.first %}active-slide{% endif %}">
+              No QR Image
+            </div>
+          {% endif %}
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</div>
+<script>
+  class VirtualTryOnSlider {
+    constructor() {
+      this.sliderInner = document.querySelector('.vto-slider-inner');
+      this.qrContainer = document.querySelector('.vto-qr-container');
+      this.slides = document.querySelectorAll('.vto-slide');
+      this.qrImages = document.querySelectorAll('.vto-qr-container .vto-qr-image, .vto-qr-container .vto-qr-placeholder');
+      this.scrollTimeout = null;
+      this.isScrolling = false;
+
+      this.init();
+    }
+
+    init() {
+      this.showFirstQRImage();
+      this.bindEvents();
+      this.updateQRImage();
+    }
+
+    showFirstQRImage() {
+      if (this.qrImages.length > 0) {
+        this.qrImages[0].classList.add('active-slide');
+      }
+    }
+
+    bindEvents() {
+      this.sliderInner.addEventListener('scroll', () => this.handleScroll());
+      
+      // Add click functionality for snappy navigation
+      this.slides.forEach((slide, index) => {
+        slide.addEventListener('click', () => this.scrollToSlide(index));
+      });
+    }
+
+    scrollToSlide(index) {
+      if (index >= 0 && index < this.slides.length) {
+        const slide = this.slides[index];
+        const slideRect = slide.getBoundingClientRect();
+        const containerRect = this.sliderInner.getBoundingClientRect();
+        const slideCenter = slideRect.top + slideRect.height / 2;
+        const containerCenter = containerRect.top + containerRect.height / 2;
+        const scrollOffset = slideCenter - containerCenter;
+        
+        this.sliderInner.scrollBy({
+          top: scrollOffset,
+          behavior: 'smooth'
+        });
+        
+        // Update QR image immediately for snappy feel
+        setTimeout(() => {
+          this.updateQRImageDisplay(index);
+        }, 50);
+      }
+    }
+
+    handleScroll() {
+      // Clear existing timeout
+      if (this.scrollTimeout) {
+        clearTimeout(this.scrollTimeout);
+      }
+      
+      // Set new timeout to wait for scroll to end (reduced for snappier feel)
+      this.scrollTimeout = setTimeout(() => {
+        this.updateQRImage();
+      }, 100); // Reduced from 200ms to 100ms for snappier response
+    }
+
+    updateQRImage() {
+      const activeSlideIndex = this.findActiveSlideIndex();
+      this.updateQRImageDisplay(activeSlideIndex);
+    }
+
+    findActiveSlideIndex() {
+      const sliderRect = this.sliderInner.getBoundingClientRect();
+      const sliderCenter = sliderRect.top + sliderRect.height * 0.5;
+
+      let activeSlideIndex = 0;
+      let minDistance = Infinity;
+
+      this.slides.forEach((slide, index) => {
+        const slideRect = slide.getBoundingClientRect();
+        const slideCenter = slideRect.top + slideRect.height * 0.5;
+        const distance = Math.abs(sliderCenter - slideCenter);
+
+        if (distance < minDistance) {
+          minDistance = distance;
+          activeSlideIndex = index;
+        }
+      });
+
+      return activeSlideIndex;
+    }
+
+    updateQRImageDisplay(activeSlideIndex) {
+      this.qrImages.forEach((element) => {
+        element.classList.remove('active-slide');
+      });
+
+      if (this.qrImages[activeSlideIndex]) {
+        this.qrImages[activeSlideIndex].classList.add('active-slide');
+      }
+    }
+  }
+
+  document.addEventListener('DOMContentLoaded', function () {
+    new VirtualTryOnSlider();
+  });
+</script>
+
+{{ 'section-virtual-try-on.css' | asset_url | stylesheet_tag }}
+{% schema %}
+{
+  "name": "Virtual Try-On",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Header"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Step In The Culture"
+    },
+    {
+      "type": "richtext",
+      "id": "subheading",
+      "label": "Subheading",
+      "default": "<p>Step In The Culture</p>"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "product",
+      "name": "Virtual Try-On Product",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "product_image",
+          "label": "Product Image"
+        },
+        {
+          "type": "image_picker",
+          "id": "product_qr_image",
+          "label": "Product QR Image"
+        }
+      ]
+    }
+  ],
+  "max_blocks": 10,
+  "presets": [
+    {
+      "name": "Virtual Try-On"
+    }
+  ]
+}
+{% endschema %}

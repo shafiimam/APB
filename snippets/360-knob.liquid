@@ -1,0 +1,298 @@
+<style>
+  .slider-container {
+    position: relative;
+    width: 100%;
+    max-width: 800px;
+    height: 140px;
+    margin: 0 auto;
+  }
+  .slider-track {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 100%;
+    height: 126px;
+    transform: translateY(-50%);
+    border-radius: 2px;
+    pointer-events: none;
+  }
+  .slider-track svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+  }
+
+  .knob {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: #e77e21;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 12px;
+    position: absolute;
+    cursor: pointer;
+    user-select: none;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    transition: all 0.2s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    will-change: left, bottom, transform;
+    z-index: 10;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  }
+  
+  .knob:hover {
+    transform: translateX(-50%) scale(1.05);
+    transition: transform 0.2s ease;
+  }
+  
+  .knob:active {
+    transform: translateX(-50%) scale(0.95);
+    transition: transform 0.1s ease;
+  }
+  
+  .knob.dragging {
+    transition: none;
+    transform: translateX(-50%) scale(1.02);
+  }
+
+  @media (max-width: 768px) {
+    .slider-container {
+      width: 90vw;
+      max-width: 600px;
+      height: 120px;
+    }
+    .knob {
+      width: 60px;
+      height: 60px;
+    }
+  }
+  
+  @media (max-width: 500px) {
+    .slider-container {
+      height: 100px;
+    }
+    .knob {
+      width: 50px;
+      height: 50px;
+      font-size: 10px;
+    }
+  }
+</style>
+<div class="slider-container" id="sliderArea">
+  <div class="slider-track" data-total-frames="{{ total_frames }}">
+    <svg xmlns="http://www.w3.org/2000/svg" width="1440" height="126" viewBox="0 0 1440 126" fill="none">
+      <path d="M1441 8.08585e-06C1441 16.2839 1422.38 32.4084 1386.19 47.4527C1350.01 62.4971 1296.98 76.1668 1230.12 87.6812C1163.26 99.1957 1083.89 108.329 996.532 114.561C909.178 120.793 815.552 124 721 124C626.448 124 532.822 120.793 445.468 114.561C358.113 108.329 278.741 99.1957 211.883 87.6812C145.025 76.1668 91.9901 62.4971 55.8067 47.4527C19.6233 32.4084 0.999992 16.2839 1 0" stroke="{{ path_color }}" stroke-opacity="0.8" stroke-width="2.25745"/>
+      <defs>
+        <linearGradient id="paint0_linear_207_1522" x1="1" y1="62" x2="1441" y2="62" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#969696" stop-opacity="0"/>
+          <stop offset="0.528815" stop-color="#969696"/>
+          <stop offset="1" stop-color="#969696" stop-opacity="0"/>
+        </linearGradient>
+      </defs>
+    </svg>
+  </div>
+  <div class="knob" id="knob">
+    <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 30 30" fill="none">
+      <path d="M8.50786 13.9738V17.0104M8.50786 13.9738V6.68581C8.50786 6.20259 8.69982 5.73916 9.04151 5.39747C9.3832 5.05579 9.84663 4.86383 10.3298 4.86383C10.8131 4.86383 11.2765 5.05579 11.6182 5.39747C11.9599 5.73916 12.1518 6.20259 12.1518 6.68581M8.50786 13.9738C8.50786 13.4905 8.3159 13.0271 7.97422 12.6854C7.63253 12.3437 7.1691 12.1518 6.68588 12.1518C6.20266 12.1518 5.73923 12.3437 5.39754 12.6854C5.05585 13.0271 4.86389 13.4905 4.86389 13.9738V16.4031C4.86389 18.8192 5.82368 21.1363 7.53213 22.8448C9.24057 24.5532 11.5577 25.513 13.9738 25.513C16.3899 25.513 18.7071 24.5532 20.4155 22.8448C22.124 21.1363 23.0837 18.8192 23.0837 16.4031V10.3298C23.0837 9.84656 22.8918 9.38313 22.5501 9.04144C22.2084 8.69976 21.745 8.5078 21.2618 8.5078C20.7785 8.5078 20.3151 8.69976 19.9734 9.04144C19.6317 9.38313 19.4398 9.84656 19.4398 10.3298M12.1518 6.68581V13.3664M12.1518 6.68581V5.47116C12.1518 4.98793 12.3438 4.52451 12.6855 4.18282C13.0272 3.84113 13.4906 3.64917 13.9738 3.64917C14.457 3.64917 14.9205 3.84113 15.2622 4.18282C15.6038 4.52451 15.7958 4.98793 15.7958 5.47116V6.68581M19.4398 10.3298V6.68581C19.4398 6.20259 19.2478 5.73916 18.9061 5.39747C18.5644 5.05579 18.101 4.86383 17.6178 4.86383C17.1346 4.86383 16.6711 5.05579 16.3295 5.39747C15.9878 5.73916 15.7958 6.20259 15.7958 6.68581M19.4398 10.3298V13.3664M15.7958 6.68581V13.3664" stroke="white" stroke-width="1.34962" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </div>
+</div>
+
+<script>
+  // Expose initialization function globally
+  window.initSliderKnob = function() {
+    // Prevent multiple initializations
+    if (window.knobInitialized) {
+      return;
+    }
+    
+    const knob = document.getElementById("knob");
+    const sliderArea = document.getElementById("sliderArea");
+    
+    if (!knob || !sliderArea) {
+      console.warn('360-knob: Required elements not found');
+      return;
+    }
+    
+    // Check if slider is available, if not, retry
+    if (!window.perspectiveSlider) {
+      setTimeout(() => {
+        window.knobInitialized = false; // Reset flag to allow retry
+        window.initSliderKnob();
+      }, 200);
+      return;
+    }
+    
+    window.knobInitialized = true;
+
+    let totalFrames = {{ total_frames | default: 1 }};
+    let currentPercent = 50;
+    let lastStep = null;
+    let isAnimating = false;
+    let animationFrame = null;
+
+    function smoothUpdateKnobPosition(percent, animate = true) {
+      if (animationFrame) {
+        cancelAnimationFrame(animationFrame);
+      }
+
+              const updatePosition = () => {
+        const sliderRect = sliderArea.getBoundingClientRect();
+        const knobWidth = knob.offsetWidth;
+        const maxLeft = sliderRect.width - knobWidth;
+        const left = (percent / 100) * maxLeft + (knobWidth / 2);
+        
+        // Use CSS transitions for smooth movement when not dragging
+        if (animate && !knob.classList.contains('dragging')) {
+          knob.style.transition = 'all 0.2s cubic-bezier(0.25, 0.46, 0.45, 0.94)';
+        } else {
+          knob.style.transition = 'none';
+        }
+        
+        knob.style.left = `${left}px`;
+        
+        // Calculate curved path bottom position
+        let bottom = 10;
+        const windowWidth = window.innerWidth;
+        const curveIntensity = windowWidth > 500 ? 0.3 : 0.25;
+        const baseOffset = windowWidth > 500 ? 10 : 12;
+        
+        if (percent > 50) {
+          bottom = baseOffset + Math.max(0, (percent - 65) * curveIntensity);
+        } else {
+          const updatedPercent = 100 - percent;
+          bottom = baseOffset + Math.max(0, (updatedPercent - 65) * curveIntensity);
+        }
+        
+        knob.style.bottom = `${bottom}px`;
+        
+        const step = Math.floor((percent / 100) * (totalFrames - 1));
+        
+        // Only update slider if step changed to prevent unnecessary updates
+        if (lastStep !== step) {
+          if (window.perspectiveSlider && typeof window.perspectiveSlider.select === 'function') {
+            lastStep = step;
+            // Reduced debounce for more responsive slider updates
+            clearTimeout(window.sliderDebounce);
+            window.sliderDebounce = setTimeout(() => {
+              try {
+                window.perspectiveSlider.select(step);
+              } catch (error) {
+                console.warn('Error selecting slide:', error);
+              }
+            }, 20);
+          }
+        }
+      };
+
+      if (animate && !knob.classList.contains('dragging')) {
+        animationFrame = requestAnimationFrame(updatePosition);
+      } else {
+        updatePosition();
+      }
+    }
+
+    // Alias for backward compatibility
+    function updateKnobPosition(percent, animate = true) {
+      smoothUpdateKnobPosition(percent, animate);
+    }
+
+    function getPercentFromX(x) {
+      const rect = sliderArea.getBoundingClientRect();
+      const clampedX = Math.max(0, Math.min(x - rect.left, rect.width));
+      const percent = (clampedX / rect.width) * 100;
+      return Math.max(0, Math.min(100, percent));
+    }
+
+    function startDrag(e) {
+      e.preventDefault();
+      isAnimating = true;
+      knob.classList.add('dragging');
+
+      const moveHandler = (eMove) => {
+        eMove.preventDefault();
+        const clientX = eMove.touches ? eMove.touches[0].clientX : eMove.clientX;
+        const newPercent = getPercentFromX(clientX);
+        
+        // Use requestAnimationFrame for smooth dragging
+        requestAnimationFrame(() => {
+          currentPercent = newPercent;
+          updateKnobPosition(currentPercent, false);
+        });
+      };
+
+      const endHandler = () => {
+        isAnimating = false;
+        knob.classList.remove('dragging');
+        
+        // Re-enable smooth transitions after dragging
+        setTimeout(() => {
+          knob.style.transition = 'all 0.2s cubic-bezier(0.25, 0.46, 0.45, 0.94)';
+        }, 10);
+        
+        window.removeEventListener("mousemove", moveHandler);
+        window.removeEventListener("touchmove", moveHandler);
+        window.removeEventListener("mouseup", endHandler);
+        window.removeEventListener("touchend", endHandler);
+      };
+
+      window.addEventListener("mousemove", moveHandler, { passive: false });
+      window.addEventListener("touchmove", moveHandler, { passive: false });
+      window.addEventListener("mouseup", endHandler);
+      window.addEventListener("touchend", endHandler);
+    }
+
+    // Initialize knob position with smooth animation
+    updateKnobPosition(currentPercent, true);
+
+    // Add event listeners
+    knob.addEventListener("mousedown", startDrag);
+    knob.addEventListener("touchstart", startDrag, { passive: false });
+
+    sliderArea.addEventListener("click", (e) => {
+      // Don't trigger click if we're dragging
+      if (knob.classList.contains('dragging')) return;
+      
+      const percent = getPercentFromX(e.clientX);
+      currentPercent = percent;
+      
+      // Smooth animation when clicking to position
+      updateKnobPosition(currentPercent, true);
+    });
+
+    // Sync knob with slider changes (with smooth animation)
+    if (window.perspectiveSlider && typeof window.perspectiveSlider.on === 'function') {
+      window.perspectiveSlider.on('change', function(index) {
+        // Only sync if the change wasn't triggered by the knob itself
+        if (!knob.classList.contains('dragging') && !isAnimating) {
+          const percent = totalFrames > 1 ? (index / (totalFrames - 1)) * 100 : 50;
+          currentPercent = percent;
+          updateKnobPosition(currentPercent, true);
+        }
+      });
+    }
+
+    // Add smooth resize handling
+    let resizeTimeout;
+    window.addEventListener("resize", () => {
+      clearTimeout(resizeTimeout);
+      resizeTimeout = setTimeout(() => {
+        updateKnobPosition(currentPercent, true);
+      }, 100);
+    });
+  };
+
+  // Fallback initialization in case slider loads after knob
+  document.addEventListener('DOMContentLoaded', function() {
+    setTimeout(function() {
+      if (typeof window.initSliderKnob === 'function') {
+        window.initSliderKnob();
+      }
+    }, 200);
+  });
+</script>

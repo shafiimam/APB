@@ -23,10 +23,7 @@ if ( typeof CollectionTabs !== 'function' ) {
             t.classList.remove('active');
             t.setAttribute('aria-selected', 'false');
           });
-          panels.forEach(panel => {
-            panel.classList.remove('active');
-            panel.setAttribute('aria-hidden', 'true')
-          });
+          panels.forEach(panel => panel.classList.remove('active'));
 
           tab.classList.add('active');
           tab.setAttribute('aria-selected', 'true');
@@ -42,13 +39,9 @@ if ( typeof CollectionTabs !== 'function' ) {
           }
 
           panels.forEach(panel => {
+            console.log(this.querySelector('button'), panel.id);
             if (panel.id === targetPanelId) {
               panel.classList.add('active');
-              panel.removeAttribute('aria-hidden');
-              const slider = panel.querySelector('css-slider');
-              if ( slider ) {
-                slider.resetSlider();
-              }
             }
           });
         });

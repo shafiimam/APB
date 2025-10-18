@@ -12,35 +12,30 @@ if ( typeof ProductModel !== 'function' ) {
       ]);
     }
     setupModelViewerUI(errors) {
-
       if (errors) return;
       this.modelViewerUI = new Shopify.ModelViewerUI(this.querySelector('model-viewer'));
       const modelViewerEl = this.modelViewerUI.viewer;
-
       modelViewerEl.addEventListener('shopify_model_viewer_ui_toggle_play', ()=>{
         if ( modelViewerEl.closest('.css-slider-holder') ) {
           modelViewerEl.closest('.css-slider-holder').classList.add('css-slider--disable-dragging');
         }        
       });
-
       modelViewerEl.addEventListener('shopify_model_viewer_ui_toggle_pause', ()=>{
         if ( modelViewerEl.closest('.css-slider-holder') ) {
           modelViewerEl.closest('.css-slider-holder').classList.remove('css-slider--disable-dragging');
         }        
       });
-
-      if ( modelViewerEl.closest('.product-gallery-item') && modelViewerEl.closest('.product-gallery-item').dataset.index == '0' ) {
+      if ( modelViewerEl.closest('.product-gallery__item') && modelViewerEl.closest('.product-gallery__item').dataset.index == '0' ) {
         if ( modelViewerEl.closest('.css-slider-holder') ) {
           modelViewerEl.closest('.css-slider-holder').classList.add('css-slider--disable-dragging');
         }  
       }
     }
-
   }
 
   if ( typeof customElements.get('product-model') == 'undefined' ) {
     customElements.define('product-model', ProductModel);
-	}
+  }
 
 }
 

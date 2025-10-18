@@ -1,102 +1,72 @@
-{{ 'section-account.css' | asset_url | stylesheet_tag }}
+<div id="section-register" class="site-box-container container--fullscreen box--can-stick">
 
-{%- render 'page-heading',
-  title: 'customers.account_page.title',
-  title_is_translation: true,
-  custom_margin: 'gutter-bottom--small'
--%}
-
-<div class="gutter--grid-padding gutter-top--regular gutter-bottom--regular">
-  <div class="account">
-    <h2 class="text-size--30 text-font--headings text-weight--bold">{{ 'customers.register_page.title' | t }}</h2>
-
-    <div class="account__form-block">
-      {%- form 'create_customer', class: 'simple-form' -%}
-        {%- render 'form-errors', form: form -%}
-
-        <div class="account__form-row">
-          <label for="first_name" class="hide--force">{{ 'customers.register_page.form.first_name_label' | t }}</label>
-          <input
-            type="text"
-            value=""
-            name="customer[first_name]"
-            id="first_name"
-            placeholder="{{ 'customers.register_page.form.first_name_label' | t }}"
-            {% if form.errors contains 'first_name' %}
-              class="error"
-            {% endif %}
-            autocapitalize="words"
-            autofocus
-          >
-        </div>
-
-        <div class="account__form-row">
-          <label for="last_name" class="hide--force">{{ 'customers.register_page.form.last_name_label' | t }}</label>
-          <input
-            type="text"
-            value=""
-            name="customer[last_name]"
-            id="last_name"
-            placeholder="{{ 'customers.register_page.form.last_name_label' | t }}"
-            {% if form.errors contains 'last_name' %}
-              class="error"
-            {% endif %}
-            autocapitalize="words"
-          >
-        </div>
-
-        <div class="account__form-row">
-          <label for="email" class="hide--force">{{ 'customers.register_page.form.email_label' | t }}</label>
-          <input
-            type="email"
-            value=""
-            name="customer[email]"
-            id="email"
-            placeholder="{{ 'customers.register_page.form.email_label' | t }}"
-            {% if form.errors contains 'email' %}
-              class="error"
-            {% endif %}
-            autocorrect="off"
-            autocapitalize="off"
-          >
-        </div>
-
-        <div class="account__form-row">
-          <label for="password" class="hide--force">{{ 'customers.register_page.form.password_label' | t }}</label>
-          <input
-            type="password"
-            value=""
-            name="customer[password]"
-            id="create_password"
-            placeholder="{{ 'customers.register_page.form.password_label' | t }}"
-            {% if form.errors contains 'password' %}
-              class="error"
-            {% endif %}
-          >
-        </div>
-
-        <div class="account__form-row form-actions flex-buttons">
-          <input
-            class="button button--solid button--regular"
-            type="submit"
-            value="{{ 'customers.register_page.form.submit_button' | t }}"
-          >
-        </div>
-
-        <div class="account__form-row text-size--16">
-          {{ 'customers.register_page.login_text' | t }}
-          <a href="{{ routes.account_login_url }}">{{ 'customers.login_page.form_login_button' | t }}</a>
-        </div>
-      {%- endform -%}
+  <div class="site-box box--big lap--box--small-fl-auto box--typo-big box--lots-of-text box--top-align box--column-flow box__heading" data-order="0">
+    <div class="reduce-top-margin">
+      <div class="site-box-content">
+        <h1 class="title h1">{{ 'customers.register_page.title' | t }}</h1>
+        {%- if settings.headings_hr -%} <hr /> {%- endif -%}
+      </div>
     </div>
   </div>
+
+  <div class="site-box box--big lap--box--bigger box--top-align box--column-flow box__text" data-order="1">
+
+    <div class="site-box-content reduce-top-margin">
+
+      <div class="customer-register-form-container">
+
+        <div class="simple-grid">
+
+          {%- form 'create_customer' -%}
+
+            <div class="grid__item one-whole">{%- render 'form-errors', form: form -%}</div>
+
+            <div class="grid__item one-half">
+              <label for="FirstName" class="hidden-label">{{ 'customers.register_page.form.first_name_label' | t }}</label>
+              <input type="text" name="customer[first_name]" id="FirstName" class="input-full" placeholder="{{ 'customers.register_page.form.first_name_label' | t }}" {% if form.first_name %}value="{{ form.first_name }}"{% endif %} autocapitalize="words" autofocus>
+            </div>
+
+            <div class="grid__item one-half">
+              <label for="LastName" class="hidden-label">{{ 'customers.register_page.form.last_name_label' | t }}</label>
+              <input type="text" name="customer[last_name]" id="LastName" class="input-full" placeholder="{{ 'customers.register_page.form.last_name_label' | t }}" {% if form.last_name %}value="{{ form.last_name }}"{% endif %} autocapitalize="words">
+            </div>
+
+            <div class="grid__item one-whole">
+              <label for="Email" class="hidden-label">{{ 'customers.register_page.form.email_label' | t }}</label>
+              <input type="email" name="customer[email]" id="Email" class="input-full{% if form.errors contains 'email' %} error{% endif %}" placeholder="{{ 'customers.register_page.form.email_label' | t }}" {% if form.email %} value="{{ form.email }}"{% endif %} autocorrect="off" autocapitalize="off">
+            </div>
+
+            <div class="grid__item one-whole">
+              <label for="CreatePassword" class="hidden-label">{{ 'customers.register_page.form.password_label' | t }}</label>
+              <input type="password" name="customer[password]" id="CreatePassword" class="input-full{% if form.errors contains 'password' %} error{% endif %}" placeholder="{{ 'customers.register_page.form.password_label' | t }}">
+            </div>
+
+            <div class="grid__item one-whole">
+              <div class="buttons-holder">
+                <button type="submit" class="button button--solid">
+                  <span class="button-scroll-in">{{ 'customers.register_page.form.submit_button' | t }}</span>
+                </button>  
+                <a href="{{ routes.root_url }}" class="button button--outline" style="text-align:center">
+                  <span class="button-scroll-in">{{ 'customers.addresses_page.form.cancel_button' | t }}</span>
+                </a>
+              </div>
+            </div>
+
+          {%- endform -%}
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
 </div>
 
-{%- render 'color-scheme', color_scheme: blank, hide_section_bottom_border: false -%}
-
 {% schema %}
-{
-  "name": "t:sections.local-extra-words.sections.customers.register.name",
-  "class": "element--has-section-borders"
-}
+  {
+    "name": "t:sections.local-extra-words.sections.customers.register.name",
+    "class": "section--remove-bottom-margin-after"
+  }
 {% endschema %}

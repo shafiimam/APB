@@ -8,73 +8,6 @@
  * ------------------------------------------------------------
  */
 {
-  "sections-categories": {
-    "promotions": "Promoties",
-    "products": "Producten",
-    "content": "Inhoud",
-    "brand-trust": "Merkvertrouwen",
-    "media-galleries": "Media en galerijen",
-    "storytelling": "Verhalen vertellen",
-    "custom": "Aangepast",
-    "forms": "Formulieren",
-    "layout": "Indeling",
-    "collections": "Collecties",
-    "presets": {
-      "media_collage": "Mediacollage",
-      "text_cards_collage": "Tekstkaartencollage",
-      "flex_promotion_cards": "Flexibele promotiekaarten",
-      "promotion_slider": "Promotieslider",
-      "search_bar": "Zoekbalk",
-      "rich_text_with_image": "Rijke tekst met afbeelding",
-      "fullwidth_text_banner": "Banner met tekst over volledige breedte",
-      "heading_text": "Koptekst met tekst",
-      "logo_list": "Logolijst",
-      "logo": "Logo",
-      "fullwidth_media_with_text": "Media over volledige breedte met tekst",
-      "faq": "Veelgestelde vragen",
-      "events_calendar": "Evenementenkalender"
-    }
-  },
-  "sections-visibility": {
-    "label": "Zichtbaarheid van sectie",
-    "options": {
-      "always": "Altijd weergeven",
-      "mobile": "Alleen op mobiel weergeven",
-      "desktop": "Alleen op desktop weergeven"
-    }
-  },
-  "flex-cards": {
-    "header": "Flexkaarten",
-    "settings": {
-      "height": {
-        "desktop": "Mediahoogte op desktop",
-        "auto": "Behoud mediahoogte op mobiel",
-        "mobile": "Mediahoogte op mobiel"
-      },
-      "image_visibility": "Media niet tonen",
-      "enhance_first_image": "Eerste afbeelding verbeteren",
-      "star-rating": {
-        "name": "Sterwaardering",
-        "color": "Sterkleur"
-      }
-    }
-  },
-  "notes-discounts": {
-    "header": "Notities en kortingen",
-    "show_discount_code": {
-      "label": "Winkelwagenkortingen inschakelen",
-      "text": "Kortingstekst",
-      "placeholder": "Kortingscode",
-      "collapsible": "Maak notitie- en kortingsvelden inklapbaar in de winkelwagenlade"
-    }
-  },
-  "back-in-stock-alert": {
-    "header": "Terug op voorraad melding",
-    "content": "De winkelier ontvangt een e-mail wanneer een klant dit formulier invult. De winkelier moet de klant handmatig informeren zodra het product weer op voorraad is.",
-    "info": "Dit terug op voorraad meldingsformulier verschijnt wanneer het product niet op voorraad is.",
-    "succcess_message": "Succesbericht",
-    "email_message": "E-mailbericht"
-  },
   "theme_blocks": {
     "group": {
       "name": "Inhoudsgroep"
@@ -254,11 +187,10 @@
     "sticky_atc_style_floating": "Floating"
   },
   "performance": {
-    "header": "SEO & Overige instellingen",
+    "header": "SEO & prestatie",
     "name": "Prestatie",
     "label": "Links voorladen bij hover",
-    "info": "Verhoogt de waargenomen laadsnelheid van pagina's.",
-    "slider_pagination": "Paginering tonen binnen slider navigatie-elementen"
+    "info": "Verhoogt de waargenomen laadsnelheid van pagina's."
   },
   "recently_viewed": {
     "enable_recently_viewed_products": "Recent bekeken producten inschakelen",
@@ -357,7 +289,7 @@
           "label": "Beeldverhouding media"
         },
         "show_secondary_image": {
-          "label": "Tweede exemplaar van meerdere productmedia weergeven bij aanwijzen met de muis"
+          "label": "Toon tweede productmedia wanneer de muis over het item zweeft"
         },
         "enhance_featured_products": {
           "label": "Uitgelichte producten benadrukken",
@@ -411,7 +343,7 @@
       }
     },
     "cart-page": {
-      "name": "Winkelmand",
+      "name": "Cart",
       "settings": {
         "cart_type": {
           "label": "Type winkelwagen",
@@ -654,8 +586,7 @@
       "cart_upsell": {
         "name": "Individuele productaanbeveling",
         "product": "Product",
-        "info": "Dynamische aanbevelingen zijn gebaseerd op de artikelen in uw winkelwagen. Ze veranderen en verbeteren door de tijd heen. [Meer informatie](https://help.shopify.com/en/manual/online-store/storefront-search/search-and-discovery-recommendations)",
-        "product_info": "Alleen producten met een enkele variant geven een knop \"Snel kopen\" weer."
+        "info": "Dynamische aanbevelingen zijn gebaseerd op de artikelen in uw winkelwagen. Ze veranderen en verbeteren door de tijd heen. [Meer informatie](https://help.shopify.com/en/themes/development/recommended-products)"
       },
       "gift_wrapping": {
         "name": "Cadeauverpakking",
@@ -895,7 +826,7 @@
           },
           "icons_list": "Lijst met dynamische pictogrammen",
           "products-list": {
-            "name": "Productlijst"
+            "name": "Products list"
           }
         },
         "embellishments": {
@@ -1638,6 +1569,10 @@
             "options__3": "Altijd zichtbaar",
             "show_on_mobile": "Toon op mobiel"
           }
+        },
+        "borders": {
+          "label": "Borders opacity",
+          "info": "The borders are designed as a divider between sections and they are taking the text color."
         }
       },
       "sections": {
@@ -1659,7 +1594,8 @@
                   "label": "Toon collectieafbeeldingen",
                   "info": "Alleen van toepassing als de bovenliggende artikelen een collectie is."
                 }
-              }
+              },
+              "info_2": "This menu only supports one level of submenus."
             },
             "promotional_block": {
               "name": "Promotieblok",
@@ -1704,6 +1640,10 @@
               "name": "Menu",
               "label": "Menu"
             }
+          },
+          "custom-icon": {
+            "label": "Aangepast pictogram",
+            "info": "128 x 128px .png vereist"
           }
         },
         "main-product": {
@@ -1746,7 +1686,261 @@
             "countdown_timezone": "Tijdzone",
             "size": "Bannerhoogte"
           }
+        },
+        "testimonials": {
+          "custom_avatar": {
+            "label": "Toon avatar van auteur",
+            "info": "140 x 140 .png vereist"
+          },
+          "mobile_layout": {
+            "header": "Mobiele layout",
+            "label": "Verander in een horizontale slider op mobiele apparaten"
+          }
+        },
+        "collection-slider": {
+          "name": "Uitgelichte collectie slider"
+        },
+        "rich-text": {
+          "overlay": "Toon afbeelding-overlay",
+          "image_position": "Positie afbeelding"
+        },
+        "heading": {
+          "settings": {
+            "text_size": {
+              "label": "Kopgrootte",
+              "options__1": {
+                "label": "Normaal"
+              },
+              "options__2": {
+                "label": "Groot"
+              },
+              "options__3": {
+                "label": "Klein"
+              }
+            },
+            "line": {
+              "name": "Horizontale regel"
+            }
+          }
+        },
+        "image-with-text": {
+          "settings": {
+            "image_height": {
+              "label": "Afbeeldingshoogte",
+              "options__1": "Half",
+              "options__2": "Volledige hoogte"
+            },
+            "overlay": {
+              "label": "Afbeelding-overlay"
+            }
+          }
+        },
+        "apps": {
+          "settings": {
+            "padding": "Geen opvulling"
+          }
+        },
+        "video-background": {
+          "settings": {
+            "overlay": "Video-overlay"
+          }
+        },
+        "popup": {
+          "settings": {
+            "image": {
+              "header": "Afbeelding",
+              "label": "Afbeelding",
+              "info": "960 x 1200px .jpg aanbevolen",
+              "link": "Afbeeldingslink",
+              "show_on_mobile": "Toon afbeelding op mobiel"
+            }
+          }
+        },
+        "promotions": {
+          "names": {
+            "home": "Promobanner voor thuispagina",
+            "product": "Promobanner voor productpagina",
+            "cart": "Promobanner voor winkelwagenpagina"
+          },
+          "settings": {
+            "show": "Toon banner",
+            "link": "Link",
+            "link_info": "De link wordt een smart object als het een product of een collectie is.",
+            "background": "Achtergrondkleur",
+            "text": "Tekstkleur",
+            "product_info": "Dit thema kan unieke inhoud tonen voor individuele productpagina's.[Learn more](https://shopify-support.krownthemes.com/article/864-split-product-page#Setup-unique-promotions-for-product-pages-Sk1AS)"
+          }
+        },
+        "main-collection-page": {
+          "name": "Collectiepagina",
+          "settings": {
+            "banner": {
+              "name": "Collectiebanner",
+              "show": "Toon collectiebanner"
+            },
+            "product_grid": {
+              "name": "Productraster",
+              "products_per_row": "Productrijen"
+            },
+            "pagination_style": {
+              "label": "Pagineringstijl",
+              "options__1": "Minimaal",
+              "options__2": "Klassiek"
+            },
+            "desktop_layout": {
+              "label": "Desktop-layout",
+              "options__1": "Gesplitst scherm",
+              "options__2": "Volledige breedte",
+              "info": "Op mobiele toestellen zal de layout altijd volle breedte zijn"
+            },
+            "mobile_layout": {
+              "overlay_background": "Afbeelding-overlay achtergrond",
+              "overlay_text": "Afbeelding overlay-tekst",
+              "info": "Optionele kleurregeling voor wanneer collectieafbeeldingen achter tekst worden weergegeven"
+            }
+          }
+        },
+        "main-collection-navigation": {
+          "name": "Collectienavigatie",
+          "settings": {
+            "style": {
+              "label": "Lay-out",
+              "options__1": "Gesplitst scherm",
+              "options__2": "Volledige breedte",
+              "info": "Aangrenzende collecties verschijnen alleen als ze bestaan"
+            },
+            "show_image": {
+              "label": "Collectieafbeelding weergeven",
+              "info": "Als een collectie geen afbeelding heeft, wordt de uitgelichte afbeelding van het eerste product gebruikt"
+            }
+          }
+        },
+        "main-page": {
+          "name": "Hoofdpagina"
+        },
+        "main-404": {
+          "name": "Main 404"
+        },
+        "main-contact-page": {
+          "name": "Contactpagina"
+        },
+        "main-blog-page": {
+          "name": "Blogpagina"
+        },
+        "main-article-page": {
+          "settings": {
+            "layout": {
+              "label": "Lay-out",
+              "options__1": "Afbeelding achter de tekst",
+              "options__2": "Geen afbeelding weergeven",
+              "options__3": "Afbeelding zonder tekst",
+              "groups__1": "Titel links",
+              "groups__2": "Titel rechts",
+              "info": "Op mobiele apparaten staat de afbeelding in een rij over de volledige breedte, maar de tekstinstellingen blijven behouden."
+            },
+            "information": {
+              "header": "Artikelinformatie"
+            }
+          }
+        },
+        "gift-card": {
+          "name": "Cadeaukaart",
+          "logo_width": "Breedte logo afbeelding"
+        },
+        "map": {
+          "name": "Kaart",
+          "settings": {
+            "address_label": "Adres en openingstijden",
+            "map": {
+              "enable": "Kaart inschakelen",
+              "address": "Kaartadres",
+              "api": {
+                "label": "Google Maps API-sleutel",
+                "info": "Je moet je aanmelden voor een [Google Maps API Key](http://shopify-support.krownthemes.com/article/385-generate-an-api-key-for-google-maps) om de kaart weer te geven."
+              },
+              "image": {
+                "label": "Afbeelding",
+                "info": "Wordt weergegeven als de kaart niet kan worden geladen."
+              },
+              "style": {
+                "label": "Kaartstijl",
+                "options__1": "Licht",
+                "options__2": "Donker"
+              },
+              "marker": {
+                "label": "Kaart aangepaste pin",
+                "info": "240 x 240px transparant .png"
+              }
+            }
+          }
+        },
+        "split-screen-slider": {
+          "name": "Diavoorstelling",
+          "settings": {
+            "colors": {
+              "background": {
+                "label": "Aangepaste achtergrondkleur",
+                "info": "Alleen voor de indeling met gesplitst scherm"
+              },
+              "text": "Aangepaste tekstkleur",
+              "overlay": {
+                "label": "Afbeelding-overlay",
+                "info": "Alleen voor layout met volledige breedte"
+              }
+            },
+            "desktop_layout": {
+              "header": "Desktop-layout",
+              "label": "Tekstpositie",
+              "options__1": "Links",
+              "options__2": "Rechts"
+            },
+            "mobile_layout": {
+              "header": "Mobiele layout",
+              "info": "Op mobiele apparaten verandert de scrollende schuifregelaar in een horizontale veegschuifregelaar.",
+              "height": {
+                "label": "Hoogte schuifregelaar:",
+                "options__1": "Vol",
+                "options__2": "Groot",
+                "options__3": "Klein"
+              }
+            },
+            "typography": {
+              "header": "Typografie",
+              "headings_size": "Kopgrootte"
+            }
+          },
+          "blocks": {
+            "slide": {
+              "name": "Kopgrootte",
+              "settings": {
+                "tagline": "Slogan:",
+                "video": {
+                  "label": "Video-URL (.mp4-bestand)",
+                  "info": "Zorg ook voor een fallback-afbeelding wordt weergegeven wanneer de video niet kan worden afgespeeld."
+                },
+                "image": {
+                  "label": "Afbeelding",
+                  "info": "Het is het beste om een vierkante afbeelding op te geven voor de stijl met gesplitst scherm en een liggende afbeelding voor de stijl met de volledige breedte."
+                },
+                "mobile_image": {
+                  "label": "Mobiele afbeelding",
+                  "info": "Een alternatieve afbeelding die wordt weergegeven op mobiele apparaten"
+                }
+              }
+            }
+          }
+        },
+        "blog-posts": {
+          "settings": {
+            "mobile_layout": "Zal veranderen in een horizontale veegschuifregelaar",
+            "slider_colors": "Op mobiele apparaten staat de tekst boven de afbeelding. U kunt in dit geval aangepaste kleuren kiezen, voor een betere zichtbaarheid."
+          }
         }
+      },
+      "product-header-extra": {
+        "name": "Positie op mobiele apparaten",
+        "label": "Boven de productgalerij",
+        "info": "Op mobiele apparaten kunt u ervoor kiezen om de productkop boven de productgalerij weer te geven."
       }
     },
     "main-cart-footer": {
@@ -1758,7 +1952,7 @@
       }
     },
     "main-cart-items": {
-      "name": "Winkelwagenartikelen"
+      "name": "Artikelen in winkelwagen"
     },
     "main-list-collections": {
       "name": "Lijstpagina met collecties",
@@ -1822,8 +2016,7 @@
           "options__6": {
             "label": "Productaantal, laag naar hoog"
           }
-        },
-        "items_per_row": "Aantal items per rij"
+        }
       }
     },
     "sidebar": {
@@ -2229,9 +2422,7 @@
       }
     },
     "image": {
-      "name": "Afbeelding",
-      "mobile_image": "Afbeelding op mobiel (optioneel)",
-      "fullwidth": "Volledige breedte"
+      "name": "Afbeelding"
     },
     "apps": {
       "name": "Apps",
@@ -2599,6 +2790,9 @@
         },
         "blog_navigation": {
           "name": "Links naar verwante berichten"
+        },
+        "tags": {
+          "label": "Artikellabels"
         }
       }
     },
@@ -2731,7 +2925,7 @@
         },
         "header__1": {
           "content": "Productaanbevelingen",
-          "info": "Dynamische aanbevelingen gebruiken bestel- en productinformatie om in de loop van de tijd te veranderen en te verbeteren. [Learn more](https://help.shopify.com/en/manual/online-store/storefront-search/search-and-discovery-recommendations)"
+          "info": "Dynamische aanbevelingen gebruiken bestel- en productinformatie om in de loop van de tijd te veranderen en te verbeteren. [Learn more](https://help.shopify.com/en/themes/development/recommended-products)"
         }
       }
     },
@@ -3049,6 +3243,9 @@
           "name": "Text"
         }
       }
+    },
+    "cookies": {
+      "cookies_info": "The cookies popover will only be visible if it customer data is set to be collected after consent. [Learn more](https://shopify-support.krownthemes.com/article/790-cookies-popup)."
     }
   },
   "color-schemes": {
@@ -3058,677 +3255,5 @@
     "default_info": "Used to set colors for account pages, 404 pages, and other pages or sections without color scheme settings.",
     "drawers": "Modals/drawers",
     "other": "Other colors"
-  },
-  "1-2-0": {
-    "section_titles": {
-      "header": "Binnenpagina's",
-      "info": "Sectiekoppen hebben een andere grootte op binnenpagina's dan op de homepage",
-      "label": "Tekstgrootte op binnenpagina's"
-    },
-    "sliders": {
-      "header": "Sliders",
-      "label": "Show scroll hint",
-      "info": "Show a small portion of the last item to indicate that the content is scrollable."
-    },
-    "content_toggles": {
-      "invert": "Kleurschema omkeren op geselecteerde schakelaars"
-    },
-    "mobile_text_size": {
-      "label": "Tekstgrootte op mobiel"
-    },
-    "hide_image_on_mobile": {
-      "label": "Afbeelding verbergen op mobiel"
-    },
-    "invert": "Inverteren"
-  },
-  "raw-extra-words": {
-    "limit_inner_border": "Limit inner border width to 1px",
-    "go_to_top": "Naar boven",
-    "rotating-badges": {
-      "name": "Roterende badges",
-      "block": {
-        "name": "Badge",
-        "settings": {
-          "text_info": "Tekst wordt afgekapt op basis van de instelling voor het maximale aantal karakters hieronder.",
-          "max_characters": {
-            "label": "Maximale karakters",
-            "info": "De grootte van de badge wordt bepaald door het aantal gebruikte karakters."
-          },
-          "characters_spacing": "Karakterafstand",
-          "border": {
-            "single": "Enkel",
-            "double": "Dubbel"
-          },
-          "rotation_direction": "Rotatierichting",
-          "text_scale": "Tekstschaal",
-          "badge_scale": "Badgeschaal"
-        }
-      }
-    },
-    "new_schema": {
-      "container_margins_horizontal": "Horizontale marge",
-      "container_margins_vertical": "Verticale marge",
-      "remove_margin_on_mobile": "Marges verwijderen op mobiel",
-      "grid_inner_padding": {
-        "label": "Opvulling aan de binnenkant"
-      },
-      "boxed_layout": {
-        "label": "Gecentreerde opmaak met vaste breedte",
-        "info": "Hiermee beperkt u de breedte van de container tot een maximum van 1360 pixels."
-      },
-      "borders": {
-        "container": "Hoofdcontainer",
-        "sections": "Scheidingslijnen van secties",
-        "header": "Menuopties",
-        "drawers": "Pop-ups/lades",
-        "drawers_info": "Randen in lades uitschakelen",
-        "grid": "Griditems",
-        "primary": "Primaire randen",
-        "primary_info": "Wordt gebruikt in allerlei grids en als scheidingslijnen aan de binnenkant van lades/menu's.",
-        "primary_width_info": "De breedte van de primaire rand mag niet groter zijn dan de breedte van de secundaire rand.",
-        "secondary": "Secundaire randen",
-        "secondary_info": "Wordt gebruikt om secties van elkaar te scheiden en als hoofdranden rond de lades/menu's.",
-        "border_padding": {
-          "horizontal": "Opvulling toevoegen aan horizontale randen",
-          "vertical": "Opvulling toevoegen aan verticale randen",
-          "custom_values": {
-            "option_1": "Nooit",
-            "option_2": "Hoofdcontentgebied",
-            "option_3": "Overal"
-          }
-        }
-      },
-      "border_radius": "Radius voor randen",
-      "border_radius_info": "Radius voor randen is alleen van toepassing op elementen met een achtergrond.",
-      "section_headings": "Opschriften van secties",
-      "page_titles": "Paginatitels",
-      "bottom_padding": "Opvulling aan de onderkant",
-      "top_padding": "Opvulling aan de bovenkant",
-      "text_font": "Lettertype van tekst",
-      "title_font": "Lettertype van titels",
-      "bold_text": "Gewicht van tekst (vetgedrukt)",
-      "bold_title": "Title weight (bold)",
-      "italic_text": "Stijl van tekst (cursief)",
-      "text_transform": "Teksttransformatie (hoofdletters)",
-      "heading_text_size": "Heading size",
-      "heading_text_weight": "Heading weight (bold)",
-      "behaviour": "Gedrag",
-      "design": "Ontwerp",
-      "columns": "Kolommen",
-      "rows": "Rijen",
-      "hide_icons": "Pictogrammen verbergen",
-      "hide_media": "Media verbergen",
-      "media_height_info": "Media worden bijgesneden om de volledige hoogte van de kaart op een desktop te vullen. Op mobiele apparaten nemen de media de opgegeven breedte-/hoogteverhouding aan.",
-      "custom_border_radius": {
-        "name": "Aangepaste radius voor randen",
-        "top_left": "Linksboven",
-        "top_right": "Rechtsboven",
-        "bottom_right": "Rechtsonder",
-        "bottom_left": "Linksonder"
-      },
-      "buttons_size": "Grootte van knoppen",
-      "buttons_border_width": "Grootte van randen van knoppen",
-      "button_hover": {
-        "label": "Aanwijzen van knoppen",
-        "option_1": "Pijl",
-        "option_2": "Accent"
-      },
-      "alignment": "Uitlijning"
-    },
-    "sections": {
-      "headings": {
-        "alignment": {
-          "option_1": "Links",
-          "option_2": "Centraal",
-          "option_3": "Rechts"
-        }
-      },
-      "main-product-page": {
-        "settings": {
-          "gallery": {
-            "header": "Productgalerij",
-            "layout": "Stijl en opmaak",
-            "layout_info": "Wordt op mobiele apparaten standaard ingesteld op een schuifregelaar in 1 kolom",
-            "style_scroll": "Scrollen",
-            "style_slider": "Schuifregelaar",
-            "mobile_width": "Breedte van media op mobiel",
-            "desktop_width": "Breedte van media op desktop",
-            "show_thumbnails": "Miniatuurafbeeldingen weergeven",
-            "border_radius": "Radius voor randen van media",
-            "aspect_ratio": "Breedte-/hoogteverhouding van media"
-          },
-          "reviews": {
-            "header": "Recensies",
-            "info": "Deze instelling is alleen beschikbaar voor de [app voor recensies op Shopify](https://apps.shopify.com/product-reviews).",
-            "label": "App voor recensies",
-            "default_option": "Standaard",
-            "color": "Kleur van beoordelingsbadges"
-          },
-          "functionality": {
-            "header": "Functionaliteit"
-          }
-        }
-      },
-      "product_grid": {
-        "blocks": {
-          "quick_buy": {
-            "settings": {
-              "style": {
-                "label": "Stijl van varianten"
-              },
-              "color_swatches": {
-                "name": "Kleurstalen",
-                "label": "Kleurstalen weergeven",
-                "info": "Dit thema geeft kleurstalen voor kleurvarianten weer. [Meer informatie](https://borders.helpscoutdocs.com/article/756-color-swatches)"
-              },
-              "color_swatches_label": {
-                "label": "Namen van opties voor kleurstalen",
-                "info": "Schrijf meerdere namen van opties (kleine letters, gescheiden door komma's) waarvan u kleurstalen wilt maken."
-              },
-              "variant_default": {
-                "label": "Standaard de eerste beschikbare variant selecteren",
-                "info": "Als deze optie niet is aangevinkt, moet de gebruiker een beschikbare variant selecteren voordat hij een aankoop kan doen."
-              },
-              "unavailable_variants": {
-                "label": "Niet-beschikbare varianten verwerken",
-                "option_1": "Verbergen",
-                "option_2": "Uitschakelen",
-                "option_3": "Weergeven"
-              }
-            }
-          }
-        }
-      },
-      "collections": {
-        "name": "Collectiepagina",
-        "banner": {
-          "name": "Ontwerp van banners voor collectieafbeeldingen",
-          "info": "Instellingen worden alleen van kracht als de collectie een uitgelichte afbeelding heeft.",
-          "settings": {
-            "height": "Hoogte van banners"
-          }
-        },
-        "description": {
-          "name": "Beschrijving van de collectie",
-          "info": "Deze sectie verschijnt alleen als de collectie een beschrijving heeft."
-        },
-        "promo": {
-          "name": "Promokaart",
-          "settings": {
-            "position_in_results": "Positie in resultaten",
-            "position_in_results_info": "Voegt de promotie in vóór de productkaart op deze positie",
-            "show_on_first_page": "Alleen weergeven op de eerste pagina",
-            "hide_on_mobile": "Verbergen op mobiele apparaten"
-          }
-        }
-      },
-      "rich-text": {
-        "separate_by_border": "Afbeelding en tekst scheiden op basis van rand"
-      },
-      "vertical-slider": {
-        "name": "Verticale schuifregelaar",
-        "block": "Dia",
-        "settings": {
-          "blending_modes": {
-            "label": "Overvloeimodus voor tekst",
-            "option_1": "Kleur tegenhouden",
-            "option_2": "Verschil",
-            "option_3": "Uitsluiting",
-            "option_4": "Plus lichter",
-            "option_5": "Normaal"
-          },
-          "aspect_ratio": {
-            "desktop_label": "Breedte-/hoogteverhouding op desktop",
-            "mobile_label": "Breedte-/hoogteverhouding op mobiel",
-            "info": "De maximale hoogte van de dia's is beperkt tot de hoogte van het scherm."
-          },
-          "text": {
-            "title": "Stijl van titels",
-            "title_heading": "Tag voor opschriften met titels",
-            "subtitle": "Stijl van subtitels",
-            "caption": "Stijl van bijschriften",
-            "subtitle_heading": "Tag voor opschriften met subtitels",
-            "text_padding": "Opvulling van tekstcontent"
-          },
-          "animations": {
-            "disable_zoom": "Zoomeffect uitschakelen",
-            "disable_prlx": "Alle effecten uitschakelen",
-            "stack": "Dia's stapelen"
-          },
-          "navigation": "Navigatie met een schuifregelaar weergeven"
-        }
-      },
-      "main-product": {
-        "blocks": {
-          "tags": {
-            "name": "Lijst met pictogrammen/tags"
-          },
-          "size_guide": {
-            "header": "Maattabel",
-            "name": "Namen van opties voor maattabellen",
-            "info": "Schrijf meerdere namen van opties (kleine letters, gescheiden door komma's) op de plaats waar u de maattabel wilt laten verschijnen.",
-            "label": "Maattabellabel"
-          },
-          "add_to_cart": {
-            "preorder": "Knoplabel \"Pre-orderen\" weergeven",
-            "inventory": "Voorraadmeldingen weergeven",
-            "design": "Kleurschema voor knoppen"
-          }
-        },
-        "settings": {
-          "gallery": {
-            "name": "Galerij",
-            "add_borders": "Randen toevoegen aan media",
-            "borders_info": "Randen worden alleen toegevoegd wanneer er geen vormen voor media worden gebruikt.",
-            "parallax": "Parallaxeffect toevoegen aan schuifregelaars voor producten"
-          },
-          "content": {
-            "name": "Content",
-            "hide_inner_borders": "Rand tussen blokken verbergen",
-            "hide_gallery_border": "Rand tussen galerij en content verbergen"
-          }
-        }
-      },
-      "header": {
-        "settings": {
-          "logo": {
-            "name": "Logo",
-            "desktop_image": "Logoafbeelding op desktop",
-            "desktop_image_height": "Maximale hoogte van de logoafbeelding op desktop",
-            "mobile_image": "Logoafbeelding op mobiel",
-            "mobile_image_height": "Maximale hoogte van de logoafbeelding op mobiel",
-            "mobile_image_info": "Als u geen logo voor mobiele apparaten uploadt, wordt in plaats daarvan het logo voor desktops gebruikt."
-          },
-          "layout": {
-            "option_1": "Eén rij",
-            "option_2": "Twee rijen"
-          },
-          "menu_style": {
-            "label": "Stijl van menu's op desktop",
-            "option_1": "Klassiek (tekst)",
-            "option_2": "Minimaal (lade)",
-            "info": "Wanneer de opmaak voor desktops \"Twee rijen\" is of deze op mobiele apparaten wordt gebruikt of als het klassieke menu te breed is, wordt het klassieke menu teruggezet naar de minimale lade."
-          },
-          "content": {
-            "search": "Zoekfunctie weergeven",
-            "account": "Account weergeven",
-            "account_info": "Klantaccounts moeten zijn ingeschakeld in uw [klantinstellingen].(/admin/settings/customer_accounts)",
-            "mobile": "Verborgen op mobiel"
-          },
-          "content_design": {
-            "label": "Knoppen in de koptekst weergeven als",
-            "info": "Op mobiele apparaten worden de knoppen altijd weergegeven als pictogrammen.",
-            "option_1": "Pictogrammen",
-            "option_2": "Labels"
-          },
-          "icons_design": {
-            "label": "Opmaak van knoppen",
-            "option_1": "Compact",
-            "option_2": "Gewoon"
-          },
-          "custom_padding": "Opvulling van de koptekst statisch houden (waarde voor opvulling aan de binnenkant niet volgen)",
-          "menu_design": {
-            "label_menu": "Ontwerp van menu's",
-            "label_submenu": "Ontwerp van submenu's",
-            "submenu_layout": {
-              "label": "Opmaak van klassieke submenu's",
-              "option_1": "Vier kolommen, kleine tekst",
-              "option_2": "Twee kolommen, grote tekst"
-            },
-            "submenu_titles": {
-              "label": "Namen van menu's benadrukken (grotere tekst)",
-              "option_1": "Submenu's op het eerste niveau",
-              "option_2": "Submenu's op het tweede niveau"
-            },
-            "arrow_links": "Pijl weergeven bij aanwijzen van submenulinks"
-          },
-          "promotion_blocks_info": "Koppel dit blok aan een menuoptie om promoties erin weer te geven. [Meer informatie](https://borders.helpscoutdocs.com/article/757-header#promotion-block)."
-        },
-        "promotion": {
-          "header_1": "Promotie 1",
-          "header_2": "Promotie 2",
-          "show": "Promotie weergeven"
-        },
-        "promotion_block": {
-          "image_link": "Afbeeldingslink"
-        }
-      },
-      "footer-bar": {
-        "name": "Copyrightbalk"
-      },
-      "promotion_blocks": {
-        "name": "Promotieblok"
-      },
-      "rich_blocks": {
-        "name": "Blokken met opmaak",
-        "block": "Blok"
-      },
-      "empty-space": {
-        "name": "Lege ruimte",
-        "option": "Hoogte"
-      }
-    },
-    "drawers": {
-      "name": "Groep van lades",
-      "navigation": {
-        "name": "Navigatielade",
-        "info": "Configureer de inhoud van het menu dat op mobiele apparaten verschijnt of indien zo ingesteld.",
-        "settings": {
-          "menu": "Menu",
-          "title": "Menutitel",
-          "title_size": "Grootte van menutitels",
-          "title_weight": "Gewicht van menutitels",
-          "show_social_links": "Social links weergeven"
-        }
-      },
-      "search": {
-        "name": "Zoekfunctielade",
-        "settings": {
-          "menu_title": "Uitgelichte links",
-          "menu_info_1": "Dit menu geeft geen vervolgkeuzemenuopties weer.",
-          "menu_info_2": "Menutitel weergeven"
-        }
-      },
-      "cart": {
-        "name": "Winkelwagenlade",
-        "info_1": "De winkelwagenlade verschijnt alleen voor uw klanten als u in de thema-instellingen het winkelwagentype hebt ingesteld op Lade."
-      }
-    },
-    "settings_schema": {
-      "options": {
-        "default": "Standaard",
-        "extra_small": "Extra klein",
-        "small": "Klein",
-        "regular": "Gewoon",
-        "medium": "Medium",
-        "large": "Groot",
-        "extra_large": "Extra groot",
-        "huge": "Extra extra groot",
-        "extra_huge": "Extra extra extra groot",
-        "above": "Boven",
-        "below": "Onder",
-        "hide": "Verbergen",
-        "list": "Lijst",
-        "three_quarters": "Drie vierde"
-      },
-      "labels": {
-        "overlayg": "Overlaygroep",
-        "newsletter": "Nieuwsbrief",
-        "newsletter_info": "Van klanten die zich aanmelden, wordt het e-mailadres toegevoegd aan de [klantenlijst] \"Accepteert marketing\"(/admin/customers?query=&amp;accepts_marketing=1).",
-        "cookies": "Cookies",
-        "cookies_info": "De pop-over voor cookies is alleen zichtbaar als het verzamelen van klantgegevens is ingesteld op gegevensverzameling na toestemming. [Meer informatie](https://borders.helpscoutdocs.com/article/755-popovers).",
-        "popovers": "Pop-overs",
-        "button": "Knop",
-        "button_url": "Knoplink",
-        "button_text": "Knoplabel",
-        "show_filters_as": "Filters weergeven als",
-        "options": {
-          "option_1": "Zijbalk",
-          "option_2": "Lijst",
-          "option_8": "Eén helft",
-          "option_9": "Twee derde"
-        },
-        "spacing": "Afstand tussen tekst",
-        "email": "E-mail",
-        "collection_navigation": "Navigatie door de collectie",
-        "show_collection_image": "Collectieafbeelding weergeven",
-        "show_collection_image_info": "Als een collectie geen afbeelding heeft, wordt de uitgelichte afbeelding van het eerste product gebruikt",
-        "rotating_images": "Roterende afbeeldingen",
-        "rotating_speed": "Rotatiesnelheid",
-        "comment_size_limit": "Maximale grootte van reacties",
-        "article_meta": "Metavelden voor artikelen",
-        "text": "Tekst",
-        "tabs": "Tabbladen",
-        "tab_1": "Tabblad 1",
-        "tab_2": "Tabblad 2",
-        "tab_3": "Tabblad 3",
-        "section_footer": "Voettekst van secties",
-        "image_text": "Afbeeldingstekst",
-        "image_alignment": "Uitlijning van afbeeldingen",
-        "desktop_layout": "Opmaak voor desktop",
-        "show_tags": "Tags weergeven",
-        "show_date": "Datum weergeven",
-        "show_comments": "Reacties weergeven",
-        "show_author": "Auteur weergeven",
-        "show_excerpt": "Show excerpt",
-        "details": "Details",
-        "number_of_posts": "Aantal posts",
-        "content": "Content",
-        "content_alignment": "Uitlijning van content",
-        "content_width": "Breedte van content",
-        "show_image": "Afbeelding weergeven",
-        "show_products_number": "Aantal producten weergeven",
-        "show_link_to_collections": "Link naar alle collecties weergeven",
-        "centered_content": "Gecentreerde content",
-        "media_aspect_ratio": "Breedte-/hoogteverhouding van media",
-        "media_position_on_desktop": "Positie van media op desktop",
-        "media_position_on_mobile": "Positie van media op mobiel",
-        "media_shape": "Vorm voor media",
-        "media_shape_options": {
-          "option_0": "Geen",
-          "option_1": "Bovenkant afgerond",
-          "option_2": "Rechterkant afgerond",
-          "option_3": "Onderkant afgerond",
-          "option_4": "Linkerkant afgerond",
-          "option_5": "Volledig afgerond"
-        },
-        "image_overlay": "Afbeeldingsoverlay",
-        "media_overlay": "Mediaoverlay",
-        "media_overlay_opacity": "Opaciteit van overlays",
-        "fill_height_with_media": "Volledige hoogte vullen met media",
-        "overlap_media": "Content overlappen op desktop",
-        "media": "Media",
-        "container": "Container",
-        "header": "Koptekst",
-        "grid": "Grid",
-        "hide_image_icon": "Afbeeldingen/pictogrammen verbergen",
-        "buttons": "Knoppen",
-        "breadcrumbs": "Kruimelspoor",
-        "animations": "Animaties",
-        "text_style": "Stijl van tekst",
-        "text_size": "Grootte van tekst",
-        "content_text_size": "Content text size",
-        "settings": "Instellingen",
-        "truncate_testimonial_words": "Testimonial afkappen (woorden)",
-        "image_cropped": "Afbeelding wordt bijgesneden om de hoogte van het hele scherm te vullen.",
-        "hide_section": "Sectie verbergen als er geen dynamische content aanwezig is",
-        "show_cart": "Winkelwagen weergeven",
-        "center_logo_image_on_mobile": "Logoafbeelding centreren op mobiel",
-        "center_logo_image_on_mobile_info": "Werkt alleen bij gecentreerde uitlijning van kopteksten",
-        "custom_image_info": "1200 x 1200 pixels in .jpg aanbevolen."
-      },
-      "typography": {
-        "letter_spacing": {
-          "heading": "Afstand tussen letters"
-        }
-      },
-      "product_grid": {
-        "thumbnail": "Miniatuurafbeelding voor media",
-        "grid": "Ontwerp van productgrids",
-        "quick_buy": "Kaart om snel te kopen",
-        "quick_buy_info": "Voegt een knop voor direct \"Aan winkelwagen toevoegen\" toe. Als het product varianten heeft, wordt er een kaart \"Snel kopen\" weergegeven.",
-        "animations": {
-          "label": "Animatie bij aanwijzen met de muis",
-          "option_1": "Geen",
-          "option_2a": "Inzoomen",
-          "option_2b": "Uitzoomen",
-          "option_3": "Secundaire afbeelding",
-          "option_4": "Herhaling (stijl 1)",
-          "option_5": "Herhaling (stijl 2)"
-        },
-        "locations": {
-          "button": "Positie van de knop om snel te kopen",
-          "badges": "Positie van badges"
-        },
-        "extra_caption": {
-          "label": "Dynamisch bijschrift",
-          "info": "Met dit thema kunt u een extra bijschrift toevoegen met dynamische content. [Meer informatie](https://borders.helpscoutdocs.com/article/758-product-grid).",
-          "position": {
-            "label": "Positie",
-            "option_1": "Boven de titel",
-            "option_2": "Onder de titel"
-          }
-        }
-      },
-      "product_card": {
-        "badges": {
-          "settings": {
-            "discount_badge_option__3": "Bespaard bedrag"
-          }
-        }
-      },
-      "embellishments": {
-        "image_loading": {
-          "label": "Visuals voor het laden van afbeeldingen",
-          "option_2": "Pixeleren",
-          "option_3": "Effen kleur",
-          "option_4": "Geen"
-        },
-        "image_animations": {
-          "label": "Animaties bij aanwijzen met de muis van afbeeldingen",
-          "info": "Is van toepassing op sommige afbeeldingen die links hebben (anders dan productitems)."
-        },
-        "text_links": {
-          "name": "Tekstlinks"
-        },
-        "text_underline": {
-          "label": "Effect bij aanwijzen met de muis",
-          "option_1": "Markeren (accentkleur)",
-          "option_2": "Onderstrepen (tekstkleur)",
-          "option_3": "Cursief"
-        },
-        "link_arrow": {
-          "label": "Pijl weergeven bij aanwijzen",
-          "info": "Voor links in submenu's, lades en een paar andere secties."
-        },
-        "card_hover": {
-          "label": "Effect bij aanwijzen van kaarten",
-          "option_1": "Geen",
-          "option_2": "Accentkleur"
-        },
-        "parallax": {
-          "label": "Effecten bij scrollen",
-          "option_1": "Specifieke secties in beeld brengen met animatie",
-          "option_2": "Subtiele zoom toevoegen aan afbeeldingen",
-          "mobile_info": "Effecten werken om prestatieredenen niet op mobiele apparaten."
-        }
-      },
-      "info_messages": {
-        "fill_height_with_media": "Media worden bijgesneden om de volledige hoogte van de kaart op een desktop te vullen. Op mobiele apparaten worden de media altijd volledig weergegeven."
-      },
-      "borders": {
-        "name": "Randen",
-        "show": "Rand weergeven",
-        "border_color": "Randkleur",
-        "border_width": "Breedte van randen",
-        "border_style": {
-          "label": "Stijl van randen",
-          "option_1": "Doorgetrokken",
-          "option_2": "Streepjes",
-          "option_3": "Gestippeld"
-        },
-        "border_padding": "Opvulling toevoegen aan de rand",
-        "remove": {
-          "hide_borders": "Randen verbergen",
-          "hide_section_title_border": "Randen van opschriften verbergen",
-          "hide_section_bottom_border": "Rand aan de onderkant van secties verbergen",
-          "padding": "Opvulling aan de binnenkant verwijderen",
-          "radius": "Radius voor randen verwijderen",
-          "padding_and_border": "Opvulling aan de binnenkant en radius voor randen verwijderen"
-        }
-      },
-      "colors": {
-        "header_section": "Ontwerp van secties",
-        "header_inner": "Ontwerp van content aan de binnenkant",
-        "header_block": "Ontwerp van blokken",
-        "options": {
-          "body_background": "Achtergrond van hoofdtekst",
-          "foreground": "Voorgrond"
-        }
-      },
-      "layout_labels": {
-        "mobile_layout": "Opmaak voor mobiel",
-        "style": "Stijl",
-        "layout": "Opmaak",
-        "content": "Content",
-        "section_heading": {
-          "label": "Opschrift van secties"
-        },
-        "section_heading_navigation": {
-          "label": "Navigatie-elementen met een schuifregelaar weergeven op desktop",
-          "info": "Op mobiele apparaten wordt navigatie met een schuifregelaar altijd onder de sectie weergegeven"
-        },
-        "none": "Geen"
-      },
-      "icons": {
-        "no_icon": "Geen pictogram",
-        "value": "Aardbol",
-        "earth_globe": "Aardbol",
-        "flag": "Vlag",
-        "helpline": "Helplijn",
-        "like_hand": "Duimpje omhoog",
-        "map_marker": "Kaartmarkering",
-        "security_shield": "Veiligheidsschild",
-        "star": "Ster",
-        "appointment": "Afspraak",
-        "archive_box": "Archiefdoos",
-        "box": "Doos",
-        "checkout_cart": "Winkelwagen om af te rekenen",
-        "currency": "Valuta",
-        "delivery": "Bezorging",
-        "delivery_time": "Bezorgtijd",
-        "giftbox": "Cadeaudoos",
-        "label": "Label",
-        "open_24_hours": "24 uur per dag open",
-        "open_box": "Open doos",
-        "paper_bag": "Papieren tas",
-        "shipping_truck": "Bestelwagen van vervoerder",
-        "store": "Winkel",
-        "time": "Tijd",
-        "time_limit": "Tijdslimiet",
-        "wallet": "Portemonnee",
-        "group": {
-          "commerce": "Handel",
-          "business": "Zakelijk"
-        }
-      },
-      "aspect_ratio": {
-        "label": "Breedte-/hoogteverhouding",
-        "label_minimum": "Minimale breedte-/hoogteverhouding",
-        "landscape": "Liggend (16:9)",
-        "standard": "Standaard (3:2)",
-        "wide": "Breed (2:1)",
-        "ultra_wide": "Ultrabreed (21:9)"
-      },
-      "cart": {
-        "other_settings": "Functionaliteit",
-        "cart_actions": {
-          "label": "Ladeacties voor de winkelwagen",
-          "option_1": "Knop \"Winkelwagen bekijken\" weergeven",
-          "option_2": "Knop \"Checkout\" weergeven",
-          "option_3": "Beide weergeven"
-        },
-        "checkout_buttons_info": "Het script voor knoppen om versneld af te rekenen wordt alleen uitgevoerd bij het voor het eerst laden van de pagina. Ze verdwijnen dus na elke interactie met de winkelwagen.",
-        "recommendations": "Aanbevelingen voor de winkelwagen",
-        "recommendations_info": "Productaanbevelingen worden automatisch samengesteld door Shopify. Als u de lijst wilt verfijnen, voegt u de app om te zoeken en te ontdekken toe. [Meer informatie](https://help.shopify.com/manual/online-store/search-and-discovery/product-recommendations)"
-      },
-      "buttons_forms": {
-        "name": "Knoppen en formulieren",
-        "border_radius": {
-          "label": "Afronding van hoeken",
-          "option_1": "Geen",
-          "option_2": "Licht afgerond",
-          "option_3": "Afgerond",
-          "option_4": "Volledig afgerond"
-        },
-        "text_transform": "Labels in hoofdletters gebruiken voor knoppen"
-      }
-    }
-  },
-  "footer-menu-items": {
-    "open_links_in_new_window": "Link openen in een nieuw venster",
-    "language_country_selector": {
-      "name": "Taal en land selecteren"
-    }
   }
 }

@@ -1,0 +1,147 @@
+.virtual-try-on-section {
+  padding-block-start: 120px;
+  height: calc(minmax(var(--window-height), 1000px));
+}
+.vto-slider{
+  padding: 20px;
+}
+.vto-content-container {
+  background: #e8e8e8;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin-top: 80px;
+  @media screen and (max-width: 768px) {
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr 1fr;
+  }
+}
+.vto-header p {
+  color: var(--secondary-text);
+  text-align: center;
+  font-family: "Work Sans";
+  font-size: 22px;
+  font-style: normal;
+  font-weight: 300;
+  line-height: normal;
+  letter-spacing: -0.22px;
+}
+.vto-header p strong{
+  color: #000;
+}
+.vto-slider-inner {
+  max-height: 80vh;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  overflow-y: scroll;
+  scrollbar-color: var(--brand-color) transparent;
+  border-radius: 8px;
+  padding: 12px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  scroll-behavior: smooth;
+  scroll-snap-type: y mandatory;
+  gap: 20px;
+  @media screen and (max-width: 768px) {
+    height: 400px;
+  }
+}
+.vto-slide {
+  height: 77vh;
+  scroll-snap-align: center;
+  flex-shrink: 0;
+  cursor: pointer;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.vto-slide:hover {
+  transform: scale(1.02);
+  opacity: 0.9;
+}
+
+.vto-slide:active {
+  transform: scale(0.98);
+}
+
+.vto-slide-placeholder,
+.vto-qr-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f0f0f0;
+  color: #999;
+  font-size: 14px;
+  width: 100%;
+  height: 100%;
+  border-radius: 4px;
+}
+.vto-slider-inner::-webkit-scrollbar {
+  width: 8px;
+}
+.vto-slider-inner::-webkit-scrollbar-thumb {
+  background-color: var(--brand-color);
+  border-radius: 4px;
+}
+.vto-slider-inner::-webkit-scrollbar-track {
+  background: rgba(197, 197, 197, 0.32);
+  border-radius: 4px;
+}
+.vto-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.vto-qr-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  position: relative;
+  height: 100%;
+}
+
+.vto-qr-container .vto-qr-image,
+.vto-qr-container .vto-qr-placeholder {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  animation: fade-out 0.2s ease-out forwards;
+}
+
+.vto-qr-container .vto-qr-image {
+  object-fit: cover;
+  object-position: top;
+}
+
+.vto-qr-container .vto-qr-image.active-slide,
+.vto-qr-container .vto-qr-placeholder.active-slide {
+  animation: fade-in 0.2s ease-out forwards;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes fade-out {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .vto-slide{
+    max-height: 400px;
+  }
+}

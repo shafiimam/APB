@@ -8,73 +8,6 @@
  * ------------------------------------------------------------
  */
 {
-  "sections-categories": {
-    "promotions": "Propagace",
-    "products": "Produkty",
-    "content": "Obsah",
-    "brand-trust": "Důvěra ve značku",
-    "media-galleries": "Média a galerie",
-    "storytelling": "Vyprávění příběhů",
-    "custom": "Vlastní",
-    "forms": "Formuláře",
-    "layout": "Rozvržení",
-    "collections": "Kolekce",
-    "presets": {
-      "media_collage": "Koláž médií",
-      "text_cards_collage": "Koláž textových karet",
-      "flex_promotion_cards": "Flex propagační karty",
-      "promotion_slider": "Posuvník propagace",
-      "search_bar": "Vyhledávací lišta",
-      "rich_text_with_image": "Formátovaný text s obrázkem",
-      "fullwidth_text_banner": "Celostránkový textový banner",
-      "heading_text": "Nadpis s textem",
-      "logo_list": "Seznam log",
-      "logo": "Logo",
-      "fullwidth_media_with_text": "Média na celou šířku s textem",
-      "faq": "Časté dotazy",
-      "events_calendar": "Kalendář událostí"
-    }
-  },
-  "sections-visibility": {
-    "label": "Viditelnost sekce",
-    "options": {
-      "always": "Vždy",
-      "mobile": "Pouze na mobilu",
-      "desktop": "Pouze na počítači"
-    }
-  },
-  "flex-cards": {
-    "header": "Flex karty",
-    "settings": {
-      "height": {
-        "desktop": "Výška média na počítači",
-        "auto": "Zachovat výšku média na mobilu",
-        "mobile": "Výška média na mobilu"
-      },
-      "image_visibility": "Nezobrazovat média",
-      "enhance_first_image": "Zvýšit první obrázek",
-      "star-rating": {
-        "name": "Hodnocení hvězdičkami",
-        "color": "Barva hvězdičky"
-      }
-    }
-  },
-  "notes-discounts": {
-    "header": "Poznámky a slevy",
-    "show_discount_code": {
-      "label": "Povolit slevy v košíku",
-      "text": "Text slevy",
-      "placeholder": "Slevový kód",
-      "collapsible": "Umožnit sbalitelná pole poznámek a slev v košíku"
-    }
-  },
-  "back-in-stock-alert": {
-    "header": "Upozornění na opětovné naskladnění",
-    "content": "Majitel obchodu obdrží e-mail, když zákazník vyplní tento formulář. Majitel obchodu musí zákazníka ručně informovat, jakmile bude produkt opět skladem.",
-    "info": "Tento formulář pro upozornění na opětovné naskladnění se zobrazí, když produkt není skladem.",
-    "succcess_message": "Zpráva o úspěchu",
-    "email_message": "Zpráva v e-mailu"
-  },
   "theme_blocks": {
     "group": {
       "name": "Skupina obsahu"
@@ -254,11 +187,10 @@
     "sticky_atc_style_floating": "Floating"
   },
   "performance": {
-    "header": "SEO & Další nastavení",
+    "header": "SEO a výkon",
     "name": "Výkon",
     "label": "Přednačítání odkazů při přejetí myši",
-    "info": "Zvyšuje vnímanou rychlost načítání stránek.",
-    "slider_pagination": "Zobrazit stránkování uvnitř navigačních prvků slideru"
+    "info": "Zvyšuje vnímanou rychlost načítání stránek."
   },
   "recently_viewed": {
     "enable_recently_viewed_products": "Povolit nedávno prohlížené produkty",
@@ -1458,8 +1390,7 @@
       "cart_upsell": {
         "name": "Individuální doporučení produktu",
         "product": "Produkt",
-        "info": "Dynamická doporučení závisí na položkách, které máte v košíku. Tyto se mění a během doby se zdokonalují. [Zjistit více](https://help.shopify.com/en/manual/online-store/storefront-search/search-and-discovery-recommendations)",
-        "product_info": "Tlačítko \"rychlý nákup\" se zobrazí pouze u produktů s jednou variantou."
+        "info": "Dynamická doporučení závisí na položkách, které máte v košíku. Tyto se mění a během doby se zdokonalují. [Zjistit více](https://help.shopify.com/en/themes/development/recommended-products)"
       },
       "gift_wrapping": {
         "name": "Dárkové balení",
@@ -1646,6 +1577,10 @@
             "options__3": "Vždy viditelné",
             "show_on_mobile": "Zobrazit v mobilu"
           }
+        },
+        "borders": {
+          "label": "Průhlednost hranic",
+          "info": "Okraje jsou navrženy jako rozdělení mezi sekcemi a přebírají barvu textu."
         }
       },
       "sections": {
@@ -1667,7 +1602,8 @@
                   "label": "Zobrazit obrázky kolekcí",
                   "info": "Týká se pouze nadřazených položek v kolekci."
                 }
-              }
+              },
+              "info_2": "Toto menu podporuje pouze jednu úroveň podmenu."
             },
             "promotional_block": {
               "name": "Akční blok",
@@ -1712,6 +1648,10 @@
               "name": "Menu",
               "label": "Menu"
             }
+          },
+          "custom-icon": {
+            "label": "Vlastní ikona",
+            "info": "Vyžaduje se 128 x 128 px .png"
           }
         },
         "main-product": {
@@ -1754,7 +1694,261 @@
             "countdown_timezone": "Časové pásmo",
             "size": "Výška banneru"
           }
+        },
+        "testimonials": {
+          "custom_avatar": {
+            "label": "Zobrazit avatar autora",
+            "info": "Je zapotřebí 140 x 140 .png"
+          },
+          "mobile_layout": {
+            "header": "Rozvržení pro mobilní telefon",
+            "label": "Na mobilních zařízeních proměnit na vodorovný posuvník"
+          }
+        },
+        "collection-slider": {
+          "name": "Vybraný posuvník kolekce"
+        },
+        "rich-text": {
+          "overlay": "Zobrazit překryv obrázku",
+          "image_position": "Pozice obrázku"
+        },
+        "heading": {
+          "settings": {
+            "text_size": {
+              "label": "Velikost nadpisu",
+              "options__1": {
+                "label": "Normální"
+              },
+              "options__2": {
+                "label": "Velké"
+              },
+              "options__3": {
+                "label": "Malé"
+              }
+            },
+            "line": {
+              "name": "Vodorovná čára"
+            }
+          }
+        },
+        "image-with-text": {
+          "settings": {
+            "image_height": {
+              "label": "Výška obrázku",
+              "options__1": "Polovina",
+              "options__2": "Plná výška"
+            },
+            "overlay": {
+              "label": "Překryv obrázku"
+            }
+          }
+        },
+        "apps": {
+          "settings": {
+            "padding": "Žádné vycpání"
+          }
+        },
+        "video-background": {
+          "settings": {
+            "overlay": "Překryv videa"
+          }
+        },
+        "popup": {
+          "settings": {
+            "image": {
+              "header": "Obrázek",
+              "label": "Obrázek",
+              "info": "Doporučené rozlišení 960 x 1200px .jpg ",
+              "link": "Odkaz na obrázek",
+              "show_on_mobile": "Zobrazit obrázek na mobilu"
+            }
+          }
+        },
+        "promotions": {
+          "names": {
+            "home": "Propagační banner na domovské stránce",
+            "product": "Propagační banner na stránce produktu",
+            "cart": "Propagační banner na stránce košíku"
+          },
+          "settings": {
+            "show": "Zobrazit banner",
+            "link": "Odkaz",
+            "link_info": "Pokud se jedná o produkt nebo kolekci, odkaz se promění v chytrý objekt.",
+            "background": "Barva pozadí",
+            "text": "Barva textu",
+            "product_info": "Na tomto tématu se může zobrazovat jedinečný obsah pro stránky jednotlivých produktů. [Další informace](https://shopify-support.krownthemes.com/article/864-split-product-page#Setup-unique-promotions-for-product-pages-Sk1AS"
+          }
+        },
+        "main-collection-page": {
+          "name": "Stránka kolekce",
+          "settings": {
+            "banner": {
+              "name": "Banner kolekce",
+              "show": "Zobrazit banner kolekce"
+            },
+            "product_grid": {
+              "name": "Mřížka produktu",
+              "products_per_row": "Řady produktů"
+            },
+            "pagination_style": {
+              "label": "Styl stránkování",
+              "options__1": "Minimální",
+              "options__2": "Klasický"
+            },
+            "desktop_layout": {
+              "label": "Rozvržení pro počítač",
+              "options__1": "Rozdělení obrazovky",
+              "options__2": "Plná šířka",
+              "info": "Na mobilních zařízeních bude rozložení vždy na celou šířku"
+            },
+            "mobile_layout": {
+              "overlay_background": "Pozadí překryvného obrázku",
+              "overlay_text": "Text překryvného obrázku",
+              "info": "Volitelné nastavení barev, když se obrázky kolekce zobrazují za textem"
+            }
+          }
+        },
+        "main-collection-navigation": {
+          "name": "Navigace kolekce",
+          "settings": {
+            "style": {
+              "label": "Rozvržení",
+              "options__1": "Rozdělení obrazovky",
+              "options__2": "Plná šířka",
+              "info": "Sousední kolekce se zobrazí, pouze pokud existují"
+            },
+            "show_image": {
+              "label": "Zobrazit obrázek kolekce",
+              "info": "Pokud kolekce nemá obrázek, použije se doporučený obrázek prvního produktu"
+            }
+          }
+        },
+        "main-page": {
+          "name": "Hlavní stránka"
+        },
+        "main-404": {
+          "name": "Hlavní 404"
+        },
+        "main-contact-page": {
+          "name": "Kontaktní stránka"
+        },
+        "main-blog-page": {
+          "name": "Stránka blogu"
+        },
+        "main-article-page": {
+          "settings": {
+            "layout": {
+              "label": "Rozvržení",
+              "options__1": "Obrázek za textem",
+              "options__2": "Nezobrazovat obrázek",
+              "options__3": "Obrázek bez textu",
+              "groups__1": "Název na levé straně",
+              "groups__2": "Název na pravé straně",
+              "info": "Na mobilních zařízeních bude obrázek v celé šířce řádku, ale nastavení textu zůstane zachováno."
+            },
+            "information": {
+              "header": "Informace o článku"
+            }
+          }
+        },
+        "gift-card": {
+          "name": "Dárková karta",
+          "logo_width": "Šířka obrázku loga"
+        },
+        "map": {
+          "name": "Mapa",
+          "settings": {
+            "address_label": "Adresa a hodiny",
+            "map": {
+              "enable": "Povolit mapu",
+              "address": "Adresa mapy",
+              "api": {
+                "label": "Klíč Google Maps API",
+                "info": "Chcete-li si zobrazit mapu, budete si muset zaregistrovat [klíč API Map Google](http://shopify-support.krownthemes.com/article/385-generate-an-api-key-for-google-maps)."
+              },
+              "image": {
+                "label": "Obrázek",
+                "info": "Zobrazí se, pokud mapu nelze načíst."
+              },
+              "style": {
+                "label": "Styl mapy",
+                "options__1": "Světlo",
+                "options__2": "Tmavý"
+              },
+              "marker": {
+                "label": "Vlastní špendlík na mapě",
+                "info": "240 x 240px transparentní .png"
+              }
+            }
+          }
+        },
+        "split-screen-slider": {
+          "name": "Prezentace",
+          "settings": {
+            "colors": {
+              "background": {
+                "label": "Individuální barva pozací",
+                "info": "Pouze pro rozvržení rozdělené obrazovky"
+              },
+              "text": "Barva individuálního textu",
+              "overlay": {
+                "label": "Překryv obrázku",
+                "info": "Pouze pro rozložení na celou šířku"
+              }
+            },
+            "desktop_layout": {
+              "header": "Rozvržení pro počítač",
+              "label": "Umístění textu (rozvržení rozdělené obrazovky)",
+              "options__1": "Vlevo",
+              "options__2": "Vpravo"
+            },
+            "mobile_layout": {
+              "header": "Rozvržení pro mobilní telefon",
+              "info": "Na mobilních zařízeních se vertikální posuvník změní na vodorovný posuvník.",
+              "height": {
+                "label": "Slider height",
+                "options__1": "Úplný",
+                "options__2": "Velké",
+                "options__3": "Malé"
+              }
+            },
+            "typography": {
+              "header": "Typografie",
+              "headings_size": "Velikost nadpisů"
+            }
+          },
+          "blocks": {
+            "slide": {
+              "name": "Snímek",
+              "settings": {
+                "tagline": "Popis",
+                "video": {
+                  "label": "URL videa (soubor .mp4)",
+                  "info": "Přidejte také záložní obrázek, který se ukáže, pokud video nepůjde přehrát."
+                },
+                "image": {
+                  "label": "Obrázek",
+                  "info": "Nejlepší je přidat čtvercový obrázek pro rozložení rozdělené obrazovky a obrázek na šířku pro rozložení na celo šířku."
+                },
+                "mobile_image": {
+                  "label": "Obrázek na mobilním zařízení",
+                  "info": "Alternativní obrázek, který se zobrazí na mobilních zařízeních"
+                }
+              }
+            }
+          }
+        },
+        "blog-posts": {
+          "settings": {
+            "mobile_layout": "Změní se na horizontální posuvník",
+            "slider_colors": "Na mobilních zařízeních bude text přes obrázek. V tomto případě si můžete vybrat vlastní barvy pro lepší viditelnost."
+          }
         }
+      },
+      "product-header-extra": {
+        "name": "Poloha na mobilních zařízeních",
+        "label": "Nad galerií produktů",
+        "info": "Na mobilních zařízeních můžete zvolit zobrazení záhlaví produktu nad galerií produktů."
       }
     },
     "main-cart-footer": {
@@ -1766,7 +1960,7 @@
       }
     },
     "main-cart-items": {
-      "name": "Položky košíku"
+      "name": "Položky nákupního košíku"
     },
     "main-list-collections": {
       "name": "Stránka seznamu kolekcí",
@@ -1830,8 +2024,7 @@
           "options__6": {
             "label": "Počet produktů, od nejnižšího"
           }
-        },
-        "items_per_row": "Počet položek na řádek"
+        }
       }
     },
     "sidebar": {
@@ -2020,7 +2213,7 @@
       }
     },
     "image-with-text": {
-      "name": "Obrázek s textem",
+      "name": "Obrázky s textem",
       "blocks": {
         "image": {
           "name": "Obrázek s textem",
@@ -2237,9 +2430,7 @@
       }
     },
     "image": {
-      "name": "Obrázek",
-      "mobile_image": "Obrázek pro mobily (volitelné)",
-      "fullwidth": "Plná šířka"
+      "name": "Obrázek"
     },
     "apps": {
       "name": "Aplikace",
@@ -2566,7 +2757,7 @@
       }
     },
     "main-article": {
-      "name": "Příspěvek na blogu",
+      "name": "Stránka článku",
       "blocks": {
         "featured_image": {
           "name": "Zvýrazněný obrázek",
@@ -2607,6 +2798,9 @@
         },
         "blog_navigation": {
           "name": "Odkazy na sousední příspěvky"
+        },
+        "tags": {
+          "label": "Štítky článku"
         }
       }
     },
@@ -2739,7 +2933,7 @@
         },
         "header__1": {
           "content": "Doporučení produktu",
-          "info": "Dynamické doporučování využívá pořadí produktů a údaje o nich pro průběžné změny. [Zjistit více](https://help.shopify.com/en/manual/online-store/storefront-search/search-and-discovery-recommendations)"
+          "info": "Dynamické doporučování využívá pořadí produktů a údaje o nich pro průběžné změny. [Zjistit více](https://help.shopify.com/en/themes/development/recommended-products)"
         }
       }
     },
@@ -3049,6 +3243,9 @@
           }
         }
       }
+    },
+    "cookies": {
+      "cookies_info": "The cookies popover will only be visible if it customer data is set to be collected after consent. [Learn more](https://shopify-support.krownthemes.com/article/790-cookies-popup)."
     }
   },
   "color-schemes": {
@@ -3058,677 +3255,5 @@
     "default_info": "Used to set colors for account pages, 404 pages, and other pages or sections without color scheme settings.",
     "drawers": "Modals/drawers",
     "other": "Other colors"
-  },
-  "1-2-0": {
-    "section_titles": {
-      "header": "Vnitřní stránky",
-      "info": "Nadpisy sekcí mají na vnitřních stránkách jinou velikost než na úvodní stránce",
-      "label": "Velikost textu na vnitřních stránkách"
-    },
-    "sliders": {
-      "header": "Sliders",
-      "label": "Show scroll hint",
-      "info": "Show a small portion of the last item to indicate that the content is scrollable."
-    },
-    "content_toggles": {
-      "invert": "Invertovat barevné schéma u vybraných přepínačů"
-    },
-    "mobile_text_size": {
-      "label": "Velikost textu na mobilu"
-    },
-    "hide_image_on_mobile": {
-      "label": "Skrýt obrázek na mobilu"
-    },
-    "invert": "Invertovat"
-  },
-  "raw-extra-words": {
-    "limit_inner_border": "Limit inner border width to 1px",
-    "go_to_top": "Přejít nahoru",
-    "rotating-badges": {
-      "name": "Rotující odznaky",
-      "block": {
-        "name": "Odznak",
-        "settings": {
-          "text_info": "Text bude zkrácen na základě nastavení maximálního počtu znaků níže.",
-          "max_characters": {
-            "label": "Maximální počet znaků",
-            "info": "Velikost odznaku je určena počtem použitých znaků."
-          },
-          "characters_spacing": "Rozestup znaků",
-          "border": {
-            "single": "Jednoduchá",
-            "double": "Dvojitá"
-          },
-          "rotation_direction": "Směr rotace",
-          "text_scale": "Měřítko textu",
-          "badge_scale": "Měřítko odznaku"
-        }
-      }
-    },
-    "new_schema": {
-      "container_margins_horizontal": "Vodorovný okraj",
-      "container_margins_vertical": "Svislý okraj",
-      "remove_margin_on_mobile": "Odstranění okrajů na mobilních zařízeních",
-      "grid_inner_padding": {
-        "label": "Vnitřní odsazení"
-      },
-      "boxed_layout": {
-        "label": "Vystředěné rozvržení s pevnou šířkou",
-        "info": "Omezí šířku kontejneru na maximálně 1360 pixelů."
-      },
-      "borders": {
-        "container": "Hlavní kontejner",
-        "sections": "Oddělovače sekcí",
-        "header": "Položky nabídky",
-        "drawers": "Módy/zásuvky",
-        "drawers_info": "Zakázat okraje v zásuvkách",
-        "grid": "Položky mřížky",
-        "primary": "Primární ohraničení",
-        "primary_info": "Používá se uvnitř všech druhů mřížek a jako vnitřní přepážky uvnitř zásuvek / nabídek.",
-        "primary_width_info": "Šířka primárního ohraničení nesmí překročit šířku sekundárního ohraničení.",
-        "secondary": "Sekundární ohraničení",
-        "secondary_info": "Používá se k oddělení sekcí od sebe a jako hlavní ohraničení kolem zásuvek / nabídek.",
-        "border_padding": {
-          "horizontal": "Přidat odsazení k vodorovným ohraničením",
-          "vertical": "Přidat odsazení ke svislým ohraničením",
-          "custom_values": {
-            "option_1": "Nikdy",
-            "option_2": "Hlavní oblast obsahu",
-            "option_3": "Všude"
-          }
-        }
-      },
-      "border_radius": "Poloměr ohraničení",
-      "border_radius_info": "Poloměr ohraničení se vztahuje pouze na prvky s pozadím.",
-      "section_headings": "Nadpisy sekcí",
-      "page_titles": "Názvy stránek",
-      "bottom_padding": "Spodní odsazení",
-      "top_padding": "Horní odsazení",
-      "text_font": "Písmo textu",
-      "title_font": "Písmo nadpisu",
-      "bold_text": "Tloušťka textu (tučné)",
-      "bold_title": "Title weight (bold)",
-      "italic_text": "Styl textu (kurzíva)",
-      "text_transform": "Transformace textu (velká písmena)",
-      "heading_text_size": "Heading size",
-      "heading_text_weight": "Heading weight (bold)",
-      "behaviour": "Chování",
-      "design": "Design",
-      "columns": "Sloupce",
-      "rows": "Řádky",
-      "hide_icons": "Skrýt ikony",
-      "hide_media": "Skrýt média",
-      "media_height_info": "Na počítači se média oříznou tak, aby vyplnila celou výšku karty. Na mobilu budou mít média daný poměr stran.",
-      "custom_border_radius": {
-        "name": "Vlastní poloměr ohraničení",
-        "top_left": "Vlevo nahoře",
-        "top_right": "Vpravo nahoře",
-        "bottom_right": "Vpravo dole",
-        "bottom_left": "Vlevo dole"
-      },
-      "buttons_size": "Velikost tlačítka",
-      "buttons_border_width": "Velikost ohraničení tlačítek",
-      "button_hover": {
-        "label": "Najetí myší na tlačítko",
-        "option_1": "Šipka",
-        "option_2": "Zvýraznění"
-      },
-      "alignment": "Zarovnání"
-    },
-    "sections": {
-      "headings": {
-        "alignment": {
-          "option_1": "Vlevo",
-          "option_2": "Střed",
-          "option_3": "Vpravo"
-        }
-      },
-      "main-product-page": {
-        "settings": {
-          "gallery": {
-            "header": "Galerie produktů",
-            "layout": "Styl a rozvržení",
-            "layout_info": "Výchozí nastavení je 1 sloupcový posuvník na mobilních zařízeních",
-            "style_scroll": "Posunout",
-            "style_slider": "Posuvník",
-            "mobile_width": "Šířka médií na mobilních zařízeních",
-            "desktop_width": "Šířka médií na počítačích",
-            "show_thumbnails": "Zobrazit miniatury",
-            "border_radius": "Poloměr ohraničení médií",
-            "aspect_ratio": "Poměr stran médií"
-          },
-          "reviews": {
-            "header": "Recenze",
-            "info": "Toto nastavení je k dispozici pouze pro [aplikaci Recenze Shopify](https://apps.shopify.com/product-reviews).",
-            "label": "Aplikace Recenze",
-            "default_option": "Výchozí",
-            "color": "Barva odznaku hodnocení"
-          },
-          "functionality": {
-            "header": "Funkčnost"
-          }
-        }
-      },
-      "product_grid": {
-        "blocks": {
-          "quick_buy": {
-            "settings": {
-              "style": {
-                "label": "Styl variant"
-              },
-              "color_swatches": {
-                "name": "Vzorky barev",
-                "label": "Zobrazit vzorky barev",
-                "info": "Tento motiv zobrazuje vzorky barev pro barevné varianty. [Další informace](https://borders.helpscoutdocs.com/article/756-color-swatches)"
-              },
-              "color_swatches_label": {
-                "label": "Názvy možností vzorků barev",
-                "info": "Napište více názvů možností (malými písmeny, oddělené čárkami), které se mají stát vzorky barev."
-              },
-              "variant_default": {
-                "label": "Ve výchozím nastavení vyberte první dostupnou variantu",
-                "info": "Pokud není zaškrtnuto, uživatel si bude muset před nákupem vybrat dostupnou variantu."
-              },
-              "unavailable_variants": {
-                "label": "Vyřešit nedostupné varianty",
-                "option_1": "Skrýt",
-                "option_2": "Vypnout",
-                "option_3": "Zobrazit"
-              }
-            }
-          }
-        }
-      },
-      "collections": {
-        "name": "Stránka kolekce",
-        "banner": {
-          "name": "Design obrázkového banneru kolekce",
-          "info": "Nastavení se projeví pouze v případě, že kolekce obsahuje hlavní obrázek.",
-          "settings": {
-            "height": "Výška banneru"
-          }
-        },
-        "description": {
-          "name": "Popis kolekce",
-          "info": "Tato sekce se zobrazí pouze v případě, že kolekce obsahuje popis."
-        },
-        "promo": {
-          "name": "Promo karta",
-          "settings": {
-            "position_in_results": "Pozice ve výsledcích",
-            "position_in_results_info": "Vloží akci před kartou produktu na tuto pozici",
-            "show_on_first_page": "Zobrazit pouze na první stránce",
-            "hide_on_mobile": "Skrýt na mobilních zařízeních"
-          }
-        }
-      },
-      "rich-text": {
-        "separate_by_border": "Oddělit obrázek a text ohraničením"
-      },
-      "vertical-slider": {
-        "name": "Svislý posuvník",
-        "block": "Posunout",
-        "settings": {
-          "blending_modes": {
-            "label": "Režim prolnutí textu",
-            "option_1": "Prolnutí barev",
-            "option_2": "Rozdíl",
-            "option_3": "Vyloučení",
-            "option_4": "Plus světlejší",
-            "option_5": "Normální"
-          },
-          "aspect_ratio": {
-            "desktop_label": "Poměr stran na počítači",
-            "mobile_label": "Poměr stran na mobilu",
-            "info": "Maximální výška snímků je omezena výškou obrazovky."
-          },
-          "text": {
-            "title": "Styl nadpisu",
-            "title_heading": "Značka nadpisu",
-            "subtitle": "Styl podnadpisu",
-            "caption": "Styl titulku",
-            "subtitle_heading": "Značka podnadpisu",
-            "text_padding": "Odsazení textového obsahu"
-          },
-          "animations": {
-            "disable_zoom": "Zakázat efekt přiblížení",
-            "disable_prlx": "Zakázat všechny efekty",
-            "stack": "Skládat snímky"
-          },
-          "navigation": "Zobrazit navigaci posuvníku"
-        }
-      },
-      "main-product": {
-        "blocks": {
-          "tags": {
-            "name": "Seznam ikon/značek"
-          },
-          "size_guide": {
-            "header": "Průvodce velikostmi",
-            "name": "Názvy možností průvodce velikostmi",
-            "info": "Napište více názvů možností (malými písmeny, oddělených čárkami) míst, kde se má průvodce velikostmi zobrazit.",
-            "label": "Štítek průvodce velikostmi"
-          },
-          "add_to_cart": {
-            "preorder": "Zobrazit štítek tlačítka \"předobjednat\"",
-            "inventory": "Zobrazení oznámení o inventáři",
-            "design": "Barevné schéma tlačítek"
-          }
-        },
-        "settings": {
-          "gallery": {
-            "name": "Galerie",
-            "add_borders": "Přidat ohraničení k médiím",
-            "borders_info": "Ohraničení budou přidána pouze v případě, že nejsou použity tvary médií.",
-            "parallax": "Přidat paralaxní efekt do posuvníků produktů"
-          },
-          "content": {
-            "name": "Obsah",
-            "hide_inner_borders": "Skrýt ohraničení mezi bloky",
-            "hide_gallery_border": "Skrýt ohraničení mezi galerií a obsahem"
-          }
-        }
-      },
-      "header": {
-        "settings": {
-          "logo": {
-            "name": "Logo",
-            "desktop_image": "Obrázek loga na počítači",
-            "desktop_image_height": "Maximální výška obrázku loga na počítači",
-            "mobile_image": "Obrázek loga na mobilu",
-            "mobile_image_height": "Maximální výška obrázku loga na mobilu",
-            "mobile_image_info": "Pokud nenahrajete logo pro mobilní zařízení, použije se místo něj logo pro počítače."
-          },
-          "layout": {
-            "option_1": "Jeden řádek",
-            "option_2": "Dva řádky"
-          },
-          "menu_style": {
-            "label": "Styl nabídky na počítači",
-            "option_1": "Klasický (text)",
-            "option_2": "Minimální (zásuvka)",
-            "info": "Pokud je rozložení na počítači \"dva řádky\" nebo na mobilních zařízeních nebo pokud je klasická nabídka příliš široká, klasická nabídka se vrátí k minimální zásuvce."
-          },
-          "content": {
-            "search": "Zobrazit hledání",
-            "account": "Zobrazit účet",
-            "account_info": "Zákaznické účty musí být povoleny v [nastavení zákazníka.](/admin/settings/customer_accounts)",
-            "mobile": "Skryto na mobilu"
-          },
-          "content_design": {
-            "label": "Tlačítka v záhlaví se zobrazují jako",
-            "info": "Na mobilních zařízeních se tlačítka vždy zobrazí jako ikony.",
-            "option_1": "Ikony",
-            "option_2": "Štítky"
-          },
-          "icons_design": {
-            "label": "Rozložení tlačítek",
-            "option_1": "Kompaktní",
-            "option_2": "Běžné"
-          },
-          "custom_padding": "Zachovat statické odsazení záhlaví (neřídit se hodnotou vnitřního odsazení)",
-          "menu_design": {
-            "label_menu": "Design nabídky",
-            "label_submenu": "Design podnabídky",
-            "submenu_layout": {
-              "label": "Klasické rozložení podnabídky",
-              "option_1": "Čtyři sloupce, malý text",
-              "option_2": "Dva sloupce, velký text"
-            },
-            "submenu_titles": {
-              "label": "Zvýraznit název nabídky (větší text)",
-              "option_1": "Podnabídky první úrovně",
-              "option_2": "Podnabídky druhé úrovně"
-            },
-            "arrow_links": "Zobrazit šipku při najetí myší na odkazy na podnabídku"
-          },
-          "promotion_blocks_info": "Připojte tento blok k položce nabídky pro zobrazení propagací uvnitř. [Další informace](https://borders.helpscoutdocs.com/article/757-header#promotion-block)."
-        },
-        "promotion": {
-          "header_1": "Propagace 1",
-          "header_2": "Propagace 2",
-          "show": "Zobrazit propagaci"
-        },
-        "promotion_block": {
-          "image_link": "Odkaz na obrázek"
-        }
-      },
-      "footer-bar": {
-        "name": "Lišta autorských práv"
-      },
-      "promotion_blocks": {
-        "name": "Blok propagací"
-      },
-      "rich_blocks": {
-        "name": "Bohaté bloky",
-        "block": "Blok"
-      },
-      "empty-space": {
-        "name": "Prázdné místo",
-        "option": "Výška"
-      }
-    },
-    "drawers": {
-      "name": "Skupina zásuvek",
-      "navigation": {
-        "name": "Navigační zásuvka",
-        "info": "Nakonfigurujte obsah nabídky, která se zobrazí na mobilních zařízeních nebo při odpovídajícím nastavení.",
-        "settings": {
-          "menu": "Nabídka",
-          "title": "Název nabídky",
-          "title_size": "Velikost názvu nabídky",
-          "title_weight": "Hmotnost názvu nabídky",
-          "show_social_links": "Zobrazit odkazy na sociální sítě"
-        }
-      },
-      "search": {
-        "name": "Zásuvka vyhledávání",
-        "settings": {
-          "menu_title": "Doporučené odkazy",
-          "menu_info_1": "V této nabídce se nezobrazí položky rozevíracího seznamu.",
-          "menu_info_2": "Zobrazit název nabídky"
-        }
-      },
-      "cart": {
-        "name": "Zásuvka košíku",
-        "info_1": "Zásuvka košíku se vašim zákazníkům zobrazí pouze v případě, že jste v nastavení motivu nastavili typ košíku na Zásuvka."
-      }
-    },
-    "settings_schema": {
-      "options": {
-        "default": "Výchozí",
-        "extra_small": "Extra malé",
-        "small": "Malé",
-        "regular": "Běžné",
-        "medium": "Střední",
-        "large": "Velké",
-        "extra_large": "Extra velké",
-        "huge": "Obrovské",
-        "extra_huge": "Extra obrovské",
-        "above": "Nad",
-        "below": "Pod",
-        "hide": "Skrýt",
-        "list": "Seznam",
-        "three_quarters": "Tři čtvrtiny"
-      },
-      "labels": {
-        "overlayg": "Skupina překrytí",
-        "newsletter": "Newsletter",
-        "newsletter_info": "Když se zákazníci přihlásí k odběru, jejich e-mailová adresa se přidá do seznamu \"akceptuje marketing\" [seznam zákazníků](/admin/customers?query=&amp;accepts_marketing=1).",
-        "cookies": "Cookies",
-        "cookies_info": "Vyskakovací okno souborů cookie bude viditelné pouze v případě, že je nastaveno shromažďování údajů o zákaznících po souhlasu. [Další informace](https://borders.helpscoutdocs.com/article/755-popovers).",
-        "popovers": "Vyskakovací okna",
-        "button": "Tlačítko",
-        "button_url": "Odkaz na tlačítko",
-        "button_text": "Štítek tlačítka",
-        "show_filters_as": "Zobrazit filtry jako",
-        "options": {
-          "option_1": "Postranní lišta",
-          "option_2": "Seznam",
-          "option_8": "Jedna polovina",
-          "option_9": "Dvě třetiny"
-        },
-        "spacing": "Mezery mezi textem",
-        "email": "E-mail",
-        "collection_navigation": "Navigace v kolekci",
-        "show_collection_image": "Zobrazit obrázek kolekce",
-        "show_collection_image_info": "Pokud kolekce neobsahuje obrázek, použije se hlavní obrázek prvního produktu",
-        "rotating_images": "Otáčení obrázků",
-        "rotating_speed": "Rychlost otáčení",
-        "comment_size_limit": "Omezení velikosti komentáře",
-        "article_meta": "Meta článku",
-        "text": "Text",
-        "tabs": "Záložky",
-        "tab_1": "Záložka 1",
-        "tab_2": "Záložka 2",
-        "tab_3": "Záložka 3",
-        "section_footer": "Zápatí sekce",
-        "image_text": "Text obrázku",
-        "image_alignment": "Zarovnání obrázku",
-        "desktop_layout": "Rozložení na počítači",
-        "show_tags": "Zobrazit značky",
-        "show_date": "Zobrazit datum",
-        "show_comments": "Zobrazit komentáře",
-        "show_author": "Zobrazit autora",
-        "show_excerpt": "Show excerpt",
-        "details": "Podrobnosti",
-        "number_of_posts": "Počet příspěvků",
-        "content": "Obsah",
-        "content_alignment": "Zarovnání obsahu",
-        "content_width": "Šířka obsahu",
-        "show_image": "Zobrazit obrázek",
-        "show_products_number": "Zobrazit počet produktů",
-        "show_link_to_collections": "Zobrazit odkaz na všechny kolekce",
-        "centered_content": "Vystředěný obsah",
-        "media_aspect_ratio": "Poměr stran médií",
-        "media_position_on_desktop": "Pozice média na počítači",
-        "media_position_on_mobile": "Pozice média na mobilu",
-        "media_shape": "Tvar média",
-        "media_shape_options": {
-          "option_0": "Žádný",
-          "option_1": "Nahoře zaoblené",
-          "option_2": "Vpravo zaoblené",
-          "option_3": "Dole zaoblené",
-          "option_4": "Vlevo zaoblené",
-          "option_5": "Plně zaoblené"
-        },
-        "image_overlay": "Překryvný obrázek",
-        "media_overlay": "Překrytí médii",
-        "media_overlay_opacity": "Neprůhlednost překrytí",
-        "fill_height_with_media": "Vyplnit celou výšku médiem",
-        "overlap_media": "Překrýt obsah na počítači",
-        "media": "Média",
-        "container": "Kontejner",
-        "header": "Záhlaví",
-        "grid": "Mřížka",
-        "hide_image_icon": "Skrýt obrázky/ikony",
-        "buttons": "Tlačítka",
-        "breadcrumbs": "Drobečková navigace",
-        "animations": "Animace",
-        "text_style": "Styl textu",
-        "text_size": "Velikost textu",
-        "content_text_size": "Content text size",
-        "settings": "Nastavení",
-        "truncate_testimonial_words": "Zkrátit referenci (slova)",
-        "image_cropped": "Obrázek bude oříznut tak, aby vyplnil celou výšku obrazovky.",
-        "hide_section": "Skrýt sekci, pokud není přítomen dynamický obsah",
-        "show_cart": "Zobrazit košík",
-        "center_logo_image_on_mobile": "Vystředit obrázek loga na mobilu",
-        "center_logo_image_on_mobile_info": "Funguje pouze se zarovnáním záhlaví na střed",
-        "custom_image_info": "Doporučuje se .jpg 1200 × 1200 px."
-      },
-      "typography": {
-        "letter_spacing": {
-          "heading": "Mezery mezi písmeny"
-        }
-      },
-      "product_grid": {
-        "thumbnail": "Miniatura média",
-        "grid": "Design produktových mřížek",
-        "quick_buy": "Karta pro rychlý nákup",
-        "quick_buy_info": "Přidá okamžité tlačítko \"přidat do košíku\". Pokud má produkt varianty, zobrazí se karta \"rychlý nákup\".",
-        "animations": {
-          "label": "Animaci při najetí myší",
-          "option_1": "Žádná",
-          "option_2a": "Přiblížit",
-          "option_2b": "Oddálit",
-          "option_3": "Sekundární obrázek",
-          "option_4": "Opakování (styl 1)",
-          "option_5": "Opakování (styl 2)"
-        },
-        "locations": {
-          "button": "Pozice tlačítka rychlého nákupu",
-          "badges": "Pozice odznaků"
-        },
-        "extra_caption": {
-          "label": "Dynamický titulek",
-          "info": "Tento motiv umožňuje přidat dodatečný titulek s dynamickým obsahem. [Další informace](https://borders.helpscoutdocs.com/article/758-product-grid).",
-          "position": {
-            "label": "Pozice",
-            "option_1": "Nad nadpisem",
-            "option_2": "Pod nadpisem"
-          }
-        }
-      },
-      "product_card": {
-        "badges": {
-          "settings": {
-            "discount_badge_option__3": "Ušetřená částka"
-          }
-        }
-      },
-      "embellishments": {
-        "image_loading": {
-          "label": "Vizuály načítání obrázků",
-          "option_2": "Pixelovat",
-          "option_3": "Plná barva",
-          "option_4": "Žádné"
-        },
-        "image_animations": {
-          "label": "Animace při najetí myší na obrázek",
-          "info": "Platí pro některé obrázky, které obsahují odkazy (jiné než položky produktu)."
-        },
-        "text_links": {
-          "name": "Textové odkazy"
-        },
-        "text_underline": {
-          "label": "Efekt najetí myší",
-          "option_1": "Zvýraznění (barva zvýraznění)",
-          "option_2": "Podtržení (barva textu)",
-          "option_3": "Kurzíva"
-        },
-        "link_arrow": {
-          "label": "Zobrazit šipku při najetí myší",
-          "info": "Pro odkazy v podnabídkách, zásuvkách a několika dalších sekcích."
-        },
-        "card_hover": {
-          "label": "Efekt najetí myší na kartu",
-          "option_1": "Žádný",
-          "option_2": "Barva zvýraznění"
-        },
-        "parallax": {
-          "label": "Efekty posouvání",
-          "option_1": "Animovat konkrétní sekce do zobrazení",
-          "option_2": "Přidat jemné přiblížení k obrázkům",
-          "mobile_info": "Efekty z důvodů výkonu nefungují na mobilních zařízeních."
-        }
-      },
-      "info_messages": {
-        "fill_height_with_media": "Na počítači se média oříznou tak, aby vyplnila celou výšku karty. Na mobilních zařízeních budou média vždy plně zobrazena."
-      },
-      "borders": {
-        "name": "Ohraničení",
-        "show": "Zobrazit ohraničení",
-        "border_color": "Barva ohraničení",
-        "border_width": "Šířka ohraničení",
-        "border_style": {
-          "label": "Styl ohraničení",
-          "option_1": "Plné",
-          "option_2": "Čárkované",
-          "option_3": "Tečkované"
-        },
-        "border_padding": "Přidat odsazení k ohraničení",
-        "remove": {
-          "hide_borders": "Skrýt ohraničení",
-          "hide_section_title_border": "Skrýt ohraničení nadpisu",
-          "hide_section_bottom_border": "Skrýt dolní ohraničení sekce",
-          "padding": "Odstranit vnitřní odsazení",
-          "radius": "Odstranit poloměr ohraničení",
-          "padding_and_border": "Odstranit vnitřní odsazení a poloměr ohraničení"
-        }
-      },
-      "colors": {
-        "header_section": "Design sekce",
-        "header_inner": "Design vnitřního obsahu",
-        "header_block": "Design bloku",
-        "options": {
-          "body_background": "Pozadí těla",
-          "foreground": "Popředí"
-        }
-      },
-      "layout_labels": {
-        "mobile_layout": "Mobilní rozvržení",
-        "style": "Styl",
-        "layout": "Rozložení",
-        "content": "Obsah",
-        "section_heading": {
-          "label": "Nadpis sekce"
-        },
-        "section_heading_navigation": {
-          "label": "Zobrazit na počítači navigační prvky posuvníku uvnitř",
-          "info": "Na mobilních zařízeních se navigace posuvníkem vždy zobrazí pod sekcí"
-        },
-        "none": "Žádné"
-      },
-      "icons": {
-        "no_icon": "Žádná ikona",
-        "value": "země-glóbus",
-        "earth_globe": "Země glóbus",
-        "flag": "Vlajka",
-        "helpline": "Linka pomoci",
-        "like_hand": "Ruka Líbí se mi",
-        "map_marker": "Značka mapy",
-        "security_shield": "Bezpečnostní štít",
-        "star": "Hvězda",
-        "appointment": "Schůzka",
-        "archive_box": "Archivní krabice",
-        "box": "Krabice",
-        "checkout_cart": "Pokladní košík",
-        "currency": "Měna",
-        "delivery": "Doručení",
-        "delivery_time": "Čas doručení",
-        "giftbox": "Dárková krabice",
-        "label": "Štítek",
-        "open_24_hours": "Otevřeno 24 hodin",
-        "open_box": "Otevřená krabice",
-        "paper_bag": "Papírový sáček",
-        "shipping_truck": "Nákladní automobil",
-        "store": "Obchod",
-        "time": "Čas",
-        "time_limit": "Časový limit",
-        "wallet": "Peněženka",
-        "group": {
-          "commerce": "Obchod",
-          "business": "Podnikání"
-        }
-      },
-      "aspect_ratio": {
-        "label": "Poměr stran",
-        "label_minimum": "Minimální poměr stran",
-        "landscape": "Na šířku (16:9)",
-        "standard": "Standardní (3:2)",
-        "wide": "Široký (2:1)",
-        "ultra_wide": "Ultraširoký (21:9)"
-      },
-      "cart": {
-        "other_settings": "Funkčnost",
-        "cart_actions": {
-          "label": "Akce košíku zásuvky",
-          "option_1": "Zobrazit tlačítko \"zobrazit košík\"",
-          "option_2": "Zobrazit tlačítko \"pokladna\"",
-          "option_3": "Zobrazit obě"
-        },
-        "checkout_buttons_info": "Tlačítka zrychleného nákupu se spouštějí pouze při počátečním načtení stránky, takže po jakékoli interakci s košíkem zmizí.",
-        "recommendations": "Doporučení košíku",
-        "recommendations_info": "Doporučení produktů automaticky spravuje platforma Shopify. Chcete-li seznam upřesnit, přidejte aplikaci Hledání a objevování. [Další informace](https://help.shopify.com/manual/online-store/search-and-discovery/product-recommendations)"
-      },
-      "buttons_forms": {
-        "name": "Tlačítka a formuláře",
-        "border_radius": {
-          "label": "Zaoblení rohů",
-          "option_1": "Žádné",
-          "option_2": "Mírně zaoblené",
-          "option_3": "Zaoblené",
-          "option_4": "Plně zaoblené"
-        },
-        "text_transform": "Použít pro tlačítka štítky s velkými písmeny"
-      }
-    }
-  },
-  "footer-menu-items": {
-    "open_links_in_new_window": "Otevřít odkaz v novém okně",
-    "language_country_selector": {
-      "name": "Výběr jazyka a země"
-    }
   }
 }

@@ -8,73 +8,6 @@
  * ------------------------------------------------------------
  */
 {
-  "sections-categories": {
-    "promotions": "Khuyến mãi",
-    "products": "Sản phẩm",
-    "content": "Nội dung",
-    "brand-trust": "Niềm tin thương hiệu",
-    "media-galleries": "Phương tiện & thư viện",
-    "storytelling": "Kể chuyện",
-    "custom": "Tùy chỉnh",
-    "forms": "Biểu mẫu",
-    "layout": "Bố cục",
-    "collections": "Bộ sưu tập",
-    "presets": {
-      "media_collage": "Cắt dán phương tiện",
-      "text_cards_collage": "Cắt dán thẻ văn bản",
-      "flex_promotion_cards": "Thẻ khuyến mãi linh hoạt",
-      "promotion_slider": "Trình chiếu khuyến mãi",
-      "search_bar": "Thanh tìm kiếm",
-      "rich_text_with_image": "Văn bản có hình ảnh",
-      "fullwidth_text_banner": "Biểu ngữ văn bản toàn chiều rộng",
-      "heading_text": "Tiêu đề và văn bản",
-      "logo_list": "Danh sách logo",
-      "logo": "Logo",
-      "fullwidth_media_with_text": "Phương tiện toàn chiều rộng có văn bản",
-      "faq": "Câu hỏi thường gặp",
-      "events_calendar": "Lịch sự kiện"
-    }
-  },
-  "sections-visibility": {
-    "label": "Hiển thị phần",
-    "options": {
-      "always": "Luôn hiển thị",
-      "mobile": "Chỉ hiển thị trên di động",
-      "desktop": "Chỉ hiển thị trên máy tính"
-    }
-  },
-  "flex-cards": {
-    "header": "Thẻ linh hoạt",
-    "settings": {
-      "height": {
-        "desktop": "Chiều cao phương tiện trên máy tính",
-        "auto": "Giữ nguyên chiều cao phương tiện trên di động",
-        "mobile": "Chiều cao phương tiện trên di động"
-      },
-      "image_visibility": "Không hiển thị phương tiện",
-      "enhance_first_image": "Cải thiện hình ảnh đầu tiên",
-      "star-rating": {
-        "name": "Xếp hạng sao",
-        "color": "Màu sao"
-      }
-    }
-  },
-  "notes-discounts": {
-    "header": "Ghi chú và giảm giá",
-    "show_discount_code": {
-      "label": "Bật giảm giá giỏ hàng",
-      "text": "Văn bản giảm giá",
-      "placeholder": "Mã giảm giá",
-      "collapsible": "Làm cho các trường ghi chú và giảm giá có thể thu gọn trong ngăn giỏ hàng"
-    }
-  },
-  "back-in-stock-alert": {
-    "header": "Thông báo hàng về kho",
-    "content": "Chủ cửa hàng sẽ nhận được email khi khách hàng điền vào mẫu này. Chủ cửa hàng cần phải thông báo thủ công cho khách hàng khi sản phẩm đã về kho.",
-    "info": "Mẫu thông báo hàng về kho này sẽ hiển thị khi sản phẩm hết hàng.",
-    "succcess_message": "Thông báo thành công",
-    "email_message": "Nội dung email"
-  },
   "theme_blocks": {
     "group": {
       "name": "Nhóm nội dung"
@@ -254,11 +187,10 @@
     "sticky_atc_style_floating": "Floating"
   },
   "performance": {
-    "header": "SEO & Cài đặt khác",
+    "header": "SEO & hiệu suất",
     "name": "Hiệu Suất",
     "label": "Tải trước liên kết khi di chuột qua",
-    "info": "Tăng tốc độ tải trang cảm nhận được.",
-    "slider_pagination": "Hiển thị phân trang bên trong các yếu tố điều hướng thanh trượt"
+    "info": "Tăng tốc độ tải trang cảm nhận được."
   },
   "recently_viewed": {
     "enable_recently_viewed_products": "Kích hoạt sản phẩm đã xem gần đây",
@@ -357,7 +289,7 @@
           "label": "Tỷ lệ khung hình media"
         },
         "show_secondary_image": {
-          "label": "Hiển thị phương tiện sản phẩm thứ hai khi di chuột qua"
+          "label": "Hiển thị media sản phẩm thứ hai khi di chuột"
         },
         "enhance_featured_products": {
           "label": "Nhấn mạnh sản phẩm nổi bật",
@@ -1458,8 +1390,7 @@
       "cart_upsell": {
         "name": "Đề xuất sản phẩm cá nhân",
         "product": "Sản phẩm",
-        "info": "Các đề xuất linh động dựa trên mặt hàng trong giỏ hàng của bạn. Chúng thay đổi và cải thiện theo thời gian. [Tìm hiểu thêm](https://help.shopify.com/en/manual/online-store/storefront-search/search-and-discovery-recommendations)",
-        "product_info": "Chỉ những sản phẩm có một mẫu mã mới hiển thị nút \"mua nhanh\"."
+        "info": "Các đề xuất linh động dựa trên mặt hàng trong giỏ hàng của bạn. Chúng thay đổi và cải thiện theo thời gian. [Tìm hiểu thêm](https://help.shopify.com/en/themes/development/recommended-products)"
       },
       "gift_wrapping": {
         "name": "Gói quà",
@@ -1646,6 +1577,10 @@
             "options__3": "Luôn hiển thị",
             "show_on_mobile": "Hiển thị trên thiết bị di động"
           }
+        },
+        "borders": {
+          "label": "Độ mờ đường viền",
+          "info": "Đường viền được thiết kế như đường phân cách giữa các phần và chúng có màu như màu văn bản."
         }
       },
       "sections": {
@@ -1667,7 +1602,8 @@
                   "label": "Hiển thị ảnh bộ sưu tập",
                   "info": "Chỉ áp dụng nếu các mục gốc là bộ sưu tập."
                 }
-              }
+              },
+              "info_2": "Menu này chỉ hỗ trợ một mức menu con."
             },
             "promotional_block": {
               "name": "Khối khuyến mãi",
@@ -1712,6 +1648,10 @@
               "name": "Menu",
               "label": "Menu"
             }
+          },
+          "custom-icon": {
+            "label": "Biểu tượng tùy chỉnh",
+            "info": "Yêu cầu 128 x 128px .png"
           }
         },
         "main-product": {
@@ -1754,7 +1694,261 @@
             "countdown_timezone": "Múi giờ",
             "size": "Chiều cao biểu ngữ"
           }
+        },
+        "testimonials": {
+          "custom_avatar": {
+            "label": "Hiển thị hình đại diện của tác giả",
+            "info": "Yêu cầu 140 x 140 .png"
+          },
+          "mobile_layout": {
+            "header": "Bố cục trên thiết bị di động",
+            "label": "Chuyển thành thanh trượt ngang trên thiết bị di động"
+          }
+        },
+        "collection-slider": {
+          "name": "Thanh trượt bộ sưu tập nổi bật"
+        },
+        "rich-text": {
+          "overlay": "Hiển thị lớp phủ hình ảnh",
+          "image_position": "Vị trí hình ảnh"
+        },
+        "heading": {
+          "settings": {
+            "text_size": {
+              "label": "Kích thước tiêu đề",
+              "options__1": {
+                "label": "Bình thường"
+              },
+              "options__2": {
+                "label": "Lớn"
+              },
+              "options__3": {
+                "label": "Nhỏ"
+              }
+            },
+            "line": {
+              "name": "Đường nằm ngang"
+            }
+          }
+        },
+        "image-with-text": {
+          "settings": {
+            "image_height": {
+              "label": "Chiều cao ảnh",
+              "options__1": "Một nửa",
+              "options__2": "Toàn bộ chiều cao"
+            },
+            "overlay": {
+              "label": "Lớp phủ hình ảnh"
+            }
+          }
+        },
+        "apps": {
+          "settings": {
+            "padding": "Không đệm"
+          }
+        },
+        "video-background": {
+          "settings": {
+            "overlay": "Lớp phủ video"
+          }
+        },
+        "popup": {
+          "settings": {
+            "image": {
+              "header": "Hình ảnh",
+              "label": "Hình ảnh",
+              "info": "Nên dùng 960 x 1200px .jpg",
+              "link": "Liên kết đến hình ảnh",
+              "show_on_mobile": "Hiển thị hình ảnh trên thiết bị di động"
+            }
+          }
+        },
+        "promotions": {
+          "names": {
+            "home": "Biểu ngữ quảng cáo trang chủ",
+            "product": "Biểu ngữ quảng cáo trang sản phẩm",
+            "cart": "Biểu ngữ quảng cáo trang giỏ hàng"
+          },
+          "settings": {
+            "show": "Hiển thị biểu ngữ",
+            "link": "Liên kết",
+            "link_info": "Nếu liên kết đến sản phẩm hoặc bộ sưu tập, liên kết sẽ biến thành đối tượng thông minh.",
+            "background": "Màu nền",
+            "text": "Màu văn bản",
+            "product_info": "Chủ đề này có thể hiển thị nội dung độc đáo cho các trang sản phẩm riêng lẻ. [Tìm hiểu thêm](https://shopify-support.krownthemes.com/article/864-split-product-page#Setup-unique-promotions-for-product-pages-Sk1AS)"
+          }
+        },
+        "main-collection-page": {
+          "name": "Trang bộ sưu tập",
+          "settings": {
+            "banner": {
+              "name": "Biểu ngữ bộ sưu tập",
+              "show": "Hiển thị biểu ngữ bộ sưu tập"
+            },
+            "product_grid": {
+              "name": "Ô lưới sản phẩm",
+              "products_per_row": "Hàng sản phẩm"
+            },
+            "pagination_style": {
+              "label": "Kiểu phân trang",
+              "options__1": "Tối thiểu",
+              "options__2": "Cổ điển"
+            },
+            "desktop_layout": {
+              "label": "Bố cục trên máy tính để bàn",
+              "options__1": "Chia đôi màn hình",
+              "options__2": "Toàn bộ chiều rộng",
+              "info": "Trên thiết bị di động, bố cục sẽ luôn có toàn bộ chiều rộng."
+            },
+            "mobile_layout": {
+              "overlay_background": "Nền lớp phủ hình ảnh",
+              "overlay_text": "Văn bản lớp phủ hình ảnh",
+              "info": "Điều khiển màu tùy chọn khi hình ảnh bộ sưu tập được hiển thị phía sau văn bản"
+            }
+          }
+        },
+        "main-collection-navigation": {
+          "name": "Điều hướng bộ sưu tập",
+          "settings": {
+            "style": {
+              "label": "Bố cục",
+              "options__1": "Chia đôi màn hình",
+              "options__2": "Toàn bộ chiều rộng",
+              "info": "Các bộ sưu tập liền kề chỉ xuất hiện nếu chúng tồn tại"
+            },
+            "show_image": {
+              "label": "Hiển thị ảnh bộ sưu tập",
+              "info": "Nếu bộ sưu tập không có hình ảnh, thì hình ảnh nổi bật của sản phẩm đầu tiên sẽ được sử dụng"
+            }
+          }
+        },
+        "main-page": {
+          "name": "Trang chính"
+        },
+        "main-404": {
+          "name": "404 chính"
+        },
+        "main-contact-page": {
+          "name": "Trang liên hệ"
+        },
+        "main-blog-page": {
+          "name": "Trang blog"
+        },
+        "main-article-page": {
+          "settings": {
+            "layout": {
+              "label": "Bố cục",
+              "options__1": "Hình ảnh phía sau văn bản",
+              "options__2": "Không hiển thị hình ảnh",
+              "options__3": "Hình ảnh không có văn bản",
+              "groups__1": "Tiêu đề bên trái",
+              "groups__2": "Tiêu đề bên phải",
+              "info": "Trên thiết bị di động, hình ảnh sẽ đặt trong một hàng có chiều rộng đầy đủ, nhưng cài đặt văn bản sẽ được giữ nguyên."
+            },
+            "information": {
+              "header": "Thông tin bài viết"
+            }
+          }
+        },
+        "gift-card": {
+          "name": "Thẻ quà tặng",
+          "logo_width": "Chiều rộng ảnh logo"
+        },
+        "map": {
+          "name": "Bản đồ",
+          "settings": {
+            "address_label": "Địa chỉ và giờ",
+            "map": {
+              "enable": "Bật bản đồ",
+              "address": "Địa chỉ bản đồ",
+              "api": {
+                "label": "Khóa API Google Maps",
+                "info": "Bạn cần đăng ký [Khóa API Google Maps](http://shopify-support.krownthemes.com/article/385-generate-an-api-key-for-google-maps) để hiển thị bản đồ."
+              },
+              "image": {
+                "label": "Hình ảnh",
+                "info": "Hiển thị nếu không tải được bản đồ."
+              },
+              "style": {
+                "label": "Kiểu bản đồ",
+                "options__1": "Sáng",
+                "options__2": "Tối"
+              },
+              "marker": {
+                "label": "Ghim tùy chỉnh trên bản đồ",
+                "info": ".png trong suốt 240 x 240px"
+              }
+            }
+          }
+        },
+        "split-screen-slider": {
+          "name": "Bản trình chiếu",
+          "settings": {
+            "colors": {
+              "background": {
+                "label": "Màu nền tùy chỉnh",
+                "info": "Chỉ dành cho bố cục chia đôi màn hình"
+              },
+              "text": "Màu văn bản tùy chỉnh",
+              "overlay": {
+                "label": "Lớp phủ hình ảnh",
+                "info": "Chỉ dành cho bố cục chiều rộng đầy đủ"
+              }
+            },
+            "desktop_layout": {
+              "header": "Bố cục trên máy tính để bàn",
+              "label": "Vị trí văn bản (bố cục chia đôi màn hình)",
+              "options__1": "Bên trái",
+              "options__2": "Bên phải"
+            },
+            "mobile_layout": {
+              "header": "Bố cục trên thiết bị di động",
+              "info": "Trên thiết bị di động, thanh trượt cuộn sẽ chuyển thành thanh trượt vuốt ngang.",
+              "height": {
+                "label": "Chiều cao thanh trượt",
+                "options__1": "Đầy đủ",
+                "options__2": "Lớn",
+                "options__3": "Nhỏ"
+              }
+            },
+            "typography": {
+              "header": "Kiểu chữ",
+              "headings_size": "Kích cỡ tiêu đề"
+            }
+          },
+          "blocks": {
+            "slide": {
+              "name": "Thanh trượt",
+              "settings": {
+                "tagline": "Khẩu hiệu",
+                "video": {
+                  "label": "URL Video (tập tin .mp4)",
+                  "info": "Ngoài ra cũng cung cấp hình ảnh dự phòng, hình ảnh này sẽ hiển thị nếu không thể phát video."
+                },
+                "image": {
+                  "label": "Hình ảnh",
+                  "info": "Tốt nhất là cung cấp hình ảnh vuông cho kiểu màn hình chia đôi và hình ảnh ngang cho kiểu có chiều rộng đầy đủ."
+                },
+                "mobile_image": {
+                  "label": "Hình ảnh trên thiết bị di động",
+                  "info": "Hình ảnh thay thế sẽ hiển thị trên thiết bị di động"
+                }
+              }
+            }
+          }
+        },
+        "blog-posts": {
+          "settings": {
+            "mobile_layout": "Sẽ chuyển thành thanh trượt vuốt ngang",
+            "slider_colors": "Trên thiết bị di động, văn bản sẽ nằm trên hình ảnh. Trong trường hợp này, bạn có thể chọn màu tùy chỉnh để hiển thị rõ hơn."
+          }
         }
+      },
+      "product-header-extra": {
+        "name": "Vị trí trên thiết bị di động",
+        "label": "Phía trên thư viện sản phẩm",
+        "info": "Trên thiết bị di động, bạn có thể chọn hiển thị tiêu đề sản phẩm ở phía trên thư viện sản phẩm."
       }
     },
     "main-cart-footer": {
@@ -1830,8 +2024,7 @@
           "options__6": {
             "label": "Số lượng sản phẩm, thấp đến cao"
           }
-        },
-        "items_per_row": "Số lượng mục trên mỗi hàng"
+        }
       }
     },
     "sidebar": {
@@ -2237,9 +2430,7 @@
       }
     },
     "image": {
-      "name": "Hình ảnh",
-      "mobile_image": "Hình ảnh trên di động (không bắt buộc)",
-      "fullwidth": "Chiều rộng đầy đủ"
+      "name": "Hình ảnh"
     },
     "apps": {
       "name": "Ứng dụng",
@@ -2566,7 +2757,7 @@
       }
     },
     "main-article": {
-      "name": "Bài viết trên blog",
+      "name": "Trang bài viết",
       "blocks": {
         "featured_image": {
           "name": "Ảnh nổi bật",
@@ -2607,6 +2798,9 @@
         },
         "blog_navigation": {
           "name": "Liên kết bài viết liền kề"
+        },
+        "tags": {
+          "label": "Thẻ bài viết"
         }
       }
     },
@@ -2739,7 +2933,7 @@
         },
         "header__1": {
           "content": "Đề xuất sản phẩm",
-          "info": "Tính năng đề xuất linh động sử dụng thông tin về đơn hàng và sản phẩm để thay đổi và cải thiện theo thời gian. [Tìm hiểu thêm](https://help.shopify.com/en/manual/online-store/storefront-search/search-and-discovery-recommendations)"
+          "info": "Tính năng đề xuất linh động sử dụng thông tin về đơn hàng và sản phẩm để thay đổi và cải thiện theo thời gian. [Tìm hiểu thêm](https://help.shopify.com/en/themes/development/recommended-products)"
         }
       }
     },
@@ -3049,6 +3243,9 @@
           }
         }
       }
+    },
+    "cookies": {
+      "cookies_info": "The cookies popover will only be visible if it customer data is set to be collected after consent. [Learn more](https://shopify-support.krownthemes.com/article/790-cookies-popup)."
     }
   },
   "color-schemes": {
@@ -3058,677 +3255,5 @@
     "default_info": "Used to set colors for account pages, 404 pages, and other pages or sections without color scheme settings.",
     "drawers": "Modals/drawers",
     "other": "Other colors"
-  },
-  "1-2-0": {
-    "section_titles": {
-      "header": "Trang nội bộ",
-      "info": "Tiêu đề các mục có kích thước khác nhau trên các trang nội bộ so với trang chủ",
-      "label": "Kích thước văn bản trên các trang nội bộ"
-    },
-    "sliders": {
-      "header": "Sliders",
-      "label": "Show scroll hint",
-      "info": "Show a small portion of the last item to indicate that the content is scrollable."
-    },
-    "content_toggles": {
-      "invert": "Đảo ngược sơ đồ màu trên các công tắc đã chọn"
-    },
-    "mobile_text_size": {
-      "label": "Kích thước văn bản di động"
-    },
-    "hide_image_on_mobile": {
-      "label": "Ẩn hình ảnh trên di động"
-    },
-    "invert": "Đảo ngược"
-  },
-  "raw-extra-words": {
-    "limit_inner_border": "Limit inner border width to 1px",
-    "go_to_top": "Lên đầu trang",
-    "rotating-badges": {
-      "name": "Huy hiệu xoay",
-      "block": {
-        "name": "Huy hiệu",
-        "settings": {
-          "text_info": "Văn bản sẽ được cắt ngắn dựa trên cài đặt số lượng ký tự tối đa bên dưới.",
-          "max_characters": {
-            "label": "Ký tự tối đa",
-            "info": "Kích thước của huy hiệu được xác định bởi số lượng ký tự được sử dụng."
-          },
-          "characters_spacing": "Khoảng cách giữa các ký tự",
-          "border": {
-            "single": "Đơn",
-            "double": "Đôi"
-          },
-          "rotation_direction": "Hướng quay",
-          "text_scale": "Tỉ lệ văn bản",
-          "badge_scale": "Tỉ lệ huy hiệu"
-        }
-      }
-    },
-    "new_schema": {
-      "container_margins_horizontal": "Lề ngang",
-      "container_margins_vertical": "Lề dọc",
-      "remove_margin_on_mobile": "Xóa lề trên di động",
-      "grid_inner_padding": {
-        "label": "Phần đệm bên trong"
-      },
-      "boxed_layout": {
-        "label": "Bố cục chiều rộng căn giữa cố định",
-        "info": "Giới hạn chiều rộng tối đa của vùng chứa là 1360px."
-      },
-      "borders": {
-        "container": "Vùng chứa chính",
-        "sections": "Thanh chia phần",
-        "header": "Mục menu",
-        "drawers": "Hộp thoại/ngăn",
-        "drawers_info": "Vô hiệu hóa đường viền trong ngăn",
-        "grid": "Mục lưới",
-        "primary": "Đường viền chính",
-        "primary_info": "Được dùng bên trong tất cả các loại lưới và làm thanh chia bên trong ngăn/menu.",
-        "primary_width_info": "Chiều rộng đường viền chính không được vượt quá chiều rộng đường viền phụ.",
-        "secondary": "Đường viền phụ",
-        "secondary_info": "Được dùng để phân tách các phần với nhau và làm đường viền chính xung quanh ngăn/menu.",
-        "border_padding": {
-          "horizontal": "Thêm phần đệm vào đường viền ngang",
-          "vertical": "Thêm phần đệm vào đường viền dọc",
-          "custom_values": {
-            "option_1": "Không bao giờ",
-            "option_2": "Khu vực nội dung chính",
-            "option_3": "Mọi nơi"
-          }
-        }
-      },
-      "border_radius": "Bán kính đường viền",
-      "border_radius_info": "Bán kính đường viền chỉ áp dụng cho các thành phần có nền.",
-      "section_headings": "Tiêu đề phần",
-      "page_titles": "Tiêu đề trang",
-      "bottom_padding": "Phần đệm dưới",
-      "top_padding": "Phần đệm trên",
-      "text_font": "Phông chữ văn bản",
-      "title_font": "Phông chữ tiêu đề",
-      "bold_text": "Độ dày văn bản (in đậm)",
-      "bold_title": "Title weight (bold)",
-      "italic_text": "Kiểu văn bản (in nghiêng)",
-      "text_transform": "Chuyển đổi văn bản (chữ hoa)",
-      "heading_text_size": "Heading size",
-      "heading_text_weight": "Heading weight (bold)",
-      "behaviour": "Hành vi",
-      "design": "Thiết kế",
-      "columns": "Cột",
-      "rows": "Hàng",
-      "hide_icons": "Ẩn biểu tượng",
-      "hide_media": "Ẩn phương tiện",
-      "media_height_info": "Phương tiện sẽ cắt để lấp đầy toàn bộ chiều cao của thẻ trên máy tính. Trên di động, phương tiện sẽ theo tỷ lệ khung hình đã cho.",
-      "custom_border_radius": {
-        "name": "Bán kính đường viền tùy chỉnh",
-        "top_left": "Trên cùng bên trái",
-        "top_right": "Trên cùng bên phải",
-        "bottom_right": "Dưới cùng bên phải",
-        "bottom_left": "Dưới cùng bên trái"
-      },
-      "buttons_size": "Kích thước nút",
-      "buttons_border_width": "Kích thước đường viền nút",
-      "button_hover": {
-        "label": "Di chuột qua nút",
-        "option_1": "Mũi tên",
-        "option_2": "Màu nhấn"
-      },
-      "alignment": "Căn chỉnh"
-    },
-    "sections": {
-      "headings": {
-        "alignment": {
-          "option_1": "Trái",
-          "option_2": "Giữa",
-          "option_3": "Phải"
-        }
-      },
-      "main-product-page": {
-        "settings": {
-          "gallery": {
-            "header": "Thư viện sản phẩm",
-            "layout": "Kiểu & bố cục",
-            "layout_info": "Mặc định là thanh trượt 1 cột trên thiết bị di động",
-            "style_scroll": "Cuộn",
-            "style_slider": "Thanh trượt",
-            "mobile_width": "Chiều rộng phương tiện trên di động",
-            "desktop_width": "Chiều rộng phương tiện trên máy tính",
-            "show_thumbnails": "Hiển thị hình thu nhỏ",
-            "border_radius": "Bán kính đường viền phương tiện",
-            "aspect_ratio": "Tỷ lệ khung hình phương tiện"
-          },
-          "reviews": {
-            "header": "Đánh giá",
-            "info": "Cài đặt này chỉ dùng được cho [Ứng dụng Reviews của Shopify](https://apps.shopify.com/product-reviews).",
-            "label": "Ứng dụng Reviews",
-            "default_option": "Mặc định",
-            "color": "Màu huy hiệu xếp hạng"
-          },
-          "functionality": {
-            "header": "Chức năng"
-          }
-        }
-      },
-      "product_grid": {
-        "blocks": {
-          "quick_buy": {
-            "settings": {
-              "style": {
-                "label": "Kiểu mẫu mã"
-              },
-              "color_swatches": {
-                "name": "Mẫu màu",
-                "label": "Hiển thị mẫu màu",
-                "info": "Chủ đề này hiển thị mẫu màu cho các biến thể màu. [Tìm hiểu thêm] (https://borders.helpscoutdocs.com/article/756-color-swatches)"
-              },
-              "color_swatches_label": {
-                "label": "Tên tùy chọn mẫu màu",
-                "info": "Viết nhiều tên tùy chọn (chữ thường, phân tách bằng dấu phẩy) mà bạn muốn dùng làm mẫu màu."
-              },
-              "variant_default": {
-                "label": "Chọn mẫu mã đầu tiên còn hàng theo mặc định",
-                "info": "Nếu bạn không chọn mục này, người dùng sẽ phải chọn một mẫu mã còn hàng rồi mới mua được."
-              },
-              "unavailable_variants": {
-                "label": "Xử lý mẫu mã không còn hàng",
-                "option_1": "Ẩn",
-                "option_2": "Vô hiệu hóa",
-                "option_3": "Hiển thị"
-              }
-            }
-          }
-        }
-      },
-      "collections": {
-        "name": "Trang bộ sưu tập",
-        "banner": {
-          "name": "Thiết kế biểu ngữ hình ảnh bộ sưu tập",
-          "info": "Cài đặt chỉ có hiệu lực khi bộ sưu tập có hình ảnh nổi bật.",
-          "settings": {
-            "height": "Chiều cao biểu ngữ"
-          }
-        },
-        "description": {
-          "name": "Mô tả bộ sưu tập",
-          "info": "Phần này chỉ xuất hiện nếu bộ sưu tập có phần mô tả."
-        },
-        "promo": {
-          "name": "Thẻ khuyến mãi",
-          "settings": {
-            "position_in_results": "Vị trí trong kết quả",
-            "position_in_results_info": "Chèn khuyến mãi trước thẻ sản phẩm ở vị trí này",
-            "show_on_first_page": "Chỉ hiển thị trên trang đầu tiên",
-            "hide_on_mobile": "Ẩn trên thiết bị di động"
-          }
-        }
-      },
-      "rich-text": {
-        "separate_by_border": "Phân tách hình ảnh và văn bản bằng đường viền"
-      },
-      "vertical-slider": {
-        "name": "Thanh trượt dọc",
-        "block": "Trang chiếu",
-        "settings": {
-          "blending_modes": {
-            "label": "Chế độ phối trộn văn bản",
-            "option_1": "Làm sáng",
-            "option_2": "Chênh lệch",
-            "option_3": "Loại trừ",
-            "option_4": "Tăng sáng",
-            "option_5": "Bình thường"
-          },
-          "aspect_ratio": {
-            "desktop_label": "Tỷ lệ khung hình máy tính",
-            "mobile_label": "Tỷ lệ khung hình di động",
-            "info": "Chiều cao tối đa của trang chiếu phụ thuộc vào chiều cao của màn hình."
-          },
-          "text": {
-            "title": "Kiểu tiêu đề",
-            "title_heading": "Thẻ tiêu đề",
-            "subtitle": "Kiểu tiêu đề phụ",
-            "caption": "Kiểu chú thích",
-            "subtitle_heading": "Thẻ tiêu đề phụ",
-            "text_padding": "Phần đệm nội dung văn bản"
-          },
-          "animations": {
-            "disable_zoom": "Tắt hiệu ứng thu phóng",
-            "disable_prlx": "Vô hiệu hóa tất cả hiệu ứng",
-            "stack": "Xếp chồng trang chiếu"
-          },
-          "navigation": "Hiển thị điều hướng thanh trượt"
-        }
-      },
-      "main-product": {
-        "blocks": {
-          "tags": {
-            "name": "Danh sách biểu tượng/thẻ"
-          },
-          "size_guide": {
-            "header": "Hướng dẫn chọn kích thước",
-            "name": "Tên tùy chọn hướng dẫn chọn kích thước",
-            "info": "Viết nhiều tên tùy chọn (chữ thường, phân tách bằng dấu phẩy) nơi bạn muốn hiển thị hướng dẫn chọn kích thước.",
-            "label": "Nhãn hướng dẫn chọn kích thước"
-          },
-          "add_to_cart": {
-            "preorder": "Hiển thị nhãn nút \"đặt trước\"",
-            "inventory": "Hiển thị thông báo về danh sách cung ứng",
-            "design": "Bảng phối màu của nút"
-          }
-        },
-        "settings": {
-          "gallery": {
-            "name": "Thư viện",
-            "add_borders": "Thêm đường viền vào phương tiện",
-            "borders_info": "Đường viền sẽ chỉ được thêm khi hình dạng phương tiện không được dùng.",
-            "parallax": "Thêm hiệu ứng thị sai vào thanh trượt sản phẩm"
-          },
-          "content": {
-            "name": "Nội dung",
-            "hide_inner_borders": "Ẩn đường viền giữa các khối",
-            "hide_gallery_border": "Ẩn đường viền giữa thư viện và nội dung"
-          }
-        }
-      },
-      "header": {
-        "settings": {
-          "logo": {
-            "name": "Logo",
-            "desktop_image": "Hình ảnh logo cho máy tính",
-            "desktop_image_height": "Chiều cao tối đa của hình ảnh logo cho máy tính",
-            "mobile_image": "Hình ảnh logo cho di động",
-            "mobile_image_height": "Chiều cao tối đa của hình ảnh logo cho di động",
-            "mobile_image_info": "Nếu bạn không tải lên logo cho di động, logo cho máy tính sẽ được dùng."
-          },
-          "layout": {
-            "option_1": "Một hàng",
-            "option_2": "Hai hàng"
-          },
-          "menu_style": {
-            "label": "Kiểu menu trên máy tính",
-            "option_1": "Cổ điển (văn bản)",
-            "option_2": "Tối giản (ngăn)",
-            "info": "Khi bố cục máy tính là \"hai hàng\" hoặc trên thiết bị di động hoặc nếu menu cổ điển quá rộng, menu cổ điển sẽ chuyển thành ngăn tối giản."
-          },
-          "content": {
-            "search": "Hiển thị tìm kiếm",
-            "account": "Hiển thị tài khoản",
-            "account_info": "Bạn cần bật tài khoản khách hàng trong phần [cài đặt khách hàng.] (/admin/settings/customer_accounts)",
-            "mobile": "Ẩn trên di động"
-          },
-          "content_design": {
-            "label": "Các nút trong tiêu đề hiển thị dưới dạng",
-            "info": "Trên thiết bị di động, các nút sẽ luôn hiển thị dưới dạng biểu tượng.",
-            "option_1": "Biểu tượng",
-            "option_2": "Nhãn"
-          },
-          "icons_design": {
-            "label": "Bố cục nút",
-            "option_1": "Gọn",
-            "option_2": "Thường"
-          },
-          "custom_padding": "Giữ phần đệm tiêu đề ở trạng thái tĩnh (không tuân theo giá trị phần đệm bên trong)",
-          "menu_design": {
-            "label_menu": "Thiết kế menu",
-            "label_submenu": "Thiết kế menu phụ",
-            "submenu_layout": {
-              "label": "Bố cục menu phụ cổ điển",
-              "option_1": "Bốn cột, văn bản nhỏ",
-              "option_2": "Hai cột, văn bản lớn"
-            },
-            "submenu_titles": {
-              "label": "Nhấn mạnh tên menu (văn bản lớn hơn)",
-              "option_1": "Menu phụ ở cấp độ 1",
-              "option_2": "Menu phụ ở cấp độ 2"
-            },
-            "arrow_links": "Hiển thị mũi tên khi di chuột qua liên kết trong menu phụ"
-          },
-          "promotion_blocks_info": "Kết nối khối này với một mục menu để hiển thị khuyến mãi có bên trong. [Tìm hiểu thêm] (https://borders.helpscoutdocs.com/article/757-header#promotion-block)."
-        },
-        "promotion": {
-          "header_1": "Khuyến mãi 1",
-          "header_2": "Khuyến mãi 2",
-          "show": "Hiển thị khuyến mãi"
-        },
-        "promotion_block": {
-          "image_link": "Liên kết hình ảnh"
-        }
-      },
-      "footer-bar": {
-        "name": "Thanh bản quyền"
-      },
-      "promotion_blocks": {
-        "name": "Khối khuyến mãi"
-      },
-      "rich_blocks": {
-        "name": "Khối phong phú",
-        "block": "Khối"
-      },
-      "empty-space": {
-        "name": "Không gian trống",
-        "option": "Chiều cao"
-      }
-    },
-    "drawers": {
-      "name": "Nhóm ngăn",
-      "navigation": {
-        "name": "Ngăn điều hướng",
-        "info": "Định cấu hình nội dung của menu xuất hiện trên thiết bị di động hoặc khi được thiết lập tương ứng.",
-        "settings": {
-          "menu": "Menu",
-          "title": "Tiêu đề menu",
-          "title_size": "Kích thước tiêu đề menu",
-          "title_weight": "Độ dày tiêu đề menu",
-          "show_social_links": "Hiển thị liên kết xã hội"
-        }
-      },
-      "search": {
-        "name": "Ngăn tìm kiếm",
-        "settings": {
-          "menu_title": "Liên kết nổi bật",
-          "menu_info_1": "Menu này sẽ không hiển thị các mục thả xuống.",
-          "menu_info_2": "Hiển thị tiêu đề menu"
-        }
-      },
-      "cart": {
-        "name": "Ngăn giỏ hàng",
-        "info_1": "Ngăn giỏ hàng sẽ chỉ hiện thị với khách hàng nếu bạn đặt loại giỏ hàng thành Ngăn trong phần cài đặt chủ đề."
-      }
-    },
-    "settings_schema": {
-      "options": {
-        "default": "Mặc định",
-        "extra_small": "Rất nhỏ",
-        "small": "Nhỏ",
-        "regular": "Thường",
-        "medium": "Trung bình",
-        "large": "Lớn",
-        "extra_large": "Cực lớn",
-        "huge": "Siêu lớn",
-        "extra_huge": "Khổng lồ",
-        "above": "Trên",
-        "below": "Dưới",
-        "hide": "Ẩn",
-        "list": "Danh sách",
-        "three_quarters": "Ba phần tư"
-      },
-      "labels": {
-        "overlayg": "Nhóm lớp phủ",
-        "newsletter": "Bản tin",
-        "newsletter_info": "Địa chỉ email của khách hàng đăng ký sẽ được thêm vào [danh sách khách hàng] \"đồng ý nhận tin tiếp thị\" (/admin/customers?query=&amp;accepts_marketing=1).",
-        "cookies": "Cookie",
-        "cookies_info": "Cửa sổ bật lên cookie sẽ chỉ hiển thị nếu dữ liệu khách hàng được đặt để thu thập sau khi có sự đồng ý. [Tìm hiểu thêm] (https://borders.helpscoutdocs.com/article/755-popovers).",
-        "popovers": "Cửa sổ bật lên",
-        "button": "Nút",
-        "button_url": "Liên kết nút",
-        "button_text": "Nhãn nút",
-        "show_filters_as": "Hiển thị bộ lọc dưới dạng",
-        "options": {
-          "option_1": "Thanh bên",
-          "option_2": "Danh sách",
-          "option_8": "Một nửa",
-          "option_9": "Hai phần ba"
-        },
-        "spacing": "Giãn dòng văn bản",
-        "email": "Email",
-        "collection_navigation": "Điều hướng bộ sưu tập",
-        "show_collection_image": "Hiển thị hình ảnh bộ sưu tập",
-        "show_collection_image_info": "Nếu bộ sưu tập không có hình ảnh, hình ảnh nổi bật của sản phẩm đầu tiên sẽ được dùng",
-        "rotating_images": "Xoay hình ảnh",
-        "rotating_speed": "Tốc độ xoay",
-        "comment_size_limit": "Giới hạn kích thước bình luận",
-        "article_meta": "Thẻ meta của bài viết",
-        "text": "Văn bản",
-        "tabs": "Tab",
-        "tab_1": "Tab 1",
-        "tab_2": "Tab 2",
-        "tab_3": "Tab 3",
-        "section_footer": "Chân trang của phần",
-        "image_text": "Văn bản trong hình ảnh",
-        "image_alignment": "Cách căn chỉnh hình ảnh",
-        "desktop_layout": "Bố cục trên máy tính",
-        "show_tags": "Hiển thị thẻ",
-        "show_date": "Hiển thị ngày",
-        "show_comments": "Hiển thị bình luận",
-        "show_author": "Hiển thị tác giả",
-        "show_excerpt": "Show excerpt",
-        "details": "Chi tiết",
-        "number_of_posts": "Số bài viết",
-        "content": "Nội dung",
-        "content_alignment": "Cách căn chỉnh nội dung",
-        "content_width": "Chiều rộng nội dung",
-        "show_image": "Hiển thị hình ảnh",
-        "show_products_number": "Hiển thị số sản phẩm",
-        "show_link_to_collections": "Hiển thị liên kết đến tất cả các bộ sưu tập",
-        "centered_content": "Nội dung căn giữa",
-        "media_aspect_ratio": "Tỷ lệ khung hình phương tiện",
-        "media_position_on_desktop": "Vị trí phương tiện trên máy tính",
-        "media_position_on_mobile": "Vị trí phương tiện trên di động",
-        "media_shape": "Hình dạng phương tiện",
-        "media_shape_options": {
-          "option_0": "Không có",
-          "option_1": "Bo tròn cạnh trên",
-          "option_2": "Bo tròn cạnh phải",
-          "option_3": "Bo tròn cạnh dưới",
-          "option_4": "Bo tròn cạnh trái",
-          "option_5": "Bo tròn toàn bộ"
-        },
-        "image_overlay": "Lớp phủ hình ảnh",
-        "media_overlay": "Lớp phủ phương tiện",
-        "media_overlay_opacity": "Độ mờ của lớp phủ",
-        "fill_height_with_media": "Lấp đầy toàn bộ chiều cao bằng phương tiện",
-        "overlap_media": "Chồng chéo nội dung trên máy tính",
-        "media": "Phương tiện",
-        "container": "Vùng chứa",
-        "header": "Tiêu đề",
-        "grid": "Lưới",
-        "hide_image_icon": "Ẩn hình ảnh/biểu tượng",
-        "buttons": "Nút",
-        "breadcrumbs": "Thanh địa chỉ",
-        "animations": "Hình động",
-        "text_style": "Kiểu văn bản",
-        "text_size": "Cỡ chữ",
-        "content_text_size": "Content text size",
-        "settings": "Cài đặt",
-        "truncate_testimonial_words": "Cắt bớt lời chứng thực (từ)",
-        "image_cropped": "Hình ảnh sẽ được cắt để lấp đầy toàn bộ chiều cao của màn hình.",
-        "hide_section": "Ẩn phần nếu không có nội dung động",
-        "show_cart": "Hiển thị giỏ hàng",
-        "center_logo_image_on_mobile": "Đặt hình ảnh logo ở chính giữa trên di động",
-        "center_logo_image_on_mobile_info": "Chỉ hoạt động với cách căn chỉnh tiêu đề ở chính giữa",
-        "custom_image_info": "Nên dùng tệp .jpg 1200 x 1200px."
-      },
-      "typography": {
-        "letter_spacing": {
-          "heading": "Giãn cách giữa chữ cái"
-        }
-      },
-      "product_grid": {
-        "thumbnail": "Hình thu nhỏ phương tiện",
-        "grid": "Thiết kế lưới sản phẩm",
-        "quick_buy": "Thẻ mua nhanh",
-        "quick_buy_info": "Thêm nút \"thêm vào giỏ hàng\" ngay lập tức. Nếu có nhiều mẫu mã, sản phẩm sẽ hiển thị thẻ \"mua nhanh\".",
-        "animations": {
-          "label": "Hình động khi di chuột qua",
-          "option_1": "Không có",
-          "option_2a": "Phóng to",
-          "option_2b": "Thu nhỏ",
-          "option_3": "Hình ảnh phụ",
-          "option_4": "Lặp lại (kiểu 1)",
-          "option_5": "Lặp lại (kiểu 2)"
-        },
-        "locations": {
-          "button": "Vị trí nút mua nhanh",
-          "badges": "Vị trí huy hiệu"
-        },
-        "extra_caption": {
-          "label": "Chú thích động",
-          "info": "Chủ đề này cho phép bạn thêm chú thích bổ sung có nội dung động. [Tìm hiểu thêm] (https://borders.helpscoutdocs.com/article/758-product-grid).",
-          "position": {
-            "label": "Vị trí",
-            "option_1": "Trên tiêu đề",
-            "option_2": "Dưới tiêu đề"
-          }
-        }
-      },
-      "product_card": {
-        "badges": {
-          "settings": {
-            "discount_badge_option__3": "Số tiền tiết kiệm được"
-          }
-        }
-      },
-      "embellishments": {
-        "image_loading": {
-          "label": "Hình ảnh xuất hiện khi đang tải hình ảnh",
-          "option_2": "Điểm ảnh",
-          "option_3": "Màu đồng nhất",
-          "option_4": "Không có"
-        },
-        "image_animations": {
-          "label": "Hình động khi di chuột qua hình ảnh",
-          "info": "Áp dụng cho một số hình ảnh có liên kết (trừ các mặt hàng sản phẩm)."
-        },
-        "text_links": {
-          "name": "Liên kết văn bản"
-        },
-        "text_underline": {
-          "label": "Hiệu ứng khi di chuột qua",
-          "option_1": "Nêu bật (màu nhấn)",
-          "option_2": "Gạch dưới (màu văn bản)",
-          "option_3": "In nghiêng"
-        },
-        "link_arrow": {
-          "label": "Hiển thị mũi tên khi di chuột",
-          "info": "Đối với các liên kết trong menu phụ, ngăn và một vài phần khác."
-        },
-        "card_hover": {
-          "label": "Hiệu ứng di chuột qua thẻ",
-          "option_1": "Không có",
-          "option_2": "Màu nhấn"
-        },
-        "parallax": {
-          "label": "Hiệu ứng khi cuộn",
-          "option_1": "Tạo hiệu ứng động khi hiển thị phần cụ thể",
-          "option_2": "Thêm khả năng thu phóng tinh tế vào hình ảnh",
-          "mobile_info": "Hiệu ứng không hoạt động trên thiết bị di động vì lý do hiệu suất."
-        }
-      },
-      "info_messages": {
-        "fill_height_with_media": "Phương tiện sẽ cắt để lấp đầy toàn bộ chiều cao của thẻ trên máy tính. Trên di động, phương tiện sẽ luôn hiển thị đầy đủ."
-      },
-      "borders": {
-        "name": "Đường viền",
-        "show": "Hiển thị đường viền",
-        "border_color": "Màu đường viền",
-        "border_width": "Chiều rộng đường viền",
-        "border_style": {
-          "label": "Kiểu đường viền",
-          "option_1": "Đồng nhất",
-          "option_2": "Đứt nét",
-          "option_3": "Chấm"
-        },
-        "border_padding": "Thêm phần đệm vào đường viền",
-        "remove": {
-          "hide_borders": "Ẩn đường viền",
-          "hide_section_title_border": "Ẩn đường viền tiêu đề",
-          "hide_section_bottom_border": "Ẩn đường viền dưới dùng của phần",
-          "padding": "Xóa phần đệm bên trong",
-          "radius": "Xóa bán kính đường viền",
-          "padding_and_border": "Xóa phần đệm bên trong và bán kính đường viền"
-        }
-      },
-      "colors": {
-        "header_section": "Thiết kế phần",
-        "header_inner": "Thiết kế nội dung bên trong",
-        "header_block": "Thiết kế khối",
-        "options": {
-          "body_background": "Nền của phần nội dung chính",
-          "foreground": "Mặt trước"
-        }
-      },
-      "layout_labels": {
-        "mobile_layout": "Bố cục di động",
-        "style": "Kiểu",
-        "layout": "Bố cục",
-        "content": "Nội dung",
-        "section_heading": {
-          "label": "Tiêu đề phần"
-        },
-        "section_heading_navigation": {
-          "label": "Hiển thị các thành phần điều hướng thanh trượt bên trong trên máy tính",
-          "info": "Trên thiết bị di động, điều hướng thanh trượt sẽ luôn hiển thị bên dưới phần"
-        },
-        "none": "Không có"
-      },
-      "icons": {
-        "no_icon": "Không có biểu tượng",
-        "value": "quả-địa-cầu",
-        "earth_globe": "Quả địa cầu",
-        "flag": "Cờ",
-        "helpline": "Đường dây trợ giúp",
-        "like_hand": "Bàn tay thích",
-        "map_marker": "Điểm đánh dấu trên bản đồ",
-        "security_shield": "Lá chắn an ninh",
-        "star": "Sao",
-        "appointment": "Cuộc hẹn",
-        "archive_box": "Hộp lưu trữ",
-        "box": "Hộp",
-        "checkout_cart": "Giỏ hàng thanh toán",
-        "currency": "Tiền tệ",
-        "delivery": "Giao hàng",
-        "delivery_time": "Thời gian giao hàng",
-        "giftbox": "Hộp quà",
-        "label": "Nhãn",
-        "open_24_hours": "Mở cửa 24 giờ",
-        "open_box": "Hộp mở",
-        "paper_bag": "Túi giấy",
-        "shipping_truck": "Xe tải vận chuyển",
-        "store": "Cửa hàng",
-        "time": "Thời gian",
-        "time_limit": "Giới hạn thời gian",
-        "wallet": "Ví",
-        "group": {
-          "commerce": "Thương mại",
-          "business": "Kinh doanh"
-        }
-      },
-      "aspect_ratio": {
-        "label": "Tỷ lệ khung hình",
-        "label_minimum": "Tỷ lệ khung hình tối thiểu",
-        "landscape": "Ngang (16:9)",
-        "standard": "Tiêu chuẩn (3:2)",
-        "wide": "Rộng (2:1)",
-        "ultra_wide": "Siêu rộng (21:9)"
-      },
-      "cart": {
-        "other_settings": "Chức năng",
-        "cart_actions": {
-          "label": "Hành động với giỏ hàng dạng ngăn",
-          "option_1": "Hiển thị nút \"xem giỏ hàng\"",
-          "option_2": "Hiển thị nút \"thanh toán\"",
-          "option_3": "Hiển thị cả hai"
-        },
-        "checkout_buttons_info": "Các nút thanh toán nhanh chỉ chạy vào lần tải trang ban đầu, nên sẽ biến mất sau khi có bất kỳ hoạt động tương tác nào với giỏ hàng.",
-        "recommendations": "Đề xuất giỏ hàng",
-        "recommendations_info": "Đề xuất sản phẩm do Shopify tự động tuyển chọn. Để tinh chỉnh danh sách này, hãy thêm ứng dụng Search & Discovery. [Tìm hiểu thêm] (https://help.shopify.com/manual/online-store/search-and-discovery/product-recommendations)"
-      },
-      "buttons_forms": {
-        "name": "Nút & mẫu",
-        "border_radius": {
-          "label": "Độ tròn góc",
-          "option_1": "Không có",
-          "option_2": "Hơi bo tròn",
-          "option_3": "Bo tròn",
-          "option_4": "Bo tròn toàn bộ"
-        },
-        "text_transform": "Dùng nhãn viết hoa cho nút"
-      }
-    }
-  },
-  "footer-menu-items": {
-    "open_links_in_new_window": "Mở liên kết trong cửa sổ mới",
-    "language_country_selector": {
-      "name": "Bộ chọn ngôn ngữ và quốc gia"
-    }
   }
 }

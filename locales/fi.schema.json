@@ -8,73 +8,6 @@
  * ------------------------------------------------------------
  */
 {
-  "sections-categories": {
-    "promotions": "Kampanjat",
-    "products": "Tuotteet",
-    "content": "Sisältö",
-    "brand-trust": "Brändiluottamus",
-    "media-galleries": "Media ja galleriat",
-    "storytelling": "Tarinankerronta",
-    "custom": "Mukautettu",
-    "forms": "Lomakkeet",
-    "layout": "Asettelu",
-    "collections": "Kokoelmat",
-    "presets": {
-      "media_collage": "Mediakollaasi",
-      "text_cards_collage": "Tekstikorttikollaasi",
-      "flex_promotion_cards": "Joustavat kampanjakortit",
-      "promotion_slider": "Kampanjaslideri",
-      "search_bar": "Hakupalkki",
-      "rich_text_with_image": "Rikastettu teksti ja kuva",
-      "fullwidth_text_banner": "Koko leveydeltä tekstiä -banneri",
-      "heading_text": "Otsikko ja teksti",
-      "logo_list": "Logolista",
-      "logo": "Logo",
-      "fullwidth_media_with_text": "Täysleveä media ja teksti",
-      "faq": "Usein kysytyt kysymykset",
-      "events_calendar": "Tapahtumakalenteri"
-    }
-  },
-  "sections-visibility": {
-    "label": "Osion näkyvyys",
-    "options": {
-      "always": "Näytä aina",
-      "mobile": "Näytä vain mobiilissa",
-      "desktop": "Näytä vain työpöydällä"
-    }
-  },
-  "flex-cards": {
-    "header": "Joustavat kortit",
-    "settings": {
-      "height": {
-        "desktop": "Median korkeus työpöydällä",
-        "auto": "Säilytä median korkeus mobiilissa",
-        "mobile": "Median korkeus mobiilissa"
-      },
-      "image_visibility": "Älä näytä mediaa",
-      "enhance_first_image": "Paranna ensimmäistä kuvaa",
-      "star-rating": {
-        "name": "Tähtiarviointi",
-        "color": "Tähden väri"
-      }
-    }
-  },
-  "notes-discounts": {
-    "header": "Muistiinpanot ja alennukset",
-    "show_discount_code": {
-      "label": "Ota ostoskorin alennukset käyttöön",
-      "text": "Alennusteksti",
-      "placeholder": "Alennuskoodi",
-      "collapsible": "Tee muistiinpano- ja alennuskentistä laskettavat ostoskorin laatikossa"
-    }
-  },
-  "back-in-stock-alert": {
-    "header": "Ilmoitus saatavuudesta",
-    "content": "Kaupan omistaja saa sähköpostin, kun asiakas täyttää tämän lomakkeen. Kaupan omistajan täytyy ilmoittaa asiakkaalle manuaalisesti, kun tuote on jälleen saatavilla.",
-    "info": "Tämä saatavuusilmoituslomake näkyy, kun tuote on loppunut varastosta.",
-    "succcess_message": "Onnistumisviesti",
-    "email_message": "Sähköpostiviesti"
-  },
   "theme_blocks": {
     "group": {
       "name": "Sisältöryhmä"
@@ -254,11 +187,10 @@
     "sticky_atc_style_floating": "Floating"
   },
   "performance": {
-    "header": "SEO & Muut asetukset",
+    "header": "SEO & suorituskyky",
     "name": "Suorituskyky",
     "label": "Esilataa linkit hiiren ollessa päällä",
-    "info": "Lisää sivujen koetun latausnopeuden.",
-    "slider_pagination": "Näytä sivutus liukuelementtien sisällä"
+    "info": "Lisää sivujen koetun latausnopeuden."
   },
   "recently_viewed": {
     "enable_recently_viewed_products": "Ota käyttöön äskettäin katsotut tuotteet",
@@ -357,7 +289,7 @@
           "label": "Median kuvasuhde"
         },
         "show_secondary_image": {
-          "label": "Näytä toinen tuotemedia, kun hiiren osoitin viedään päälle"
+          "label": "Näytä toinen tuotemedia, kun osoitin viedään sen päälle"
         },
         "enhance_featured_products": {
           "label": "Korosta esittelyssä olevia tuotteita",
@@ -1458,8 +1390,7 @@
       "cart_upsell": {
         "name": "Yksittäinen tuotesuositus",
         "product": "Tuote",
-        "info": "Dynaamiset suositukset perustuvat tuotteisiin ostoskorissasi. Ne muuttuvat ja paranevat ajan mittaan. [Lue lisää](https://help.shopify.com/en/manual/online-store/storefront-search/search-and-discovery-recommendations)",
-        "product_info": "Vain tuotteet, joista on yksi muunnelma, näyttävät \"pikaosto\"-painikkeen."
+        "info": "Dynaamiset suositukset perustuvat tuotteisiin ostoskorissasi. Ne muuttuvat ja paranevat ajan mittaan. [Lue lisää](https://help.shopify.com/en/themes/development/recommended-products)"
       },
       "gift_wrapping": {
         "name": "Lahjapaketointi",
@@ -1646,6 +1577,10 @@
             "options__3": "Aina näkyvissä",
             "show_on_mobile": "Näytä mobiililaitteilla"
           }
+        },
+        "borders": {
+          "label": "Reunusten peittävyys",
+          "info": "Reunukset on suunniteltu jakajaksi osien välillä, ja niiden väri on sama kuin tekstillä."
         }
       },
       "sections": {
@@ -1667,7 +1602,8 @@
                   "label": "Näytä mallistokuvat",
                   "info": "Sovellettavissa vain, jos ylätason tuote on mallisto."
                 }
-              }
+              },
+              "info_2": "Tämä valikko tukee vain yhtä alivalikkojen kokonaisuutta."
             },
             "promotional_block": {
               "name": "Kampanja-alue",
@@ -1712,6 +1648,10 @@
               "name": "Valikko",
               "label": "Valikko"
             }
+          },
+          "custom-icon": {
+            "label": "Mukautettu kuvake",
+            "info": "Vaaditaan 128 × 128 pikselin .png"
           }
         },
         "main-product": {
@@ -1754,7 +1694,261 @@
             "countdown_timezone": "Aikavyöhyke",
             "size": "Mainospalkin korkeus"
           }
+        },
+        "testimonials": {
+          "custom_avatar": {
+            "label": "Näytä tekijän kuvake",
+            "info": "Vaaditaan 140 × 140 .png"
+          },
+          "mobile_layout": {
+            "header": "Asettelu mobiililaitteissa",
+            "label": "Muuta mobiililaitteissa vaakasuoraksi liukusäätimeksi"
+          }
+        },
+        "collection-slider": {
+          "name": "Esittelyssä olevan kokoelman liukusäädin"
+        },
+        "rich-text": {
+          "overlay": "Näytä kuvan kerroskuva",
+          "image_position": "Kuvan sijainti"
+        },
+        "heading": {
+          "settings": {
+            "text_size": {
+              "label": "Otsikon koko",
+              "options__1": {
+                "label": "Tavanomainen"
+              },
+              "options__2": {
+                "label": "Suuri"
+              },
+              "options__3": {
+                "label": "Pieni"
+              }
+            },
+            "line": {
+              "name": "Vaakasuora viiva"
+            }
+          }
+        },
+        "image-with-text": {
+          "settings": {
+            "image_height": {
+              "label": "Kuvan korkeus",
+              "options__1": "Puolet",
+              "options__2": "Täysi korkeus"
+            },
+            "overlay": {
+              "label": "Kuvan kerroskuva"
+            }
+          }
+        },
+        "apps": {
+          "settings": {
+            "padding": "Ei täyttöä"
+          }
+        },
+        "video-background": {
+          "settings": {
+            "overlay": "Videon kerroskuva"
+          }
+        },
+        "popup": {
+          "settings": {
+            "image": {
+              "header": "Kuva",
+              "label": "Kuva",
+              "info": "960 × 1 200 pikseliä .jpg suositeltu",
+              "link": "Kuvan linkki",
+              "show_on_mobile": "Näytä kuva mobiililaitteissa"
+            }
+          }
+        },
+        "promotions": {
+          "names": {
+            "home": "Kotisivun kampanjan mainospalkki",
+            "product": "Tuotesivun kampanjan mainospalkki",
+            "cart": "Ostoskorisivun kampanjan mainospalkki"
+          },
+          "settings": {
+            "show": "Näytä mainospalkki",
+            "link": "Linkki",
+            "link_info": "Linkki muuttuu toiminto-objektiksi, jos se on tuote tai kokoelma.",
+            "background": "Taustaväri",
+            "text": "Tekstin väri",
+            "product_info": "Tämä teema voi näyttää yksilöllistä sisältöä yksittäisille tuotesivuille. [Lue lisää](https://shopify-support.krownthemes.com/article/864-split-product-page#Setup-unique-promotions-for-product-pages-Sk1AS)"
+          }
+        },
+        "main-collection-page": {
+          "name": "Mallistosivu",
+          "settings": {
+            "banner": {
+              "name": "Malliston mainospalkki",
+              "show": "Näytä kokoelman mainospalkki"
+            },
+            "product_grid": {
+              "name": "Tuoteruudukko",
+              "products_per_row": "Tuoterivit"
+            },
+            "pagination_style": {
+              "label": "Sivutustyyli",
+              "options__1": "Huomaamaton",
+              "options__2": "Klassinen"
+            },
+            "desktop_layout": {
+              "label": "Asettelu tietokoneella",
+              "options__1": "Jaettu näyttö",
+              "options__2": "Täysleveä",
+              "info": "Mobiililaitteissa asetteluna on aina koko leveys"
+            },
+            "mobile_layout": {
+              "overlay_background": "Kuvan kerroskuvan tausta",
+              "overlay_text": "Kuvan kerroskuvan teksti",
+              "info": "Valinnainen värinhallinta sitä varten, kun kokoelman kuvia näytetään tekstin takana"
+            }
+          }
+        },
+        "main-collection-navigation": {
+          "name": "Liikkuminen kokoelmassa",
+          "settings": {
+            "style": {
+              "label": "Asettelu",
+              "options__1": "Jaettu näyttö",
+              "options__2": "Täysleveä",
+              "info": "Vierekkäiset kokoelmat näytetään vain, jos niitä on olemassa"
+            },
+            "show_image": {
+              "label": "Näytä malliston kuva",
+              "info": "Jos kokoelmalla ei ole kuvaa, käytetään ensimmäisen tuotteen esittelyssä olevaa kuvaa"
+            }
+          }
+        },
+        "main-page": {
+          "name": "Pääsivu"
+        },
+        "main-404": {
+          "name": "Pääasiallinen 404-virheilmoitus"
+        },
+        "main-contact-page": {
+          "name": "Yhteystietosivu"
+        },
+        "main-blog-page": {
+          "name": "Blogisivu"
+        },
+        "main-article-page": {
+          "settings": {
+            "layout": {
+              "label": "Asettelu",
+              "options__1": "Kuva tekstin takana",
+              "options__2": "Älä näytä kuvaa",
+              "options__3": "Kuva ilman tekstiä",
+              "groups__1": "Nimi vasemmalla",
+              "groups__2": "Nimi oikealla",
+              "info": "Mobiililaitteissa kuva on koko rivin levyinen, mutta tekstiasetukset säilytetään."
+            },
+            "information": {
+              "header": "Artikkelin tiedot"
+            }
+          }
+        },
+        "gift-card": {
+          "name": "Lahjakortti",
+          "logo_width": "Logokuvan korkeus"
+        },
+        "map": {
+          "name": "Kartta",
+          "settings": {
+            "address_label": "Osoite ja aukioloajat",
+            "map": {
+              "enable": "Ota kartta käyttöön",
+              "address": "Kartan osoite",
+              "api": {
+                "label": "Google Mapsin ohjelmointirajapinnan avain",
+                "info": "Jos haluat näyttää kartan, sinun on rekisteröitävä [Google Mapsin ohjelmointirajapinnan avain](http://shopify-support.krownthemes.com/article/385-generate-an-api-key-for-google-maps)."
+              },
+              "image": {
+                "label": "Kuva",
+                "info": "Näytetään, jos karttaa ei onnistuta lataamaan."
+              },
+              "style": {
+                "label": "Kartan tyyli",
+                "options__1": "Vaalea",
+                "options__2": "Tumma"
+              },
+              "marker": {
+                "label": "Mukautettu karttaneula",
+                "info": "240 × 240 pikselin kokoinen läpinäkyvä PNG-kuva"
+              }
+            }
+          }
+        },
+        "split-screen-slider": {
+          "name": "Diaesitys",
+          "settings": {
+            "colors": {
+              "background": {
+                "label": "Mukautettu taustaväri",
+                "info": "Vain jaetun näytön asetteluun"
+              },
+              "text": "Mukautettu tekstin väri",
+              "overlay": {
+                "label": "Kuvan kerroskuva",
+                "info": "Vain koko leveyden asetteluun"
+              }
+            },
+            "desktop_layout": {
+              "header": "Asettelu tietokoneella",
+              "label": "Tekstin asema (jaetun näytön asettelu)",
+              "options__1": "Vasemmalle",
+              "options__2": "Oikealle"
+            },
+            "mobile_layout": {
+              "header": "Asettelu mobiililaitteissa",
+              "info": "Mobiililaitteissa vieritysliukusäädin vaihtuu vaakasuoraan pyyhkäistäväksi liukusäätimeksi.",
+              "height": {
+                "label": "Liukusäätimen korkeus",
+                "options__1": "Täysi",
+                "options__2": "Suuri",
+                "options__3": "Pieni"
+              }
+            },
+            "typography": {
+              "header": "Typografia",
+              "headings_size": "Otsikoiden koko"
+            }
+          },
+          "blocks": {
+            "slide": {
+              "name": "Dia",
+              "settings": {
+                "tagline": "Tunnuslause",
+                "video": {
+                  "label": "Videon URL-osoite (.mp4-tiedosto)",
+                  "info": "Anna myös varakuva, joka näytetään, mikäli videota ei onnistuta toistamaan."
+                },
+                "image": {
+                  "label": "Kuva",
+                  "info": "On parasta käyttää neliönmuotoista kuvaa jaetun näytön tyylissä ja vaakasuunnassa olevaa kuvaa koko leveyden tyylissä."
+                },
+                "mobile_image": {
+                  "label": "Mobiilikuva",
+                  "info": "Mobiililaitteissa näytettävä vaihtoehtoinen kuva"
+                }
+              }
+            }
+          }
+        },
+        "blog-posts": {
+          "settings": {
+            "mobile_layout": "Muuttuu vaakasuoraan pyyhkäistäväksi liukusäätimeksi",
+            "slider_colors": "Mobiililaitteissa teksti on kuvan päällä. Voit tässä tapauksessa valita mukautetut värit paremman näkyvyyden saamiseksi."
+          }
         }
+      },
+      "product-header-extra": {
+        "name": "Paikka mobiililaitteissa",
+        "label": "Tuotegallerian yläpuolella",
+        "info": "Voit valita mobiililaitteiden kohdalla, näytetäänkö tuoteotsikko tuotegallerian yläpuolella."
       }
     },
     "main-cart-footer": {
@@ -1830,8 +2024,7 @@
           "options__6": {
             "label": "Tuotteiden lukumäärä pienestä suureen"
           }
-        },
-        "items_per_row": "Tuotteiden määrä rivillä"
+        }
       }
     },
     "sidebar": {
@@ -2020,7 +2213,7 @@
       }
     },
     "image-with-text": {
-      "name": "Kuva, jossa tekstiä",
+      "name": "Kuvat, joissa tekstiä",
       "blocks": {
         "image": {
           "name": "Kuva, jossa tekstiä",
@@ -2237,9 +2430,7 @@
       }
     },
     "image": {
-      "name": "Kuva",
-      "mobile_image": "Mobiilikuva (valinnainen)",
-      "fullwidth": "Koko leveys"
+      "name": "Kuva"
     },
     "apps": {
       "name": "Sovellukset",
@@ -2566,7 +2757,7 @@
       }
     },
     "main-article": {
-      "name": "Blogijulkaisu",
+      "name": "Artikkelisivu",
       "blocks": {
         "featured_image": {
           "name": "Esittelyssä oleva kuva",
@@ -2607,6 +2798,9 @@
         },
         "blog_navigation": {
           "name": "Viereisten julkaisujen linkit"
+        },
+        "tags": {
+          "label": "Artikkelin tunnisteet"
         }
       }
     },
@@ -2739,7 +2933,7 @@
         },
         "header__1": {
           "content": "Tuotesuositukset",
-          "info": "Dynaamiset suositukset käyttävät tilaus- ja tuotetietoja muuttuakseen ja parantuakseen ajan mittaan. [Lue lisää](https://help.shopify.com/en/manual/online-store/storefront-search/search-and-discovery-recommendations)"
+          "info": "Dynaamiset suositukset käyttävät tilaus- ja tuotetietoja muuttuakseen ja parantuakseen ajan mittaan. [Lue lisää](https://help.shopify.com/en/themes/development/recommended-products)"
         }
       }
     },
@@ -3049,6 +3243,9 @@
           }
         }
       }
+    },
+    "cookies": {
+      "cookies_info": "The cookies popover will only be visible if it customer data is set to be collected after consent. [Learn more](https://shopify-support.krownthemes.com/article/790-cookies-popup)."
     }
   },
   "color-schemes": {
@@ -3058,677 +3255,5 @@
     "default_info": "Used to set colors for account pages, 404 pages, and other pages or sections without color scheme settings.",
     "drawers": "Modals/drawers",
     "other": "Other colors"
-  },
-  "1-2-0": {
-    "section_titles": {
-      "header": "Sisäsivut",
-      "info": "Osion otsikoiden koko eroaa sisäsivuilla kotisivuun verrattuna",
-      "label": "Tekstin koko sisäsivuilla"
-    },
-    "sliders": {
-      "header": "Sliders",
-      "label": "Show scroll hint",
-      "info": "Show a small portion of the last item to indicate that the content is scrollable."
-    },
-    "content_toggles": {
-      "invert": "Käännä värimaailma valituissa kytkimissä"
-    },
-    "mobile_text_size": {
-      "label": "Mobiilitekstin koko"
-    },
-    "hide_image_on_mobile": {
-      "label": "Piilota kuva mobiililaitteessa"
-    },
-    "invert": "Kääntää"
-  },
-  "raw-extra-words": {
-    "limit_inner_border": "Limit inner border width to 1px",
-    "go_to_top": "Siirry ylös",
-    "rotating-badges": {
-      "name": "Pyörivät merkit",
-      "block": {
-        "name": "Merkki",
-        "settings": {
-          "text_info": "Teksti lyhennetään alla olevan maksimimerkkimäärän asetuksen mukaan.",
-          "max_characters": {
-            "label": "Maksimimerkkimäärä",
-            "info": "Merkin koko määräytyy käytettyjen merkkien määrän perusteella."
-          },
-          "characters_spacing": "Merkkien välinen tila",
-          "border": {
-            "single": "Yksinkertainen",
-            "double": "Kaksois"
-          },
-          "rotation_direction": "Pyörimissuunta",
-          "text_scale": "Tekstin mittakaava",
-          "badge_scale": "Merkin mittakaava"
-        }
-      }
-    },
-    "new_schema": {
-      "container_margins_horizontal": "Vaakasuora marginaali",
-      "container_margins_vertical": "Pystysuora marginaali",
-      "remove_margin_on_mobile": "Poista marginaalit mobiililaitteissa",
-      "grid_inner_padding": {
-        "label": "Sisätäyte"
-      },
-      "boxed_layout": {
-        "label": "Keskitetty kiinteän leveyden asettelu",
-        "info": "Rajoittaa kehyksen leveyden enintään 1360 pikseliin."
-      },
-      "borders": {
-        "container": "Pääkehys",
-        "sections": "Osioiden jakajat",
-        "header": "Valikkokohdat",
-        "drawers": "Modaalit/laatikot",
-        "drawers_info": "Poista laatikoiden reunukset käytöstä",
-        "grid": "Ruudukon kohteet",
-        "primary": "Ensisijaiset reunukset",
-        "primary_info": "Käytetään kaikenlaisissa ruudukoissa ja sisäjakajina laatikoiden / valikoiden sisällä.",
-        "primary_width_info": "Ensisijaisen reunuksen leveys ei saa ylittää toissijaisen reunuksen leveyttä.",
-        "secondary": "Toissijaiset reunukset",
-        "secondary_info": "Käytetään osioiden erottamiseen toisistaan ja pääreunuksina laatikoiden / valikoiden ympärillä.",
-        "border_padding": {
-          "horizontal": "Lisää täyte vaakasuoriin reunuksiin",
-          "vertical": "Lisää täyte pystysuoriin reunuksiin",
-          "custom_values": {
-            "option_1": "Ei koskaan",
-            "option_2": "Pääsisältöalue",
-            "option_3": "Kaikkialla"
-          }
-        }
-      },
-      "border_radius": "Reunuksen säde",
-      "border_radius_info": "Reunuksen säde koskee vain elementtejä, joilla on tausta.",
-      "section_headings": "Osioiden otsikot",
-      "page_titles": "Sivuotsikot",
-      "bottom_padding": "Alatäyte",
-      "top_padding": "Ylätäyte",
-      "text_font": "Tekstin kirjasinlaji",
-      "title_font": "Otsikon kirjasinlaji",
-      "bold_text": "Tekstin paksuus (lihavoitu)",
-      "bold_title": "Title weight (bold)",
-      "italic_text": "Tekstin tyyli (kursivoitu)",
-      "text_transform": "Tekstimuunnos (isot kirjaimet)",
-      "heading_text_size": "Heading size",
-      "heading_text_weight": "Heading weight (bold)",
-      "behaviour": "Käyttäytyminen",
-      "design": "Design",
-      "columns": "Sarakkeet",
-      "rows": "Rivit",
-      "hide_icons": "Piilota kuvakkeet",
-      "hide_media": "Piilota media",
-      "media_height_info": "Media rajautuu täyttämään kortin koko korkeuden työpöydällä. Mobiililaitteissa media käyttää annettua kuvasuhdetta.",
-      "custom_border_radius": {
-        "name": "Mukautettu reunuksen säde",
-        "top_left": "Ylhäällä vasemmalla",
-        "top_right": "Ylhäällä oikealla",
-        "bottom_right": "Alhaalla oikealla",
-        "bottom_left": "Alhaalla vasemmalla"
-      },
-      "buttons_size": "Painikkeen koko",
-      "buttons_border_width": "Painikkeiden reunusten koko",
-      "button_hover": {
-        "label": "Painike vie hiiren osoittimen päälle",
-        "option_1": "Nuoli",
-        "option_2": "Aksentti"
-      },
-      "alignment": "Kohdistus"
-    },
-    "sections": {
-      "headings": {
-        "alignment": {
-          "option_1": "Vasen",
-          "option_2": "Keski",
-          "option_3": "Oikea"
-        }
-      },
-      "main-product-page": {
-        "settings": {
-          "gallery": {
-            "header": "Tuotegalleria",
-            "layout": "Tyyli ja asettelu",
-            "layout_info": "Oletusarvo 1 sarakkeen liukusäädin mobiililaitteissa",
-            "style_scroll": "Selaa",
-            "style_slider": "Liukusäädin",
-            "mobile_width": "Mobiilimedian leveys",
-            "desktop_width": "Työpöytämedian leveys",
-            "show_thumbnails": "Näytä pikkukuvat",
-            "border_radius": "Median reunuksen säde",
-            "aspect_ratio": "Median kuvasuhde"
-          },
-          "reviews": {
-            "header": "Arvostelut",
-            "info": "Tämä asetus on käytettävissä vain [Shopify Reviews App](https://apps.shopify.com/product-reviews) -sovellusta varten.",
-            "label": "Arvostelusovellus",
-            "default_option": "Oletus",
-            "color": "Arvostelumerkin väri"
-          },
-          "functionality": {
-            "header": "Toiminto"
-          }
-        }
-      },
-      "product_grid": {
-        "blocks": {
-          "quick_buy": {
-            "settings": {
-              "style": {
-                "label": "Muunnelmien tyyli"
-              },
-              "color_swatches": {
-                "name": "Värimallit",
-                "label": "Näytä värimallit",
-                "info": "Tämä teema näyttää värimuunnelmien värimallit. [Lue lisää] (https://borders.helpscoutdocs.com/article/756-color-swatches)"
-              },
-              "color_swatches_label": {
-                "label": "Värimallien vaihtoehtojen nimet",
-                "info": "Kirjoita useiden vaihtoehtojen nimet (pieniä kirjaimia, pilkuilla erotettuina), joista haluat tehdä värimalleja."
-              },
-              "variant_default": {
-                "label": "Valitse oletusarvoisesti ensimmäinen käytettävissä oleva muunnelma",
-                "info": "Jos valintaa ei tehdä, käyttäjän on valittava käytettävissä oleva muunnelma ennen ostamista."
-              },
-              "unavailable_variants": {
-                "label": "Käsittele ei ole saatavilla olevat muunnelmat",
-                "option_1": "Piilota",
-                "option_2": "Poista käytöstä",
-                "option_3": "Näytä"
-              }
-            }
-          }
-        }
-      },
-      "collections": {
-        "name": "Kokoelmasivu",
-        "banner": {
-          "name": "Kokoelman kuvabannerin design",
-          "info": "Asetukset tulevat voimaan vain, kun kokoelmassa on esillä oleva kuva.",
-          "settings": {
-            "height": "Bannerin korkeus"
-          }
-        },
-        "description": {
-          "name": "Kokoelman kuvaus",
-          "info": "Tämä osio näkyy vain, jos kokoelmalla on kuvaus."
-        },
-        "promo": {
-          "name": "Mainoskortti",
-          "settings": {
-            "position_in_results": "Sijoitus tuloksissa",
-            "position_in_results_info": "Lisää mainoksen tuotekortin eteen tähän kohtaan.",
-            "show_on_first_page": "Näytä vain ensimmäisellä sivulla",
-            "hide_on_mobile": "Piilota mobiililaitteilla"
-          }
-        }
-      },
-      "rich-text": {
-        "separate_by_border": "Erota kuva ja teksti reunuksella"
-      },
-      "vertical-slider": {
-        "name": "Pystysuuntainen liukusäädin",
-        "block": "Dia",
-        "settings": {
-          "blending_modes": {
-            "label": "Tekstin sekoitustila",
-            "option_1": "Color dodge",
-            "option_2": "Ero",
-            "option_3": "Poissulkeminen",
-            "option_4": "Plus vaaleampi",
-            "option_5": "Normaali"
-          },
-          "aspect_ratio": {
-            "desktop_label": "Työpöydän kuvasuhde",
-            "mobile_label": "Matkapuhelimen kuvasuhde",
-            "info": "Diojen enimmäiskorkeus on rajoitettu näytön korkeuteen."
-          },
-          "text": {
-            "title": "Otsikon tyyli",
-            "title_heading": "Otsikon otsikkotunniste",
-            "subtitle": "Alaotsikon tyyli",
-            "caption": "Kuvatekstin tyyli",
-            "subtitle_heading": "Alaotsikon otsikkotunniste",
-            "text_padding": "Tekstisisällön täyttö"
-          },
-          "animations": {
-            "disable_zoom": "Poista zoomaustehoste käytöstä",
-            "disable_prlx": "Poista kaikki tehosteet käytöstä",
-            "stack": "Pinoa diat"
-          },
-          "navigation": "Näytä liukusäätimen siirtyminen"
-        }
-      },
-      "main-product": {
-        "blocks": {
-          "tags": {
-            "name": "Kuvakkeet / tunnisteluettelo"
-          },
-          "size_guide": {
-            "header": "Koko-opas",
-            "name": "Koko-oppaan vaihtoehtojen nimet",
-            "info": "Kirjoita useiden vaihtoehtojen nimet (pienet kirjaimet, pilkuilla erotettuina) kohtaan, jossa haluat koko-oppaan näkyvän.",
-            "label": "Koko-oppaan merkintä"
-          },
-          "add_to_cart": {
-            "preorder": "Näytä \"ennakkotilaa\"-painikkeen merkintä",
-            "inventory": "Näytä varastoilmoitukset",
-            "design": "Painikkeiden värimaailma"
-          }
-        },
-        "settings": {
-          "gallery": {
-            "name": "Galleria",
-            "add_borders": "Lisää reunukset mediaan",
-            "borders_info": "Reunukset lisätään vain, kun mediamuotoja ei käytetä.",
-            "parallax": "Lisää parallaksitehoste tuotteen liukusäätimiin"
-          },
-          "content": {
-            "name": "Sisältö",
-            "hide_inner_borders": "Piilota lohkojen väliset reunukset",
-            "hide_gallery_border": "Piilota gallerian ja sisällön välinen reunus"
-          }
-        }
-      },
-      "header": {
-        "settings": {
-          "logo": {
-            "name": "Logo",
-            "desktop_image": "Työpöydän logokuva",
-            "desktop_image_height": "Työpöydän logokuvan enimmäiskorkeus",
-            "mobile_image": "Mobiililaitteen logokuva",
-            "mobile_image_height": "Mobiililaitteen logokuvan enimmäiskorkeus",
-            "mobile_image_info": "Jos et lataa mobiililogoa, käytetään sen sijaan työpöytälogoa."
-          },
-          "layout": {
-            "option_1": "Yksi rivi",
-            "option_2": "Kaksi riviä"
-          },
-          "menu_style": {
-            "label": "Työpöytävalikon tyyli",
-            "option_1": "Klassinen (teksti)",
-            "option_2": "Minimaalinen (laatikko)",
-            "info": "Kun työpöydän asettelu on \"kaksi riviä\" tai mobiililaitteissa tai jos klassinen valikko on liian leveä, klassinen valikko palaa minimaaliseen laatikkoon."
-          },
-          "content": {
-            "search": "Näytä haku",
-            "account": "Näytä tili",
-            "account_info": "Asiakastilit on otettava käyttöön [asiakasasetuksissa.] (/admin/settings/customer_accounts)",
-            "mobile": "Piilotettu mobiililaitteissa"
-          },
-          "content_design": {
-            "label": "Otsikon painikkeet näkyvät muodossa",
-            "info": "Mobiililaitteissa painikkeet näkyvät aina kuvakkeina.",
-            "option_1": "Kuvakkeet",
-            "option_2": "Merkinnät"
-          },
-          "icons_design": {
-            "label": "Painikkeiden asettelu",
-            "option_1": "Kompakti",
-            "option_2": "Normaali"
-          },
-          "custom_padding": "Pidä otsikon täyttö staattisena (älä noudata sisäisen täytteen arvoa)",
-          "menu_design": {
-            "label_menu": "Valikon design",
-            "label_submenu": "Alivalikon design",
-            "submenu_layout": {
-              "label": "Klassinen alivalikon asettelu",
-              "option_1": "Neljä saraketta, pieni teksti",
-              "option_2": "Kaksi saraketta, iso teksti"
-            },
-            "submenu_titles": {
-              "label": "Korosta valikon nimi (suurempi teksti)",
-              "option_1": "Ensimmäisen tason alivalikot",
-              "option_2": "Toisen tason alivalikot"
-            },
-            "arrow_links": "Näytä nuoli, kun viet hiiren alivalikkolinkkien päälle"
-          },
-          "promotion_blocks_info": "Yhdistä tämä lohko valikkokohtaan näyttääksesi tarjoukset sen sisällä. [Lue lisää](https://borders.helpscoutdocs.com/article/757-header#promotion-block)."
-        },
-        "promotion": {
-          "header_1": "Tarjous 1",
-          "header_2": "Tarjous 2",
-          "show": "Näytä tarjous"
-        },
-        "promotion_block": {
-          "image_link": "Kuvalinkki"
-        }
-      },
-      "footer-bar": {
-        "name": "Tekijänoikeuspalkki"
-      },
-      "promotion_blocks": {
-        "name": "Tarjouslohko"
-      },
-      "rich_blocks": {
-        "name": "Rikkaat lohkot",
-        "block": "Lohko"
-      },
-      "empty-space": {
-        "name": "Tyhjä tila",
-        "option": "Korkeus"
-      }
-    },
-    "drawers": {
-      "name": "Laatikot-ryhmä",
-      "navigation": {
-        "name": "Navigointilaatikko",
-        "info": "Konfiguroi valikon sisältö, joka näkyy mobiililaitteissa tai määritettynä vastaavasti.",
-        "settings": {
-          "menu": "Valikko",
-          "title": "Valikon otsikko",
-          "title_size": "Valikon otsikon koko",
-          "title_weight": "Valikon otsikon paino",
-          "show_social_links": "Näytä sosiaaliset linkit"
-        }
-      },
-      "search": {
-        "name": "Hakulaatikko",
-        "settings": {
-          "menu_title": "Suositellut linkit",
-          "menu_info_1": "Tässä valikossa ei näy avattavia kohteita.",
-          "menu_info_2": "Näytä valikon otsikko"
-        }
-      },
-      "cart": {
-        "name": "Ostoskorilaatikko",
-        "info_1": "Ostoskorilaatikko näkyy asiakkaillesi vain, jos olet määrittänyt ostoskorityypiksi Laatikko teema-asetuksissa."
-      }
-    },
-    "settings_schema": {
-      "options": {
-        "default": "Oletus",
-        "extra_small": "Erittäin pieni",
-        "small": "Pieni",
-        "regular": "Normaali",
-        "medium": "Keskikokoinen",
-        "large": "Suuri",
-        "extra_large": "Erittäin suuri",
-        "huge": "Valtava",
-        "extra_huge": "Erittäin valtava",
-        "above": "Yläpuolella",
-        "below": "Alapuolella",
-        "hide": "Piilota",
-        "list": "Lista",
-        "three_quarters": "Kolme neljäsosaa"
-      },
-      "labels": {
-        "overlayg": "Peittokuva-ryhmä",
-        "newsletter": "Uutiskirje",
-        "newsletter_info": "Tilaavien asiakkaiden sähköpostiosoite lisätään \"hyväksyy markkinoinnin\" [asiakasluetteloon](/admin/customers?query=&amp;accepts_marketing=1).",
-        "cookies": "Evästeet",
-        "cookies_info": "Evästeiden ponnahdusikkuna näkyy vain, jos asiakastiedot on asetettu kerättäväksi suostumuksen jälkeen. [Lue lisää](https://borders.helpscoutdocs.com/article/755-popovers).",
-        "popovers": "Ponnahdusikkunat",
-        "button": "Painike",
-        "button_url": "Painikkeen linkki",
-        "button_text": "Painikkeen merkintä",
-        "show_filters_as": "Näytä suodattimet muodossa",
-        "options": {
-          "option_1": "Sivupalkki",
-          "option_2": "Lista",
-          "option_8": "Puolet",
-          "option_9": "Kaksi kolmasosaa"
-        },
-        "spacing": "Tekstin välistys",
-        "email": "Sähköposti",
-        "collection_navigation": "Siirtyminen kokoelmissa",
-        "show_collection_image": "Näytä kokoelman kuva",
-        "show_collection_image_info": "Jos kokoelmalla ei ole kuvaa, käytetään ensimmäisen tuotteen kuvaa",
-        "rotating_images": "Pyörivät kuvat",
-        "rotating_speed": "Pyörimisnopeus",
-        "comment_size_limit": "Kommenttien kokorajoitus",
-        "article_meta": "Artikkelin meta",
-        "text": "Teksti",
-        "tabs": "Välilehdet",
-        "tab_1": "Välilehti 1",
-        "tab_2": "Välilehti 2",
-        "tab_3": "Välilehti 3",
-        "section_footer": "Osion alatunniste",
-        "image_text": "Kuvan teksti",
-        "image_alignment": "Kuvan tasaus",
-        "desktop_layout": "Työpöydän asettelu",
-        "show_tags": "Näytä tunnisteet",
-        "show_date": "Näytä päivämäärä",
-        "show_comments": "Näytä kommentit",
-        "show_author": "Näytä kirjoittaja",
-        "show_excerpt": "Show excerpt",
-        "details": "Tiedot",
-        "number_of_posts": "Viestien määrä",
-        "content": "Sisältö",
-        "content_alignment": "Sisällön tasaus",
-        "content_width": "Sisällön leveys",
-        "show_image": "Näytä kuva",
-        "show_products_number": "Näytä tuotenumero",
-        "show_link_to_collections": "Näytä linkki kaikkiin kokoelmiin",
-        "centered_content": "Keskitetty sisältö",
-        "media_aspect_ratio": "Median kuvasuhde",
-        "media_position_on_desktop": "Median sijainti työpöydällä",
-        "media_position_on_mobile": "Median sijainti mobiililaitteessa",
-        "media_shape": "Median muoto",
-        "media_shape_options": {
-          "option_0": "Ei mitään",
-          "option_1": "Ylhäältä pyöristetty",
-          "option_2": "Oikealta pyöristetty",
-          "option_3": "Alhaalta pyöristetty",
-          "option_4": "Vasemmalta pyöristetty",
-          "option_5": "Täysin pyöristetty"
-        },
-        "image_overlay": "Kuvan peittokuva",
-        "media_overlay": "Median peittokuva",
-        "media_overlay_opacity": "Peittokuvan peittävyys",
-        "fill_height_with_media": "Täytä koko korkeus medialla",
-        "overlap_media": "Limitä sisältö työpöydällä",
-        "media": "Media",
-        "container": "Kehys",
-        "header": "Otsikko",
-        "grid": "Ruudukko",
-        "hide_image_icon": "Piilota kuvat/kuvakkeet",
-        "buttons": "Painikkeet",
-        "breadcrumbs": "Leivänmurut",
-        "animations": "Animaatiot",
-        "text_style": "Tekstin tyyli",
-        "text_size": "Tekstin koko",
-        "content_text_size": "Content text size",
-        "settings": "Asetukset",
-        "truncate_testimonial_words": "Lyhennä suosittelu (sanat)",
-        "image_cropped": "Kuva rajataan täyttämään koko näytön korkeus.",
-        "hide_section": "Piilota osio, jos dynaamista sisältöä ei ole",
-        "show_cart": "Näytä ostoskori",
-        "center_logo_image_on_mobile": "Keskitä logokuva mobiililaitteella",
-        "center_logo_image_on_mobile_info": "Toimii vain keskitetyn otsikon tasauksen kanssa",
-        "custom_image_info": "Suositus .jpg 1200 x 1200 pikseliä."
-      },
-      "typography": {
-        "letter_spacing": {
-          "heading": "Kirjainväli"
-        }
-      },
-      "product_grid": {
-        "thumbnail": "Median pikkukuva",
-        "grid": "Tuoteruudukoiden design",
-        "quick_buy": "Pikaostokortti",
-        "quick_buy_info": "Lisää välittömän \"lisää ostoskoriin\" -painikkeen. Jos tuotteesta on muunnelmia, siinä näkyy \"pikaosto\" -kortti.",
-        "animations": {
-          "label": "Mouse over -animaatio",
-          "option_1": "Ei mitään",
-          "option_2a": "Lähennä",
-          "option_2b": "Loitonna",
-          "option_3": "Toissijainen kuva",
-          "option_4": "Toisto (tyyli 1)",
-          "option_5": "Toisto (tyyli 2)"
-        },
-        "locations": {
-          "button": "Pikaosto-painikkeen sijainti",
-          "badges": "Merkkien sijainti"
-        },
-        "extra_caption": {
-          "label": "Dynaaminen kuvateksti",
-          "info": "Tämän teeman avulla voit lisätä ylimääräisen kuvatekstin dynaamisella sisällöllä. [Lue lisää](https://borders.helpscoutdocs.com/article/758-product-grid).",
-          "position": {
-            "label": "Sijainti",
-            "option_1": "Otsikon yläpuolella",
-            "option_2": "Otsikon alapuolella"
-          }
-        }
-      },
-      "product_card": {
-        "badges": {
-          "settings": {
-            "discount_badge_option__3": "Säästetty summa"
-          }
-        }
-      },
-      "embellishments": {
-        "image_loading": {
-          "label": "Kuvien lataamisen visualisoinnit",
-          "option_2": "Pikselöi",
-          "option_3": "Yksivärinen",
-          "option_4": "Ei mitään"
-        },
-        "image_animations": {
-          "label": "Kuva mouse over -animaatiot",
-          "info": "Koskee joitakin kuvia, joissa on linkkejä (muita kuin tuotenimikkeitä)."
-        },
-        "text_links": {
-          "name": "Tekstilinkit"
-        },
-        "text_underline": {
-          "label": "Mouse over -tehoste",
-          "option_1": "Korostus (korostusväri)",
-          "option_2": "Alleviivaus (tekstin väri)",
-          "option_3": "Kursivoitu"
-        },
-        "link_arrow": {
-          "label": "Näytä nuoli, kun hiiren osoitin viedään päälle",
-          "info": "Alivalikoissa, laatikoissa ja muutamissa muissa osioissa oleville linkeille."
-        },
-        "card_hover": {
-          "label": "Leijuva kortti -tehoste",
-          "option_1": "Ei mitään",
-          "option_2": "Korostusväri"
-        },
-        "parallax": {
-          "label": "Vierityksen tehosteet",
-          "option_1": "Animoi tietyt osiot näkymään",
-          "option_2": "Lisää kuviin hienovarainen zoomaus",
-          "mobile_info": "Tehosteet eivät toimi mobiililaitteissa suorituskykysyistä."
-        }
-      },
-      "info_messages": {
-        "fill_height_with_media": "Media rajautuu täyttämään kortin koko korkeuden työpöydällä. Mobiililaitteella media näytetään aina kokonaan."
-      },
-      "borders": {
-        "name": "Reunukset",
-        "show": "Näytä reunus",
-        "border_color": "Reunuksen väri",
-        "border_width": "Reunuksen leveys",
-        "border_style": {
-          "label": "Reunuksen tyyli",
-          "option_1": "Viiva",
-          "option_2": "Katkoviiva",
-          "option_3": "Pisteviiva"
-        },
-        "border_padding": "Lisää täyte reunukseen",
-        "remove": {
-          "hide_borders": "Piilota reunukset",
-          "hide_section_title_border": "Piilota otsikon reunus",
-          "hide_section_bottom_border": "Piilota osion alareunus",
-          "padding": "Poista sisätäyte",
-          "radius": "Poista reunuksen säde",
-          "padding_and_border": "Poista sisätäyte &; reunuksen säde"
-        }
-      },
-      "colors": {
-        "header_section": "Osion design",
-        "header_inner": "Sisäisen sisällön design",
-        "header_block": "Lohkon design",
-        "options": {
-          "body_background": "Rungon tausta",
-          "foreground": "Etuala"
-        }
-      },
-      "layout_labels": {
-        "mobile_layout": "Mobiiliasettelu",
-        "style": "Tyyli",
-        "layout": "Asettelu",
-        "content": "Sisältö",
-        "section_heading": {
-          "label": "Osion otsikko"
-        },
-        "section_heading_navigation": {
-          "label": "Näytä liukusäätimen navigointielementit sisällä työpöydällä",
-          "info": "Mobiililaitteissa liukusäädinnavigointi näkyy aina osion alapuolella"
-        },
-        "none": "Ei mitään"
-      },
-      "icons": {
-        "no_icon": "Ei kuvaketta",
-        "value": "Maapallo",
-        "earth_globe": "Maapallo",
-        "flag": "Lippu",
-        "helpline": "Tukipuhelin",
-        "like_hand": "Tykkäyskäsi",
-        "map_marker": "Karttamerkki",
-        "security_shield": "Turvakilpi",
-        "star": "Tähti",
-        "appointment": "Tapaaminen",
-        "archive_box": "Arkistoruutu",
-        "box": "Ruutu",
-        "checkout_cart": "Ostoskori",
-        "currency": "Valuutta",
-        "delivery": "Toimitus",
-        "delivery_time": "Toimitusaika",
-        "giftbox": "Lahjapakkaus",
-        "label": "Merkintä",
-        "open_24_hours": "Avoinna 24 tuntia",
-        "open_box": "Avaa ruutu",
-        "paper_bag": "Paperipussi",
-        "shipping_truck": "Kuorma-auto",
-        "store": "Kauppa",
-        "time": "Aika",
-        "time_limit": "Aikaraja",
-        "wallet": "Lompakko",
-        "group": {
-          "commerce": "Kauppa",
-          "business": "Liiketoiminta"
-        }
-      },
-      "aspect_ratio": {
-        "label": "Kuvasuhde",
-        "label_minimum": "Pienin kuvasuhde",
-        "landscape": "Maisema (16:9)",
-        "standard": "Vakio (3:2)",
-        "wide": "Leveä (2:1)",
-        "ultra_wide": "Ultraleveä (21:9)"
-      },
-      "cart": {
-        "other_settings": "Toiminto",
-        "cart_actions": {
-          "label": "Laatikon ostoskorin toiminnot",
-          "option_1": "Näytä \"näytä ostoskori\" -painike",
-          "option_2": "Näytä \"kassa\"-painike",
-          "option_3": "Näytä molemmat"
-        },
-        "checkout_buttons_info": "Nopeutetut kassapainikkeet suoritetaan vain sivun ensimmäisen latauksen yhteydessä, joten ne katoavat ostoskorin käytön jälkeen.",
-        "recommendations": "Ostoskorin suositukset",
-        "recommendations_info": "Shopify kuratoi tuotesuositukset automaattisesti. Voit tarkentaa listaa lisäämällä Search & Discovery -sovelluksen. [Lue lisää] (https://help.shopify.com/manual/online-store/search-and-discovery/product-recommendations)"
-      },
-      "buttons_forms": {
-        "name": "Painikkeet ja lomakkeet",
-        "border_radius": {
-          "label": "Kulmien pyöreys",
-          "option_1": "Ei mitään",
-          "option_2": "Hieman pyöristetty",
-          "option_3": "Pyöristetty",
-          "option_4": "Täysin pyöristetty"
-        },
-        "text_transform": "Käytä isoja kirjaimia painikkeiden merkinnöissä"
-      }
-    }
-  },
-  "footer-menu-items": {
-    "open_links_in_new_window": "Avaa linkki uudessa ikkunassa",
-    "language_country_selector": {
-      "name": "Kielen ja maan valitsin"
-    }
   }
 }

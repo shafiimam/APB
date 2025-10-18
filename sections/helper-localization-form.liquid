@@ -1,6 +1,6 @@
-{%- for country in localization.available_countries -%}
+{% for country in localization.available_countries %}
   <li
-    class="localization-form__content-item {% if country.iso_code == localization.country.iso_code %}localization-form__content-item--selected{% endif %}"
+    class="regular-select-item {% if country.iso_code == localization.country.iso_code %}regular-select-item--selected{% endif %}"
     data-js-localization-form-item
   >
     <button

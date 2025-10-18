@@ -1,0 +1,193 @@
+<div class="stores-header-banner">
+  <div class="left-content">
+    <div class="top-content">
+      <h1 class="title h2 heading">{{ section.settings.heading }}</h1>
+      <p class="subtitle yantramanav-regular">{{ section.settings.subheading }}</p>
+    </div>
+    <div class="bottom-content">
+      {% for block in section.blocks %}
+        <div
+          class="bottom-dynamic-content"
+          id="block-content-{{ forloop.index }}"
+          style="{% if forloop.first %} display: block; {% else %} display: none; {% endif %}"
+        >
+          <p class="block_location-content">{{ block.settings.location_content }}</p>
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+  <div class="right-slider">
+    {% for block in section.blocks %}
+      <div
+        class="slider-cell"
+        id="slider-cell-{{ forloop.index }}"
+        {{ block.shopify_attributes }}
+        style="background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.24) 0%, rgba(0, 0, 0, 0.24) 100%), url({{ block.settings.image | image_url }});"
+      >
+        <div class="stores-slide-info">
+          <h2 class="slider-title heading h2">{{ block.settings.location_title }}</h2>
+          <div class="rte block_location-info">
+            {{- block.settings.location_info -}}
+          </div>
+          {% if block.settings.button_label != blank %}
+            <a href="{{ block.settings.store_link }}" class="button button--white button--smallest">
+              {{- block.settings.button_label -}}
+            </a>
+          {% endif %}
+        </div>
+        <div class="stores-slide-overlay"></div>
+      </div>
+    {% endfor %}
+
+    <!-- Down Arrow Navigation -->
+    <div class="slider-navigation-arrow" id="slider-arrow">
+      <button class="arrow-button" type="button" aria-label="Go to next slide">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M7 10L12 15L17 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</div>
+{{ 'section-stores-header-banner.css' | asset_url | stylesheet_tag }}
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    const sliderCells = document.querySelectorAll('.stores-header-banner .slider-cell');
+    const bottomContentDivs = document.querySelectorAll('.stores-header-banner .bottom-dynamic-content');
+    const arrowButton = document.querySelector('.arrow-button');
+    const rightSlider = document.querySelector('.stores-header-banner .right-slider');
+    let currentActiveIndex = 0;
+
+    // Simple function to update bottom content
+    function updateBottomContent(activeIndex) {
+      bottomContentDivs.forEach((contentDiv, index) => {
+        if (index === activeIndex) {
+          contentDiv.style.display = 'block';
+        } else {
+          contentDiv.style.display = 'none';
+        }
+      });
+    }
+
+    // Simple function to update arrow visibility
+    function updateArrowVisibility() {
+      const arrowContainer = document.querySelector('.slider-navigation-arrow');
+      if (arrowContainer) {
+        if (currentActiveIndex >= sliderCells.length - 1) {
+          arrowContainer.style.opacity = '0.5';
+          arrowContainer.style.pointerEvents = 'none';
+        } else {
+          arrowContainer.style.opacity = '1';
+          arrowContainer.style.pointerEvents = 'auto';
+        }
+      }
+    }
+
+    // Simple scroll to next slide function
+    function scrollToNextSlide() {
+      if (currentActiveIndex < sliderCells.length - 1) {
+        currentActiveIndex++;
+        const nextSlide = sliderCells[currentActiveIndex];
+        if (nextSlide) {
+          nextSlide.scrollIntoView({
+            behavior: 'smooth',
+            block: 'start',
+          });
+          updateBottomContent(currentActiveIndex);
+          updateArrowVisibility();
+        }
+      }
+    }
+
+    // Simple scroll event handling
+    function handleScroll() {
+      const scrollTop = rightSlider.scrollTop;
+      const slideHeight = rightSlider.clientHeight;
+      const newActiveIndex = Math.round(scrollTop / slideHeight);
+
+      if (newActiveIndex !== currentActiveIndex && newActiveIndex >= 0 && newActiveIndex < sliderCells.length) {
+        currentActiveIndex = newActiveIndex;
+        updateBottomContent(currentActiveIndex);
+        updateArrowVisibility();
+      }
+    }
+
+    // Event listeners
+    if (arrowButton) {
+      arrowButton.addEventListener('click', scrollToNextSlide);
+    }
+
+    if (rightSlider) {
+      rightSlider.addEventListener('scroll', handleScroll);
+    }
+
+    // Initialize
+    if (bottomContentDivs.length > 0) {
+      updateBottomContent(0);
+    }
+    updateArrowVisibility();
+  });
+</script>
+
+{% schema %}
+{
+  "name": "Stores Header Banner",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading"
+    },
+    {
+      "type": "text",
+      "id": "subheading",
+      "label": "Subheading"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "store_slide",
+      "name": "Store Slide",
+      "settings": [
+        {
+          "type": "text",
+          "id": "location_title",
+          "label": "Location Title"
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Location Image"
+        },
+        {
+          "type": "richtext",
+          "id": "location_info",
+          "label": "Location Info"
+        },
+        {
+          "type": "richtext",
+          "id": "location_content",
+          "label": "About The Location"
+        },
+        {
+          "type": "text",
+          "id": "button_label",
+          "label": "Button Label",
+          "default": "Visit Store Page"
+        },
+        {
+          "type": "url",
+          "id": "store_link",
+          "label": "Store Link"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Stores Header Banner",
+      "category": "Custom"
+    }
+  ]
+}
+{% endschema %}

@@ -8,73 +8,6 @@
  * ------------------------------------------------------------
  */
 {
-  "sections-categories": {
-    "promotions": "Kampanjer",
-    "products": "Produkter",
-    "content": "Innhold",
-    "brand-trust": "Merketillit",
-    "media-galleries": "Medier og bildegallerier",
-    "storytelling": "Historiefortelling",
-    "custom": "Tilpasset",
-    "forms": "Skjemaer",
-    "layout": "Oppsett",
-    "collections": "Samlinger",
-    "presets": {
-      "media_collage": "Mediekollasj",
-      "text_cards_collage": "Tekstkortkollasj",
-      "flex_promotion_cards": "Fleksible kampanjekort",
-      "promotion_slider": "Kampanjeskyveknapp",
-      "search_bar": "Søkefelt",
-      "rich_text_with_image": "Beriket tekst med bilde",
-      "fullwidth_text_banner": "Tekstbanner i full bredde",
-      "heading_text": "Overskrift med tekst",
-      "logo_list": "Logoliste",
-      "logo": "Logo",
-      "fullwidth_media_with_text": "Fullbredde-medie med tekst",
-      "faq": "Ofte stilte spørsmål",
-      "events_calendar": "Hendelseskalender"
-    }
-  },
-  "sections-visibility": {
-    "label": "Seksjonssynlighet",
-    "options": {
-      "always": "Vis alltid",
-      "mobile": "Vis kun på mobil",
-      "desktop": "Vis kun på datamaskin"
-    }
-  },
-  "flex-cards": {
-    "header": "Fleksible kort",
-    "settings": {
-      "height": {
-        "desktop": "Mediehøyde på datamaskin",
-        "auto": "Behold mediehøyde på mobil",
-        "mobile": "Mediehøyde på mobil"
-      },
-      "image_visibility": "Ikke vis medier",
-      "enhance_first_image": "Forbedre første bilde",
-      "star-rating": {
-        "name": "Stjernevurdering",
-        "color": "Stjernefarge"
-      }
-    }
-  },
-  "notes-discounts": {
-    "header": "Notater og rabatter",
-    "show_discount_code": {
-      "label": "Aktiver kurvrabatter",
-      "text": "Rabatttekst",
-      "placeholder": "Rabattkode",
-      "collapsible": "Gjør notat- og rabattfelt sammenleggbare i kurvskuffen"
-    }
-  },
-  "back-in-stock-alert": {
-    "header": "På lager igjen-varsel",
-    "content": "Butikkeieren vil motta en e-post når en kunde fyller ut dette skjemaet. Butikkeieren må manuelt varsle kunden når produktet er tilbake på lager.",
-    "info": "Dette på lager igjen-varselskjemaet vises når produktet er utsolgt.",
-    "succcess_message": "Suksessmelding",
-    "email_message": "E-postmelding"
-  },
   "theme_blocks": {
     "group": {
       "name": "Innholdsgruppe"
@@ -254,11 +187,10 @@
     "sticky_atc_style_floating": "Floating"
   },
   "performance": {
-    "header": "SEO & Other settings",
+    "header": "SEO & ytelse",
     "name": "Ytelse",
     "label": "Forhåndslast lenker ved hover",
-    "info": "Øker den oppfattede lastehastigheten for sider.",
-    "slider_pagination": "Show pagination inside slider navigation elements"
+    "info": "Øker den oppfattede lastehastigheten for sider."
   },
   "recently_viewed": {
     "enable_recently_viewed_products": "Aktiver nylig viste produkter",
@@ -357,7 +289,7 @@
           "label": "Sideforhold for media"
         },
         "show_secondary_image": {
-          "label": "Vis andre produktmedier ved å holde musepekeren over"
+          "label": "Vis andre produktmedia når markøren holdes over"
         },
         "enhance_featured_products": {
           "label": "Fremhev utvalgte produkter",
@@ -411,7 +343,7 @@
       }
     },
     "cart-page": {
-      "name": "Handlevogn",
+      "name": "Cart",
       "settings": {
         "cart_type": {
           "label": "Handlevogntype",
@@ -654,8 +586,7 @@
       "cart_upsell": {
         "name": "Individuell produktanbefaling",
         "product": "Produkt",
-        "info": "Dynamiske anbefalinger er basert på varene i handlekurven din. De endres og forbedres over tid. [Lær mer](https://help.shopify.com/en/manual/online-store/storefront-search/search-and-discovery-recommendations)",
-        "product_info": "Bare produkter med en enkelt variant vil vise en knapp for \"hurtigkjøp\"."
+        "info": "Dynamiske anbefalinger er basert på varene i handlekurven din. De endres og forbedres over tid. [Lær mer](https://help.shopify.com/en/themes/development/recommended-products)"
       },
       "gift_wrapping": {
         "name": "Gaveinnpakning",
@@ -895,7 +826,7 @@
           },
           "icons_list": "Liste over dynamiske ikoner",
           "products-list": {
-            "name": "Produktliste"
+            "name": "Products list"
           }
         },
         "embellishments": {
@@ -1638,6 +1569,10 @@
             "options__3": "Alltid synlig",
             "show_on_mobile": "Vis på mobil"
           }
+        },
+        "borders": {
+          "label": "Borders opacity",
+          "info": "The borders are designed as a divider between sections and they are taking the text color."
         }
       },
       "sections": {
@@ -1659,7 +1594,8 @@
                   "label": "Vis kolleksjonsbilder",
                   "info": "Vises kun hvis de overordnede elementene er en kolleksjon."
                 }
-              }
+              },
+              "info_2": "This menu only supports one level of submenus."
             },
             "promotional_block": {
               "name": "Kampanjeblokkering",
@@ -1704,6 +1640,10 @@
               "name": "Meny",
               "label": "Meny"
             }
+          },
+          "custom-icon": {
+            "label": "Egendefinert ikon",
+            "info": "Krever .png-fil på 128x128 piksler"
           }
         },
         "main-product": {
@@ -1746,7 +1686,261 @@
             "countdown_timezone": "Tidssone",
             "size": "Fanehøyde"
           }
+        },
+        "testimonials": {
+          "custom_avatar": {
+            "label": "Vis forfatterens avatar",
+            "info": "Krever .png-fil på 140x140 piksler"
+          },
+          "mobile_layout": {
+            "header": "Mobiloppsett",
+            "label": "Gjør om til en horisontal skyvebryter på mobilenheter"
+          }
+        },
+        "collection-slider": {
+          "name": "Utvalgt kolleksjonsglidebryter"
+        },
+        "rich-text": {
+          "overlay": "Vis bildeoverlegg",
+          "image_position": "Bildeposisjon"
+        },
+        "heading": {
+          "settings": {
+            "text_size": {
+              "label": "Størrelse på overskrift",
+              "options__1": {
+                "label": "Vanlig"
+              },
+              "options__2": {
+                "label": "Stor"
+              },
+              "options__3": {
+                "label": "Liten"
+              }
+            },
+            "line": {
+              "name": "Horisontal linje"
+            }
+          }
+        },
+        "image-with-text": {
+          "settings": {
+            "image_height": {
+              "label": "Bildehøyde",
+              "options__1": "Halv",
+              "options__2": "Full høyde"
+            },
+            "overlay": {
+              "label": "Bildeoverlegg"
+            }
+          }
+        },
+        "apps": {
+          "settings": {
+            "padding": "Ingen utfylling"
+          }
+        },
+        "video-background": {
+          "settings": {
+            "overlay": "Videooverlegg"
+          }
+        },
+        "popup": {
+          "settings": {
+            "image": {
+              "header": "Bilde",
+              "label": "Bilde",
+              "info": "Krever .jpg-fil på 960x1200 piksler",
+              "link": "Bildekobling",
+              "show_on_mobile": "Vis bilde på mobil"
+            }
+          }
+        },
+        "promotions": {
+          "names": {
+            "home": "Kampanjefane på hjemmeside",
+            "product": "Kampanjefane på produktside",
+            "cart": "Kampanjefane for handlekurvside"
+          },
+          "settings": {
+            "show": "Vis fane",
+            "link": "Lenke",
+            "link_info": "Koblingen gjøres om til et smartobjekt hvis den er et produkt eller en kolleksjon.",
+            "background": "Bakgrunnsfarge",
+            "text": "Tekstfarge",
+            "product_info": "Dette temaet kan vise unikt innhold for individuelle produktsider. [Learn more](https://shopify-support.krownthemes.com/article/864-split-product-page#Setup-unique-promotions-for-product-pages-Sk1AS)"
+          }
+        },
+        "main-collection-page": {
+          "name": "Kolleksjonsside",
+          "settings": {
+            "banner": {
+              "name": "Banner for kolleksjon",
+              "show": "Vis kolleksjonsfane"
+            },
+            "product_grid": {
+              "name": "Produkt-boksvisning",
+              "products_per_row": "Produktrader"
+            },
+            "pagination_style": {
+              "label": "Pagineringsstil",
+              "options__1": "Minimal",
+              "options__2": "Klassisk"
+            },
+            "desktop_layout": {
+              "label": "Oppsett på datamaskin",
+              "options__1": "Delt skjerm",
+              "options__2": "Full bredde",
+              "info": "På mobilenheter har oppsettet alltid full bredde"
+            },
+            "mobile_layout": {
+              "overlay_background": "Bakgrunn for bildeoverlegg",
+              "overlay_text": "Tekst for bildeoverlegg",
+              "info": "Valgfri fargekontroll når kolleksjonsbilder vises bak tekst"
+            }
+          }
+        },
+        "main-collection-navigation": {
+          "name": "Kolleksjonsnavigering",
+          "settings": {
+            "style": {
+              "label": "Layout",
+              "options__1": "Delt skjerm",
+              "options__2": "Full bredde",
+              "info": "Tilstøtende kolleksjoner vises kun hvis de eksisterer"
+            },
+            "show_image": {
+              "label": "Vis kolleksjonsbilde",
+              "info": "Hvis en kolleksjon ikke har et bilde, brukes bildet til det første produktet"
+            }
+          }
+        },
+        "main-page": {
+          "name": "Hoveside"
+        },
+        "main-404": {
+          "name": "Hoved 404"
+        },
+        "main-contact-page": {
+          "name": "Kontaktside"
+        },
+        "main-blog-page": {
+          "name": "Bloggside"
+        },
+        "main-article-page": {
+          "settings": {
+            "layout": {
+              "label": "Layout",
+              "options__1": "Bilde bak teksten",
+              "options__2": "Ikke vis bilde",
+              "options__3": "Bilde uten tekst",
+              "groups__1": "Tittel til venstre",
+              "groups__2": "Tittel til høyre",
+              "info": "På mobilenheter vises bildet i raden med full bredde, men tekstinnstillingene beholdes."
+            },
+            "information": {
+              "header": "Artikkelinformasjon"
+            }
+          }
+        },
+        "gift-card": {
+          "name": "Gavekort",
+          "logo_width": "Bredde på logobilde"
+        },
+        "map": {
+          "name": "Kart",
+          "settings": {
+            "address_label": "Adresse og timer",
+            "map": {
+              "enable": "Aktiver kart",
+              "address": "Kartadresse",
+              "api": {
+                "label": "API-nøkkel for Google Maps",
+                "info": "Du må registrere en [Google Maps API Key](http://shopify-support.krownthemes.com/article/385-generate-an-api-key-for-google-maps) for å vise kartet."
+              },
+              "image": {
+                "label": "Bilde",
+                "info": "Vises hvis kartet ikke kan lastes inn."
+              },
+              "style": {
+                "label": "Kartstil",
+                "options__1": "Lys",
+                "options__2": "Mørk"
+              },
+              "marker": {
+                "label": "Egendefinert knappenål på kart",
+                "info": "Gjennomsiktig .png-fil på 240x240 piksler"
+              }
+            }
+          }
+        },
+        "split-screen-slider": {
+          "name": "Lysbildefremvisning",
+          "settings": {
+            "colors": {
+              "background": {
+                "label": "Egentilpasset bakgrunnsfarge",
+                "info": "Kun for oppsett med delt skjerm"
+              },
+              "text": "Egentilpasset tekstfarge",
+              "overlay": {
+                "label": "Bildeoverlegg",
+                "info": "Kun for oppsett med full bredde"
+              }
+            },
+            "desktop_layout": {
+              "header": "Oppsett på datamaskin",
+              "label": "Tekstposisjon",
+              "options__1": "Venstre",
+              "options__2": "Høyre"
+            },
+            "mobile_layout": {
+              "header": "Mobiloppsett",
+              "info": "På mobilenheter gjøres de rullende lysbildene om til en horisontale lysbilder som kan sveipes.",
+              "height": {
+                "label": "Lysbildehøyde",
+                "options__1": "Full",
+                "options__2": "Stor",
+                "options__3": "Liten"
+              }
+            },
+            "typography": {
+              "header": "Typografi",
+              "headings_size": "Overskriftsstørrelse"
+            }
+          },
+          "blocks": {
+            "slide": {
+              "name": "Lysbilde",
+              "settings": {
+                "tagline": "Slagord",
+                "video": {
+                  "label": "Videokobling (.mp4-fil)",
+                  "info": "Oppgi også et tilbakefallsbilde som vises hvis videoen ikke kan spilles av."
+                },
+                "image": {
+                  "label": "Bilde",
+                  "info": "Det er best å oppgi et firkantet bilde for stilen med delt skjerm og et landskapsbilde for stilen med full bredde."
+                },
+                "mobile_image": {
+                  "label": "Mobilbilde",
+                  "info": "Et alternativt bilde som vises på mobilenheter"
+                }
+              }
+            }
+          }
+        },
+        "blog-posts": {
+          "settings": {
+            "mobile_layout": "Gjøres om til en horisontal lysbildefremvisning som kan sveipes",
+            "slider_colors": "På mobilenheter vises teksten over bildet. Du kan velge egendefinerte farger i dette tilfellet for å gi bedre synlighet."
+          }
         }
+      },
+      "product-header-extra": {
+        "name": "Posisjon på mobile enheter",
+        "label": "Over produktgalleriet",
+        "info": "På mobile enheter kan du velge å vise produktoverskriften over produktgalleriet."
       }
     },
     "main-cart-footer": {
@@ -1758,7 +1952,7 @@
       }
     },
     "main-cart-items": {
-      "name": "Handlekurvelementer"
+      "name": "Artikler i handlevogn"
     },
     "main-list-collections": {
       "name": "Kolleksjonsliste-side",
@@ -1822,8 +2016,7 @@
           "options__6": {
             "label": "Produktantall, lavt til høyt"
           }
-        },
-        "items_per_row": "Antall elementer per rad"
+        }
       }
     },
     "sidebar": {
@@ -2229,9 +2422,7 @@
       }
     },
     "image": {
-      "name": "Bilde",
-      "mobile_image": "Mobilbilde (valgfritt)",
-      "fullwidth": "Full bredde"
+      "name": "Bilde"
     },
     "apps": {
       "name": "Apper",
@@ -2599,6 +2790,9 @@
         },
         "blog_navigation": {
           "name": "Vis lenker til innlegg før/etter"
+        },
+        "tags": {
+          "label": "Artikkeltagger"
         }
       }
     },
@@ -2731,7 +2925,7 @@
         },
         "header__1": {
           "content": "Produktanbefalinger",
-          "info": "Dynamiske anbefalinger bruker rekkefølge og produktinformasjon til å skape endring og forbedringer over tid. [Finn ut mer](https://help.shopify.com/en/manual/online-store/storefront-search/search-and-discovery-recommendations)"
+          "info": "Dynamiske anbefalinger bruker rekkefølge og produktinformasjon til å skape endring og forbedringer over tid. [Finn ut mer](https://help.shopify.com/en/themes/development/recommended-products)"
         }
       }
     },
@@ -3049,6 +3243,9 @@
           "name": "Text"
         }
       }
+    },
+    "cookies": {
+      "cookies_info": "The cookies popover will only be visible if it customer data is set to be collected after consent. [Learn more](https://shopify-support.krownthemes.com/article/790-cookies-popup)."
     }
   },
   "color-schemes": {
@@ -3058,677 +3255,5 @@
     "default_info": "Used to set colors for account pages, 404 pages, and other pages or sections without color scheme settings.",
     "drawers": "Modals/drawers",
     "other": "Other colors"
-  },
-  "1-2-0": {
-    "section_titles": {
-      "header": "Indre sider",
-      "info": "Seksjonstitler har en annen størrelse på indre sider enn på hjemmesiden",
-      "label": "Tekststørrelse på indre sider"
-    },
-    "sliders": {
-      "header": "Sliders",
-      "label": "Show scroll hint",
-      "info": "Show a small portion of the last item to indicate that the content is scrollable."
-    },
-    "content_toggles": {
-      "invert": "Inverter fargeskjema på valgte veksler"
-    },
-    "mobile_text_size": {
-      "label": "Tekststørrelse på mobil"
-    },
-    "hide_image_on_mobile": {
-      "label": "Skjul bilde på mobil"
-    },
-    "invert": "Inverter"
-  },
-  "raw-extra-words": {
-    "limit_inner_border": "Limit inner border width to 1px",
-    "go_to_top": "Gå til toppen",
-    "rotating-badges": {
-      "name": "Roterende merker",
-      "block": {
-        "name": "Merke",
-        "settings": {
-          "text_info": "Teksten vil bli forkortet basert på innstillingen for maksimalt antall tegn nedenfor.",
-          "max_characters": {
-            "label": "Maksimalt antall tegn",
-            "info": "Merkets størrelse bestemmes av antall tegn som brukes."
-          },
-          "characters_spacing": "Tegnavstand",
-          "border": {
-            "single": "Enkel",
-            "double": "Dobbel"
-          },
-          "rotation_direction": "Roteringsretning",
-          "text_scale": "Tekstskala",
-          "badge_scale": "Merkesskala"
-        }
-      }
-    },
-    "new_schema": {
-      "container_margins_horizontal": "Vannrett margin",
-      "container_margins_vertical": "Loddrett margin",
-      "remove_margin_on_mobile": "Fjern marginer på mobil",
-      "grid_inner_padding": {
-        "label": "Innvendig utfylling"
-      },
-      "boxed_layout": {
-        "label": "Sentrert oppsett med fast bredde",
-        "info": "Begrenser beholderens bredde til maksimalt 1360 piksler."
-      },
-      "borders": {
-        "container": "Hovedbeholder",
-        "sections": "Seksjonsdelere",
-        "header": "Menyelementer",
-        "drawers": "Modaler/skuffer",
-        "drawers_info": "Deaktiver kantlinjer i skuffer",
-        "grid": "Rutenettelementer",
-        "primary": "Primære kantlinjer",
-        "primary_info": "Brukes inne i alle typer gitter og som innvendige seksjonsdelere inne i skuffer/menyer.",
-        "primary_width_info": "Primær kantlinjebredde kan ikke overstige sekundær kantlinjebredde.",
-        "secondary": "Sekundære kantlinjer",
-        "secondary_info": "Brukes til å skille seksjoner fra hverandre og som hovedkantlinjer rundt skuffene/menyene.",
-        "border_padding": {
-          "horizontal": "Legge til utfylling på vannrette kantlinjer",
-          "vertical": "Legge til utfylling på loddrette kantlinjer",
-          "custom_values": {
-            "option_1": "Aldri",
-            "option_2": "Hovedinnholdsområde",
-            "option_3": "Overalt"
-          }
-        }
-      },
-      "border_radius": "Kantlinjeradius",
-      "border_radius_info": "Kantlinjeradius gjelder bare for elementer med en bakgrunn.",
-      "section_headings": "Seksjonsoverskrifter",
-      "page_titles": "Sidetitler",
-      "bottom_padding": "Bunnutfylling",
-      "top_padding": "Topputfylling",
-      "text_font": "Tekst font",
-      "title_font": "Tittel font",
-      "bold_text": "Tekstvekt (fet)",
-      "bold_title": "Title weight (bold)",
-      "italic_text": "Tekststil (kursiv)",
-      "text_transform": "Teksttransformering (store bokstaver)",
-      "heading_text_size": "Heading size",
-      "heading_text_weight": "Heading weight (bold)",
-      "behaviour": "Oppførsel",
-      "design": "Utforming",
-      "columns": "Kolonner",
-      "rows": "Rader",
-      "hide_icons": "Skjul ikoner",
-      "hide_media": "Skjul medier",
-      "media_height_info": "Media vil beskjære for å fylle hele høyden på kortet på skrivebordet. På mobil vil mediene ta det gitte sideforholdet.",
-      "custom_border_radius": {
-        "name": "Egendefinert kantlinjeradius",
-        "top_left": "Øverst til venstre",
-        "top_right": "Øverst til høyre",
-        "bottom_right": "Nederst til høyre",
-        "bottom_left": "Nederst til venstre"
-      },
-      "buttons_size": "Knappstørrelse",
-      "buttons_border_width": "Størrelse på kantlinjer for knapper",
-      "button_hover": {
-        "label": "Pekerfølsom knapp",
-        "option_1": "Pil",
-        "option_2": "Aksent"
-      },
-      "alignment": "Justering"
-    },
-    "sections": {
-      "headings": {
-        "alignment": {
-          "option_1": "Venstre",
-          "option_2": "Senter",
-          "option_3": "Høyre"
-        }
-      },
-      "main-product-page": {
-        "settings": {
-          "gallery": {
-            "header": "Produktgalleri",
-            "layout": "Stil og layout",
-            "layout_info": "Har en glidebryter på 1 kolonne som standard på mobile enheter",
-            "style_scroll": "Scrolle",
-            "style_slider": "Glidebryter",
-            "mobile_width": "Bredde på mobile medier",
-            "desktop_width": "Bredde på PC",
-            "show_thumbnails": "Vis miniatyrbilder",
-            "border_radius": "Radius for mediegrenser",
-            "aspect_ratio": "Sideforhold i media"
-          },
-          "reviews": {
-            "header": "Anmeldelser",
-            "info": "Denne innstillingen er bare tilgjengelig for [Shopify Reviews-appen](https://apps.shopify.com/product-reviews).",
-            "label": "Anmeldelser-appen",
-            "default_option": "Standard",
-            "color": "Farge på vurderingsmerke"
-          },
-          "functionality": {
-            "header": "Funksjonalitet"
-          }
-        }
-      },
-      "product_grid": {
-        "blocks": {
-          "quick_buy": {
-            "settings": {
-              "style": {
-                "label": "Varianter-stil"
-              },
-              "color_swatches": {
-                "name": "Fargeprøver",
-                "label": "Vis fargeprøver",
-                "info": "Dette temaet viser fargeprøver for fargevarianter. [Lær mer] (https://borders.helpscoutdocs.com/article/756-color-swatches)"
-              },
-              "color_swatches_label": {
-                "label": "Navn på alternativer for fargeprøver",
-                "info": "Skriv inn flere alternativnavn (små bokstaver, atskilt med komma) som du vil skal bli fargeprøver."
-              },
-              "variant_default": {
-                "label": "Velg den første tilgjengelige varianten som standard",
-                "info": "Hvis det ikke er merket av, må brukeren velge en tilgjengelig variant før han kan kjøpe."
-              },
-              "unavailable_variants": {
-                "label": "Håndter utilgjengelige varianter",
-                "option_1": "Skjul",
-                "option_2": "Deaktivere",
-                "option_3": "Vis"
-              }
-            }
-          }
-        }
-      },
-      "collections": {
-        "name": "Samlingsside",
-        "banner": {
-          "name": "Bannerdesign for samlingsbilde",
-          "info": "Innstillingene trer bare i kraft når samlingen har et utvalgt bilde.",
-          "settings": {
-            "height": "Bannerhøyde"
-          }
-        },
-        "description": {
-          "name": "Beskrivelse av samlingen",
-          "info": "Denne delen vises bare hvis samlingen har en beskrivelse."
-        },
-        "promo": {
-          "name": "Kampanjekort",
-          "settings": {
-            "position_in_results": "Plassering i resultater",
-            "position_in_results_info": "Setter inn kampanjen før produktkortet i denne posisjonen",
-            "show_on_first_page": "Vis bare på første side",
-            "hide_on_mobile": "Skjul på mobile enheter"
-          }
-        }
-      },
-      "rich-text": {
-        "separate_by_border": "Skill bilde og tekst med kantlinje"
-      },
-      "vertical-slider": {
-        "name": "Loddrett glidebryter",
-        "block": "Sklie",
-        "settings": {
-          "blending_modes": {
-            "label": "Modus for tekstblanding",
-            "option_1": "Fargehjelpemiddel",
-            "option_2": "Forskjell",
-            "option_3": "Utelukkelse",
-            "option_4": "Pluss lettere",
-            "option_5": "Normal"
-          },
-          "aspect_ratio": {
-            "desktop_label": "Sideforhold på PC",
-            "mobile_label": "Sideforhold på mobil",
-            "info": "Lysbildenes maksimale høyde er begrenset til skjermens høyde."
-          },
-          "text": {
-            "title": "Tittelstil",
-            "title_heading": "Etikett for titteloverskrift",
-            "subtitle": "Undertekst-stil",
-            "caption": "Bildetekststil",
-            "subtitle_heading": "Etikett for overskrift til undertekst",
-            "text_padding": "Utfylling av tekstinnhold"
-          },
-          "animations": {
-            "disable_zoom": "Deaktiver zoomeffekt",
-            "disable_prlx": "Deaktiver alle effekter",
-            "stack": "Stable lysbilder"
-          },
-          "navigation": "Vis navigasjon på glidebryteren"
-        }
-      },
-      "main-product": {
-        "blocks": {
-          "tags": {
-            "name": "Liste over ikoner/etiketter"
-          },
-          "size_guide": {
-            "header": "Størrelsesguide",
-            "name": "Alternativnavn for størrelsesguide",
-            "info": "Skriv flere alternativnavn (små bokstaver, atskilt med komma) der du vil at størrelsesguiden skal vises.",
-            "label": "Etikett for størrelsesguide"
-          },
-          "add_to_cart": {
-            "preorder": "Vis etikett for \"forhåndsbestill\"-knappen",
-            "inventory": "Vis lagervarsler",
-            "design": "Fargevalg for knapper"
-          }
-        },
-        "settings": {
-          "gallery": {
-            "name": "Galleri",
-            "add_borders": "Legge til kantlinjer rundt medier",
-            "borders_info": "Kantlinjer legges bare til når mediefigurer ikke brukes.",
-            "parallax": "Legg til parallakseeffekt på produktglidebrytere"
-          },
-          "content": {
-            "name": "Innhold",
-            "hide_inner_borders": "Skjule kantlinje mellom blokker",
-            "hide_gallery_border": "Skjule kantlinjen mellom galleri og innhold"
-          }
-        }
-      },
-      "header": {
-        "settings": {
-          "logo": {
-            "name": "Logo",
-            "desktop_image": "Bilde av PC-logo",
-            "desktop_image_height": "Maksimalhøyde for PC-logobilde",
-            "mobile_image": "Bilde av mobillogo",
-            "mobile_image_height": "Maksimalhøyde for mobillogobilde",
-            "mobile_image_info": "Hvis du ikke laster opp en mobillogo, brukes PC-logoen i stedet."
-          },
-          "layout": {
-            "option_1": "Én rad",
-            "option_2": "To rader"
-          },
-          "menu_style": {
-            "label": "Menystil på PC",
-            "option_1": "Klassisk (tekst)",
-            "option_2": "Minimal (skuff)",
-            "info": "Når PC-oppsettet er \"to rader\" eller på mobilenheter – hvis den klassiske menyen er for bred – vil den klassiske menyen falle tilbake til den minimale skuffen."
-          },
-          "content": {
-            "search": "Vis søk",
-            "account": "Vis konto",
-            "account_info": "Kundekontoer må være aktivert i [kundeinnstillingene.] (/admin/settings/customer_accounts)",
-            "mobile": "Skjult på mobil"
-          },
-          "content_design": {
-            "label": "Knapper i topptekst vises som",
-            "info": "På mobilenheter vil knappene alltid vises som ikoner.",
-            "option_1": "Ikoner",
-            "option_2": "Etiketter"
-          },
-          "icons_design": {
-            "label": "Oppsett for knapper",
-            "option_1": "Kompakt",
-            "option_2": "Vanlig"
-          },
-          "custom_padding": "Hold topptekstutfylling statisk (ikke følg indre utfyllingsverdi)",
-          "menu_design": {
-            "label_menu": "Menydesign",
-            "label_submenu": "Design for undermeny",
-            "submenu_layout": {
-              "label": "Klassisk undermenyoppsett",
-              "option_1": "Fire kolonner, liten tekst",
-              "option_2": "To kolonner, stor tekst"
-            },
-            "submenu_titles": {
-              "label": "Fremheve menynavn (større tekst)",
-              "option_1": "Undermenyer på første nivå",
-              "option_2": "Undermenyer på andre nivå"
-            },
-            "arrow_links": "Vis pekerpil når pekeren holdes over for undermenykoblinger"
-          },
-          "promotion_blocks_info": "Koble denne blokken til et menyelement for å vise kampanjer i den. [Lær mer](https://borders.helpscoutdocs.com/article/757-header#promotion-block)."
-        },
-        "promotion": {
-          "header_1": "Kampanje 1",
-          "header_2": "Kampanje 2",
-          "show": "Vis kampanje"
-        },
-        "promotion_block": {
-          "image_link": "Bildekobling"
-        }
-      },
-      "footer-bar": {
-        "name": "Opphavsrettsfelt"
-      },
-      "promotion_blocks": {
-        "name": "Kampanjeblokk"
-      },
-      "rich_blocks": {
-        "name": "Rike blokker",
-        "block": "Blokk"
-      },
-      "empty-space": {
-        "name": "Tomt rom",
-        "option": "Høyde"
-      }
-    },
-    "drawers": {
-      "name": "Skuffegruppe",
-      "navigation": {
-        "name": "Navigasjonsskuff",
-        "info": "Konfigurer innholdet i menyen som vises på mobile enheter eller når den er konfigurert deretter.",
-        "settings": {
-          "menu": "Meny",
-          "title": "Menytittel",
-          "title_size": "Størrelse på menytittel",
-          "title_weight": "Menytittelvekt",
-          "show_social_links": "Vis sosiale koblinger"
-        }
-      },
-      "search": {
-        "name": "Søkeskuff",
-        "settings": {
-          "menu_title": "Utvalgte koblinger",
-          "menu_info_1": "Denne menyen viser ikke rullegardinelementer.",
-          "menu_info_2": "Vis menytittel"
-        }
-      },
-      "cart": {
-        "name": "Handlekurvskuff",
-        "info_1": "Handlekurvskuff vises bare for kundene dine hvis du har satt handlekurvtypen til skuff i temainnstillingene."
-      }
-    },
-    "settings_schema": {
-      "options": {
-        "default": "Standard",
-        "extra_small": "Ekstra liten",
-        "small": "Liten",
-        "regular": "Vanlig",
-        "medium": "Middels",
-        "large": "Stor",
-        "extra_large": "Ekstra stor",
-        "huge": "Kjempestor",
-        "extra_huge": "Ekstra stor",
-        "above": "Over",
-        "below": "Under",
-        "hide": "Skjul",
-        "list": "Liste",
-        "three_quarters": "Tre fjerdedeler"
-      },
-      "labels": {
-        "overlayg": "Overlegg-gruppe",
-        "newsletter": "Nyhetsbrev",
-        "newsletter_info": "Kunder som abonnerer, vil få e-postadressen sin lagt til i \"godtar markedsføring\" [kundeliste](/admin/customers?query=&amp;accepts_marketing=1).",
-        "cookies": "Informasjonskapsler",
-        "cookies_info": "Popover for informasjonskapsler vil bare være synlig hvis kundedata er satt til å bli samlet inn etter samtykke. [Lær mer](https://borders.helpscoutdocs.com/article/755-popovers).",
-        "popovers": "Popovers",
-        "button": "Knapp",
-        "button_url": "Kobling til knapp",
-        "button_text": "Etikett for knapp",
-        "show_filters_as": "Vis filtre som",
-        "options": {
-          "option_1": "Sidepanelet",
-          "option_2": "Liste",
-          "option_8": "Halvparten",
-          "option_9": "To tredjedeler"
-        },
-        "spacing": "Mellomrom mellom tekst",
-        "email": "E-post",
-        "collection_navigation": "Navigasjon for samlingen",
-        "show_collection_image": "Vis bilde av samlingen",
-        "show_collection_image_info": "Hvis en samling ikke har et bilde, brukes det fremhevede bildet av det første produktet",
-        "rotating_images": "Roterende bilder",
-        "rotating_speed": "Rotasjonshastighet",
-        "comment_size_limit": "Grense for kommentarstørrelse",
-        "article_meta": "Artikkel meta",
-        "text": "Tekst",
-        "tabs": "Kategorier",
-        "tab_1": "Fane 1",
-        "tab_2": "Fane 2",
-        "tab_3": "Fane 3",
-        "section_footer": "Bunntekst for inndeling",
-        "image_text": "Bildetekst",
-        "image_alignment": "Bildejustering",
-        "desktop_layout": "PC-oppsett",
-        "show_tags": "Vis etiketter",
-        "show_date": "Vis dato",
-        "show_comments": "Vis kommentarer",
-        "show_author": "Vis forfatter",
-        "show_excerpt": "Show excerpt",
-        "details": "Detaljer",
-        "number_of_posts": "Antall innlegg",
-        "content": "Innhold",
-        "content_alignment": "Justering av innhold",
-        "content_width": "Innholdsbredde",
-        "show_image": "Vis bilde",
-        "show_products_number": "Vis produktnummer",
-        "show_link_to_collections": "Vis kobling til alle samlinger",
-        "centered_content": "Sentrert innhold",
-        "media_aspect_ratio": "Sideforhold i media",
-        "media_position_on_desktop": "Medieposisjon på PC",
-        "media_position_on_mobile": "Medieposisjon på mobil",
-        "media_shape": "Mediefigur",
-        "media_shape_options": {
-          "option_0": "Ingen",
-          "option_1": "Toppavrundet",
-          "option_2": "Høyreavrundet",
-          "option_3": "Bunnavrundet",
-          "option_4": "Venstreavrundet",
-          "option_5": "Helt avrundet"
-        },
-        "image_overlay": "Bildeoverlegg",
-        "media_overlay": "Medieoverlegg",
-        "media_overlay_opacity": "Overleggsopasitet",
-        "fill_height_with_media": "Fyll hele høyden med medier",
-        "overlap_media": "Overlappe innhold på PC",
-        "media": "Media",
-        "container": "Beholder",
-        "header": "Topptekst",
-        "grid": "Rutenett",
-        "hide_image_icon": "Skjul bilder/ikoner",
-        "buttons": "Knapper",
-        "breadcrumbs": "Breadcrumbs (navigasjonsinfo)",
-        "animations": "Animasjoner",
-        "text_style": "Tekststil",
-        "text_size": "Tekststørrelse",
-        "content_text_size": "Content text size",
-        "settings": "Innstillinger",
-        "truncate_testimonial_words": "Avkorte vitnesbyrd (ord)",
-        "image_cropped": "Bildet vil bli beskåret for å fylle hele skjermens høyde.",
-        "hide_section": "Skjul inndeling hvis dynamisk innhold ikke finnes",
-        "show_cart": "Vis handlekurv",
-        "center_logo_image_on_mobile": "Midtstill logobilde på mobil",
-        "center_logo_image_on_mobile_info": "Fungerer bare med midtstilt topptekstjustering",
-        "custom_image_info": "1200 x 1200 piksler .jpg anbefales."
-      },
-      "typography": {
-        "letter_spacing": {
-          "heading": "Bokstavavstand"
-        }
-      },
-      "product_grid": {
-        "thumbnail": "Miniatyrbilde av media",
-        "grid": "Design av produktrutenett",
-        "quick_buy": "Kort for hurtigkjøp",
-        "quick_buy_info": "Legger til en umiddelbar \"legg i handlekurv\"-knapp. Hvis produktet har varianter, vil det vise et \"hurtigkjøp\"-kort.",
-        "animations": {
-          "label": "Animasjon når musepeker holdes over",
-          "option_1": "Ingen",
-          "option_2a": "Zoome inn",
-          "option_2b": "Zoome ut",
-          "option_3": "Sekundært bilde",
-          "option_4": "Repetisjon (stil 1)",
-          "option_5": "Repetisjon (stil 2)"
-        },
-        "locations": {
-          "button": "Posisjon for hurtigkjøpsknapp",
-          "badges": "Merker posisjon"
-        },
-        "extra_caption": {
-          "label": "Dynamisk bildetekst",
-          "info": "Dette temaet lar deg legge til en ekstra bildetekst med dynamisk innhold. [Lær mer](https://borders.helpscoutdocs.com/article/758-product-grid).",
-          "position": {
-            "label": "Posisjon",
-            "option_1": "Over tittelen",
-            "option_2": "Under tittelen"
-          }
-        }
-      },
-      "product_card": {
-        "badges": {
-          "settings": {
-            "discount_badge_option__3": "Beløp spart"
-          }
-        }
-      },
-      "embellishments": {
-        "image_loading": {
-          "label": "Visuelle effekter for bildeinnlasting",
-          "option_2": "Pikselere",
-          "option_3": "Ensfarget",
-          "option_4": "Ingen"
-        },
-        "image_animations": {
-          "label": "Bilde ved musepeker over animasjoner",
-          "info": "Gjelder for enkelte bilder som har koblinger (annet enn produktelementer)."
-        },
-        "text_links": {
-          "name": "Tekst lenker"
-        },
-        "text_underline": {
-          "label": "Mus over effekt",
-          "option_1": "Utheving (uthevingsfarge)",
-          "option_2": "Understreking (tekstfarge)",
-          "option_3": "Kursiv"
-        },
-        "link_arrow": {
-          "label": "Vis pilen når pekeren holdes over",
-          "info": "For lenker i undermenyer, skuffer og noen få andre seksjoner."
-        },
-        "card_hover": {
-          "label": "Effekt av pekerfølsomme kort",
-          "option_1": "Ingen",
-          "option_2": "Uthevingsfarge"
-        },
-        "parallax": {
-          "label": "Rulleeffekter",
-          "option_1": "Animere bestemte deler til visning",
-          "option_2": "Legg til subtil zoom på bilder",
-          "mobile_info": "Effekter fungerer ikke på mobilenheter av ytelsesgrunner."
-        }
-      },
-      "info_messages": {
-        "fill_height_with_media": "Media vil beskjære for å fylle hele høyden på kortet på skrivebordet. På mobil vises mediene alltid fullt ut."
-      },
-      "borders": {
-        "name": "Kantlinjer",
-        "show": "Vis kantlinje",
-        "border_color": "Farge på kantlinje",
-        "border_width": "Kantlinjebredde",
-        "border_style": {
-          "label": "Kantlinjestil",
-          "option_1": "Solid",
-          "option_2": "Stiplet",
-          "option_3": "Prikket"
-        },
-        "border_padding": "Legge til utfylling på kantlinjen",
-        "remove": {
-          "hide_borders": "Skjule kantlinjer",
-          "hide_section_title_border": "Skjul kantlinje for overskrift",
-          "hide_section_bottom_border": "Skjul nedre kantlinje for inndeling",
-          "padding": "Fjern indre utfylling",
-          "radius": "Fjerne kantlinjeradius",
-          "padding_and_border": "Fjern indre utfylling og kantradius"
-        }
-      },
-      "colors": {
-        "header_section": "Seksjonsdesign",
-        "header_inner": "Indre innholdsdesign",
-        "header_block": "Blokkdesign",
-        "options": {
-          "body_background": "Kroppsbakgrunn",
-          "foreground": "Forgrunn"
-        }
-      },
-      "layout_labels": {
-        "mobile_layout": "Mobiloppsett",
-        "style": "Stil",
-        "layout": "Oppsett",
-        "content": "Innhold",
-        "section_heading": {
-          "label": "Seksjonsoverskrift"
-        },
-        "section_heading_navigation": {
-          "label": "Vis navigasjonselementer inni for glidebrytere på PC",
-          "info": "På mobilenheter vil glidebryternavigering alltid vises under seksjonen"
-        },
-        "none": "Ingen"
-      },
-      "icons": {
-        "no_icon": "Ikke noe ikon",
-        "value": "jord-klode",
-        "earth_globe": "Jordklode",
-        "flag": "Flagg",
-        "helpline": "Hjelpetelefon",
-        "like_hand": "Like-hånd",
-        "map_marker": "Kartmarkør",
-        "security_shield": "Sikkerhetsskjold",
-        "star": "Stjerne",
-        "appointment": "Avtale",
-        "archive_box": "Arkiv-boksen",
-        "box": "Eske",
-        "checkout_cart": "Utsjekking for handlekurv",
-        "currency": "Valuta",
-        "delivery": "Levering",
-        "delivery_time": "Leveringstid",
-        "giftbox": "Gaveeske",
-        "label": "Etikett",
-        "open_24_hours": "Åpent 24 timer",
-        "open_box": "Åpen boks",
-        "paper_bag": "Papirpose",
-        "shipping_truck": "Fraktbil",
-        "store": "Butikk",
-        "time": "Tid",
-        "time_limit": "Tidsbegrensning",
-        "wallet": "Lommebok",
-        "group": {
-          "commerce": "Handel",
-          "business": "Forretning"
-        }
-      },
-      "aspect_ratio": {
-        "label": "Størrelsesforhold",
-        "label_minimum": "Minste sideforhold",
-        "landscape": "Landskap (16:9)",
-        "standard": "Standard (3:2)",
-        "wide": "Bred (2:1)",
-        "ultra_wide": "Ultravidvinkel (21:9)"
-      },
-      "cart": {
-        "other_settings": "Funksjonalitet",
-        "cart_actions": {
-          "label": "Handlinger i skuffevogn",
-          "option_1": "Vis knappen \"vis handlekurv\"",
-          "option_2": "Vis knappen \"utsjekking\"",
-          "option_3": "Vis begge deler"
-        },
-        "checkout_buttons_info": "Akselererte utsjekkingsknapper kjører bare ved første sideinnlasting, så de vil forsvinne etter enhver handlekurvinteraksjon.",
-        "recommendations": "Anbefalinger for handlekurv",
-        "recommendations_info": "Produktanbefalinger kurateres automatisk av Shopify. Hvis du vil avgrense listen, legger du til Søk og oppdag-appen. [Lær mer] (https://help.shopify.com/manual/online-store/search-and-discovery/product-recommendations)"
-      },
-      "buttons_forms": {
-        "name": "Knapper og skjemaer",
-        "border_radius": {
-          "label": "Rundhet i hjørner",
-          "option_1": "Ingen",
-          "option_2": "Litt avrundet",
-          "option_3": "Avrundet",
-          "option_4": "Helt avrundet"
-        },
-        "text_transform": "Bruke store etiketter for knapper"
-      }
-    }
-  },
-  "footer-menu-items": {
-    "open_links_in_new_window": "Åpne kobling i et nytt vindu",
-    "language_country_selector": {
-      "name": "Språk- og landvelger"
-    }
   }
 }

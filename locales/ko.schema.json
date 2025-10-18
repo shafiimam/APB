@@ -8,73 +8,6 @@
  * ------------------------------------------------------------
  */
 {
-  "sections-categories": {
-    "promotions": "프로모션",
-    "products": "제품",
-    "content": "콘텐츠",
-    "brand-trust": "브랜드 신뢰",
-    "media-galleries": "미디어 및 갤러리",
-    "storytelling": "스토리텔링",
-    "custom": "사용자 지정",
-    "forms": "양식",
-    "layout": "레이아웃",
-    "collections": "컬렉션",
-    "presets": {
-      "media_collage": "미디어 콜라주",
-      "text_cards_collage": "텍스트 카드 콜라주",
-      "flex_promotion_cards": "유연한 프로모션 카드",
-      "promotion_slider": "프로모션 슬라이더",
-      "search_bar": "검색창",
-      "rich_text_with_image": "이미지가 있는 리치 텍스트",
-      "fullwidth_text_banner": "전체 너비 텍스트 배너",
-      "heading_text": "제목 및 텍스트",
-      "logo_list": "로고 목록",
-      "logo": "로고",
-      "fullwidth_media_with_text": "텍스트 포함 전체 너비 미디어",
-      "faq": "자주 묻는 질문",
-      "events_calendar": "이벤트 달력"
-    }
-  },
-  "sections-visibility": {
-    "label": "섹션 표시",
-    "options": {
-      "always": "항상 표시",
-      "mobile": "모바일에서만 표시",
-      "desktop": "데스크탑에서만 표시"
-    }
-  },
-  "flex-cards": {
-    "header": "플렉스 카드",
-    "settings": {
-      "height": {
-        "desktop": "데스크탑 미디어 높이",
-        "auto": "모바일에서 미디어 높이 유지",
-        "mobile": "모바일 미디어 높이"
-      },
-      "image_visibility": "미디어 표시 안 함",
-      "enhance_first_image": "첫 번째 이미지 향상",
-      "star-rating": {
-        "name": "별점",
-        "color": "별 색상"
-      }
-    }
-  },
-  "notes-discounts": {
-    "header": "메모 및 할인",
-    "show_discount_code": {
-      "label": "장바구니 할인 활성화",
-      "text": "할인 문구",
-      "placeholder": "할인 코드",
-      "collapsible": "장바구니 서랍 내에서 메모 및 할인 필드를 접을 수 있도록 설정"
-    }
-  },
-  "back-in-stock-alert": {
-    "header": "재입고 알림",
-    "content": "고객이 이 양식을 작성하면 상점 소유자에게 이메일이 전송됩니다. 제품이 재입고되면 상점 소유자가 수동으로 고객에게 알림을 보내야 합니다.",
-    "info": "이 재입고 알림 양식은 제품이 품절일 때 표시됩니다.",
-    "succcess_message": "성공 메시지",
-    "email_message": "이메일 메시지"
-  },
   "theme_blocks": {
     "group": {
       "name": "콘텐츠 그룹"
@@ -254,11 +187,10 @@
     "sticky_atc_style_floating": "Floating"
   },
   "performance": {
-    "header": "SEO 및 기타 설정",
+    "header": "SEO 및 성능",
     "name": "성능",
     "label": "마우스 오버 시 링크 사전로드",
-    "info": "페이지의 인지되는 로딩 속도를 증가시킵니다.",
-    "slider_pagination": "슬라이더 내비게이션 요소 내부에 페이지 매김 표시"
+    "info": "페이지의 인지되는 로딩 속도를 증가시킵니다."
   },
   "recently_viewed": {
     "enable_recently_viewed_products": "최근 본 상품 활성화",
@@ -357,7 +289,7 @@
           "label": "미디어 종횡비"
         },
         "show_secondary_image": {
-          "label": "마우스오버 시 두 번째 상품 미디어 표시"
+          "label": "마우스오버시 두 번째 제품 미디어 표시"
         },
         "enhance_featured_products": {
           "label": "대표 제품 강조",
@@ -654,8 +586,7 @@
       "cart_upsell": {
         "name": "개별 제품 추천",
         "product": "제품",
-        "info": "동적 추천은 장바구니에 있는 상품을 기반으로 합니다. 시간이 지남에 따라 변화하며 개선됩니다. [더 알아보기](https://help.shopify.com/en/manual/online-store/storefront-search/search-and-discovery-recommendations)",
-        "product_info": "하나의 버전이 있는 제품에만 \"빠른 구매\" 버튼이 표시됩니다."
+        "info": "동적 추천은 장바구니에 있는 상품을 기반으로 합니다. 시간이 지남에 따라 변화하며 개선됩니다. [더 알아보기](https://help.shopify.com/en/themes/development/recommended-products)"
       },
       "gift_wrapping": {
         "name": "선물 포장",
@@ -902,7 +833,7 @@
           },
           "icons_list": "동적 아이콘 목록",
           "products-list": {
-            "name": "상품 목록"
+            "name": "Products list"
           }
         }
       },
@@ -1638,6 +1569,10 @@
             "options__3": "항상 보여지기",
             "show_on_mobile": "모바일에서 표시"
           }
+        },
+        "borders": {
+          "label": "테두리 불투명도",
+          "info": "테두리는 섹션 사이의 구분선으로 디자인되었으며, 텍스트 색상이 사용됩니다."
         }
       },
       "sections": {
@@ -1659,7 +1594,8 @@
                   "label": "컬렉션 이미지 표시",
                   "info": "상위 항목이 컬렉션인 경우에만 적용됩니다."
                 }
-              }
+              },
+              "info_2": "이 메뉴는 하위 메뉴 한 단계만 지원합니다."
             },
             "promotional_block": {
               "name": "프로모션 블록",
@@ -1704,6 +1640,10 @@
               "name": "메뉴",
               "label": "메뉴"
             }
+          },
+          "custom-icon": {
+            "label": "사용자 정의 아이콘",
+            "info": "128 x 128px .png 필요"
           }
         },
         "main-product": {
@@ -1746,7 +1686,261 @@
             "countdown_timezone": "시간대",
             "size": "배너 높이"
           }
+        },
+        "testimonials": {
+          "custom_avatar": {
+            "label": "작성자의 아바타 표시",
+            "info": "140 x 140 .png 필요"
+          },
+          "mobile_layout": {
+            "header": "모바일 레이아웃",
+            "label": "모바일 기기에서 가로 슬라이더로 전환"
+          }
+        },
+        "collection-slider": {
+          "name": "대표 컬렉션 슬라이더"
+        },
+        "rich-text": {
+          "overlay": "이미지 오버레이 표시",
+          "image_position": "이미지 위치"
+        },
+        "heading": {
+          "settings": {
+            "text_size": {
+              "label": "제목 크기",
+              "options__1": {
+                "label": "보통"
+              },
+              "options__2": {
+                "label": "크게"
+              },
+              "options__3": {
+                "label": "작게"
+              }
+            },
+            "line": {
+              "name": "수평선"
+            }
+          }
+        },
+        "image-with-text": {
+          "settings": {
+            "image_height": {
+              "label": "이미지 높이",
+              "options__1": "절반",
+              "options__2": "전체 높이"
+            },
+            "overlay": {
+              "label": "이미지 오버레이"
+            }
+          }
+        },
+        "apps": {
+          "settings": {
+            "padding": "패딩 없음"
+          }
+        },
+        "video-background": {
+          "settings": {
+            "overlay": "비디오 오버레이"
+          }
+        },
+        "popup": {
+          "settings": {
+            "image": {
+              "header": "이미지",
+              "label": "이미지",
+              "info": "960 x 1200px .jpg 권장",
+              "link": "이미지 링크",
+              "show_on_mobile": "모바일에서 이미지 표시"
+            }
+          }
+        },
+        "promotions": {
+          "names": {
+            "home": "홈페이지 프로모션 배너",
+            "product": "제품 페이지 프로모션 배너",
+            "cart": "카트 페이지 프로모션너"
+          },
+          "settings": {
+            "show": "배너 표시",
+            "link": "링크",
+            "link_info": "제품이나 컬렉션일 경우 링크가 스마트 오브젝트로 바뀝니다.",
+            "background": "배경 색상",
+            "text": "글자 색상",
+            "product_info": "이 테마는 개별 제품 페이지마다 고유한 콘텐츠를 보여줍니다. [더 알아보기](https://shopify-support.krownthemes.com/article/864-split-product-page#Setup-unique-promotions-for-product-pages-Sk1AS)"
+          }
+        },
+        "main-collection-page": {
+          "name": "컬렉션 페이지",
+          "settings": {
+            "banner": {
+              "name": "컬렉션 배너",
+              "show": "컬렉션 배너 표시"
+            },
+            "product_grid": {
+              "name": "제품 그리드",
+              "products_per_row": "제품 행"
+            },
+            "pagination_style": {
+              "label": "페이지 매기기 스타일",
+              "options__1": "간소하게",
+              "options__2": "클래식"
+            },
+            "desktop_layout": {
+              "label": "데스크톱 레이아웃",
+              "options__1": "화면 나눔",
+              "options__2": "전체 너비",
+              "info": "모바일 기기에서 레이아웃은 항상 전체 너비입니다"
+            },
+            "mobile_layout": {
+              "overlay_background": "이미지 오버레이 배경",
+              "overlay_text": "이미지 오버레이 텍스트",
+              "info": "컬렉션 이미지가 텍스트 뒤에 표시되는 경우에 대한 선택적인 색상 제어"
+            }
+          }
+        },
+        "main-collection-navigation": {
+          "name": "컬렉션 내비게이션",
+          "settings": {
+            "style": {
+              "label": "레이아웃",
+              "options__1": "화면 나눔",
+              "options__2": "전체 너비",
+              "info": "가까운 컬렉션은 조재하는 경우에만 나타납니다"
+            },
+            "show_image": {
+              "label": "컬렉션 이미지 표시",
+              "info": "컬렉션에 이미지가 없을 경우, 첫 번째 상품의 대표 이미지가 사용됩니다"
+            }
+          }
+        },
+        "main-page": {
+          "name": "메인 페이지"
+        },
+        "main-404": {
+          "name": "메인 404"
+        },
+        "main-contact-page": {
+          "name": "연락처 페이지"
+        },
+        "main-blog-page": {
+          "name": "블로그 페이지"
+        },
+        "main-article-page": {
+          "settings": {
+            "layout": {
+              "label": "레이아웃",
+              "options__1": "텍스트 뒤의 이미지",
+              "options__2": "이미지 표시 안함",
+              "options__3": "텍스트가 없는 이미지",
+              "groups__1": "제목을 왼쪽에",
+              "groups__2": "제목을 오른쪽에",
+              "info": "모바일 기기에서 이미지는 전체 너비 행에 표시되지만 텍스트 설정은 유지됩니다."
+            },
+            "information": {
+              "header": "글 정보"
+            }
+          }
+        },
+        "gift-card": {
+          "name": "기프트 카드",
+          "logo_width": "로고 이미지 너비"
+        },
+        "map": {
+          "name": "지도",
+          "settings": {
+            "address_label": "주소 및 시간",
+            "map": {
+              "enable": "지도 활성화",
+              "address": "지도 주소",
+              "api": {
+                "label": "Google 지도 API 키",
+                "info": "지도를 보여주려면 [Google 지도 API 키](http://shopify-support.krownthemes.com/article/385-generate-an-api-key-for-google-maps) 를 등록해야 합니다."
+              },
+              "image": {
+                "label": "이미지",
+                "info": "지도를 불러올 수 없는 경우 보여집니다."
+              },
+              "style": {
+                "label": "지도 스타일",
+                "options__1": "밝게",
+                "options__2": "어둠"
+              },
+              "marker": {
+                "label": "지도 사용자 정의 핀",
+                "info": "240 x 240px 투명 .png"
+              }
+            }
+          }
+        },
+        "split-screen-slider": {
+          "name": "슬라이드 쇼",
+          "settings": {
+            "colors": {
+              "background": {
+                "label": "사용자 정의 배경 색상",
+                "info": "분할 화면 레이아웃에만 적용"
+              },
+              "text": "사용자 정의 글자 색상",
+              "overlay": {
+                "label": "이미지 오버레이",
+                "info": "전체 너비 레이아웃에만 적용"
+              }
+            },
+            "desktop_layout": {
+              "header": "데스크톱 레이아웃",
+              "label": "텍스트 위치",
+              "options__1": "왼쪽",
+              "options__2": "오른쪽"
+            },
+            "mobile_layout": {
+              "header": "모바일 레이아웃",
+              "info": "모바일 기기에서 스크롤 슬라이더가 스와이프 슬라이더로 바뀝니다.",
+              "height": {
+                "label": "슬라이더 높이",
+                "options__1": "전체",
+                "options__2": "크게",
+                "options__3": "작게"
+              }
+            },
+            "typography": {
+              "header": "타이포그라피",
+              "headings_size": "제목 크기"
+            }
+          },
+          "blocks": {
+            "slide": {
+              "name": "슬라이드",
+              "settings": {
+                "tagline": "태그라인",
+                "video": {
+                  "label": "동영상 URL (.mp4 파일)",
+                  "info": "또한 비디오를 재생할 수 없는 경우 표시되는 폴백 이미지를 제공합니다."
+                },
+                "image": {
+                  "label": "이미지",
+                  "info": "분할 화면 스타일의 경우 사각형 이미지를 제공하고 전체 너비 스타일의 경우 가로 이미지를 제공하는 것이 가장 좋습니다."
+                },
+                "mobile_image": {
+                  "label": "모바일 이미지",
+                  "info": "모바일 이미지에서 대체 이미지가 보여집니다"
+                }
+              }
+            }
+          }
+        },
+        "blog-posts": {
+          "settings": {
+            "mobile_layout": "가로 스와이프 슬라이더로 바뀝니다",
+            "slider_colors": "모바일 기기에서 텍스트가 이미지 위에 나타납니다 이 경우 더 나은 가시성을 위해 사용자 정의 색상을 선택할 수 있습니다."
+          }
         }
+      },
+      "product-header-extra": {
+        "name": "모바일 기기상 위치",
+        "label": "제품 갤러리 상단",
+        "info": "모바일 기기에서 제품 헤더를 제품 갤러리 상단에 보여줄 지 선택할 수 있습니다."
       }
     },
     "main-cart-footer": {
@@ -1758,7 +1952,7 @@
       }
     },
     "main-cart-items": {
-      "name": "장바구니 품목"
+      "name": "카트 제품"
     },
     "main-list-collections": {
       "name": "컬렉션 목록 페이지",
@@ -1822,8 +2016,7 @@
           "options__6": {
             "label": "제품 수, 적음부터"
           }
-        },
-        "items_per_row": "각 행의 항목 수"
+        }
       }
     },
     "sidebar": {
@@ -2229,9 +2422,7 @@
       }
     },
     "image": {
-      "name": "이미지",
-      "mobile_image": "모바일 이미지(선택 사항)",
-      "fullwidth": "전체 폭"
+      "name": "이미지"
     },
     "apps": {
       "name": "앱",
@@ -2558,7 +2749,7 @@
       }
     },
     "main-article": {
-      "name": "블로그 게시물",
+      "name": "기사 페이지",
       "blocks": {
         "featured_image": {
           "name": "대표 이미지",
@@ -2599,6 +2790,9 @@
         },
         "blog_navigation": {
           "name": "인접 포스트 링크"
+        },
+        "tags": {
+          "label": "기사 태그"
         }
       }
     },
@@ -2731,7 +2925,7 @@
         },
         "header__1": {
           "content": "제품 천",
-          "info": "동적 추천은 주문 정보와 제품 정보를 사용하여 점점 더 개선되고 변화합니다. [더 알아보기](https://help.shopify.com/en/manual/online-store/storefront-search/search-and-discovery-recommendations)"
+          "info": "동적 추천은 주문 정보와 제품 정보를 사용하여 점점 더 개선되고 변화합니다. [더 알아보기](https://help.shopify.com/en/themes/development/recommended-products)"
         }
       }
     },
@@ -3049,6 +3243,9 @@
           "name": "Text"
         }
       }
+    },
+    "cookies": {
+      "cookies_info": "The cookies popover will only be visible if it customer data is set to be collected after consent. [Learn more](https://shopify-support.krownthemes.com/article/790-cookies-popup)."
     }
   },
   "color-schemes": {
@@ -3058,677 +3255,5 @@
     "default_info": "Used to set colors for account pages, 404 pages, and other pages or sections without color scheme settings.",
     "drawers": "Modals/drawers",
     "other": "Other colors"
-  },
-  "1-2-0": {
-    "section_titles": {
-      "header": "내부 페이지",
-      "info": "내부 페이지의 섹션 제목은 홈페이지와 다른 크기입니다",
-      "label": "내부 페이지의 텍스트 크기"
-    },
-    "sliders": {
-      "header": "Sliders",
-      "label": "Show scroll hint",
-      "info": "Show a small portion of the last item to indicate that the content is scrollable."
-    },
-    "content_toggles": {
-      "invert": "선택된 토글의 색상 스킴을 반전"
-    },
-    "mobile_text_size": {
-      "label": "모바일 텍스트 크기"
-    },
-    "hide_image_on_mobile": {
-      "label": "모바일에서 이미지 숨기기"
-    },
-    "invert": "반전"
-  },
-  "raw-extra-words": {
-    "limit_inner_border": "Limit inner border width to 1px",
-    "go_to_top": "맨 위로 이동",
-    "rotating-badges": {
-      "name": "회전 배지",
-      "block": {
-        "name": "배지",
-        "settings": {
-          "text_info": "아래 최대 문자 수 설정에 따라 텍스트가 잘립니다.",
-          "max_characters": {
-            "label": "최대 문자 수",
-            "info": "배지의 크기는 사용된 문자 수에 의해 결정됩니다."
-          },
-          "characters_spacing": "문자 간격",
-          "border": {
-            "single": "단일",
-            "double": "이중"
-          },
-          "rotation_direction": "회전 방향",
-          "text_scale": "텍스트 스케일",
-          "badge_scale": "배지 스케일"
-        }
-      }
-    },
-    "new_schema": {
-      "container_margins_horizontal": "가로 여백",
-      "container_margins_vertical": "세로 여백",
-      "remove_margin_on_mobile": "모바일에서 여백 삭제",
-      "grid_inner_padding": {
-        "label": "안쪽 여백"
-      },
-      "boxed_layout": {
-        "label": "중앙 고정 폭 레이아웃",
-        "info": "컨테이너 폭을 최대 1360px로 제한합니다."
-      },
-      "borders": {
-        "container": "메인 컨테이너",
-        "sections": "섹션 나누기",
-        "header": "메뉴 항목",
-        "drawers": "형태/드로어",
-        "drawers_info": "드로어 테두리 비활성화",
-        "grid": "그리드 항목",
-        "primary": "기본 테두리",
-        "primary_info": "모든 종류의 그리드 내부와 드로어/메뉴 내부의 내부 칸막이로 사용됩니다.",
-        "primary_width_info": "기본 테두리 폭은 보조 테두리 폭을 초과할 수 없습니다.",
-        "secondary": "보조 테두리",
-        "secondary_info": "섹션을 서로 분리하고 드로어/메뉴 주변의 메인 테두리로 사용됩니다.",
-        "border_padding": {
-          "horizontal": "가로 테두리에 여백 추가",
-          "vertical": "세로 테두리에 여백 추가",
-          "custom_values": {
-            "option_1": "없음",
-            "option_2": "메인 콘텐츠 영역",
-            "option_3": "모든 곳"
-          }
-        }
-      },
-      "border_radius": "테두리 반경",
-      "border_radius_info": "테두리 반경은 배경이 있는 경우에만 적용됩니다.",
-      "section_headings": "섹션 머리글",
-      "page_titles": "페이지 제목",
-      "bottom_padding": "하단 여백",
-      "top_padding": "상단 여백",
-      "text_font": "텍스트 글꼴",
-      "title_font": "제목 글꼴",
-      "bold_text": "텍스트 굵기(볼드)",
-      "bold_title": "Title weight (bold)",
-      "italic_text": "텍스트 스타일(이탤릭체)",
-      "text_transform": "텍스트 변환(대문자)",
-      "heading_text_size": "Heading size",
-      "heading_text_weight": "Heading weight (bold)",
-      "behaviour": "양식",
-      "design": "디자인",
-      "columns": "열",
-      "rows": "행",
-      "hide_icons": "아이콘 숨기기",
-      "hide_media": "미디어 숨기기",
-      "media_height_info": "데스크탑에 있는 카드의 전체 높이를 채우기 위해 미디어를 자릅니다. 모바일에서 미디어는 지정된 화면 비율을 사용합니다.",
-      "custom_border_radius": {
-        "name": "사용자 지정 테두리 반경",
-        "top_left": "왼쪽 상단",
-        "top_right": "오른쪽 상단",
-        "bottom_right": "오른쪽 하단",
-        "bottom_left": "왼쪽 하단"
-      },
-      "buttons_size": "버튼 크기",
-      "buttons_border_width": "버튼 테두리 크기",
-      "button_hover": {
-        "label": "버튼 마우스오버",
-        "option_1": "화살표",
-        "option_2": "강조"
-      },
-      "alignment": "정렬"
-    },
-    "sections": {
-      "headings": {
-        "alignment": {
-          "option_1": "왼쪽",
-          "option_2": "중앙",
-          "option_3": "오른쪽"
-        }
-      },
-      "main-product-page": {
-        "settings": {
-          "gallery": {
-            "header": "제품 갤러리",
-            "layout": "스타일 및 레이아웃",
-            "layout_info": "모바일 장치에서는 기본적으로 1열 슬라이더로 설정됩니다.",
-            "style_scroll": "스크롤",
-            "style_slider": "슬라이더",
-            "mobile_width": "모바일 미디어 폭",
-            "desktop_width": "데스크탑 미디어 폭",
-            "show_thumbnails": "썸네일 표시",
-            "border_radius": "미디어 테두리 반경",
-            "aspect_ratio": "미디어 화면 비율"
-          },
-          "reviews": {
-            "header": "리뷰",
-            "info": "이 설정은 [Shopify 리뷰 앱](https://apps.shopify.com/product-reviews)에서만 사용할 수 있습니다.",
-            "label": "리뷰 앱",
-            "default_option": "기본",
-            "color": "평가 배지 색상"
-          },
-          "functionality": {
-            "header": "기능"
-          }
-        }
-      },
-      "product_grid": {
-        "blocks": {
-          "quick_buy": {
-            "settings": {
-              "style": {
-                "label": "버전 스타일"
-              },
-              "color_swatches": {
-                "name": "색상 견본",
-                "label": "색상 견본 표시",
-                "info": "이 테마에는 색상 버전에 대한 색상 견본이 표시됩니다. [자세히 알아보기](https://borders.helpscoutdocs.com/article/756-color-swatches)"
-              },
-              "color_swatches_label": {
-                "label": "색상 견본 옵션 이름",
-                "info": "색상 견본이 될 여러 옵션 이름(소문자, 쉼표로 구분)을 작성합니다."
-              },
-              "variant_default": {
-                "label": "기본적으로 사용 가능한 첫 번째 버전을 선택합니다.",
-                "info": "이 옵션을 선택하지 않으면 사용자가 구매하기 전에 사용 가능한 버전을 선택해야 합니다."
-              },
-              "unavailable_variants": {
-                "label": "사용할 수 없는 버전 처리",
-                "option_1": "숨기기",
-                "option_2": "비활성화",
-                "option_3": "표시"
-              }
-            }
-          }
-        }
-      },
-      "collections": {
-        "name": "컬렉션 페이지",
-        "banner": {
-          "name": "컬렉션 이미지 배너 디자인",
-          "info": "설정은 컬렉션에 추천 이미지가 있는 경우에만 적용됩니다.",
-          "settings": {
-            "height": "배너 높이"
-          }
-        },
-        "description": {
-          "name": "컬렉션 설명",
-          "info": "이 섹션은 컬렉션에 설명이 있는 경우에만 표시됩니다."
-        },
-        "promo": {
-          "name": "프로모션 카드",
-          "settings": {
-            "position_in_results": "결과 내 위치",
-            "position_in_results_info": "이 위치에서 제품 카드 앞에 프로모션을 삽입합니다.",
-            "show_on_first_page": "첫 페이지에만 표시",
-            "hide_on_mobile": "모바일 장치에서 숨기기"
-          }
-        }
-      },
-      "rich-text": {
-        "separate_by_border": "테두리로 이미지와 텍스트 구분"
-      },
-      "vertical-slider": {
-        "name": "세로 슬라이더",
-        "block": "슬라이드",
-        "settings": {
-          "blending_modes": {
-            "label": "텍스트 혼합 모드",
-            "option_1": "컬러 닷지",
-            "option_2": "차이",
-            "option_3": "제외",
-            "option_4": "더 밝아짐",
-            "option_5": "보통"
-          },
-          "aspect_ratio": {
-            "desktop_label": "데스크탑 화면 비율",
-            "mobile_label": "모바일 화면 비율",
-            "info": "슬라이드의 최대 높이는 화면 높이로 제한됩니다."
-          },
-          "text": {
-            "title": "제목 스타일",
-            "title_heading": "제목 머리글 태그",
-            "subtitle": "자막 스타일",
-            "caption": "캡션 스타일",
-            "subtitle_heading": "자막 머리글 태그",
-            "text_padding": "텍스트 콘텐츠 여백"
-          },
-          "animations": {
-            "disable_zoom": "줌 효과 비활성화",
-            "disable_prlx": "모든 효과 비활성화",
-            "stack": "스택 슬라이드"
-          },
-          "navigation": "슬라이더 탐색 표시"
-        }
-      },
-      "main-product": {
-        "blocks": {
-          "tags": {
-            "name": "아이콘/태그 목록"
-          },
-          "size_guide": {
-            "header": "사이즈 가이드",
-            "name": "사이즈 가이드 옵션 이름",
-            "info": "사이즈 가이드를 표시할 여러 옵션 이름(소문자, 쉼표로 구분)을 작성합니다.",
-            "label": "사이즈 가이드 라벨"
-          },
-          "add_to_cart": {
-            "preorder": "\"선주문\" 버튼 라벨 표시",
-            "inventory": "재고 알림 표시",
-            "design": "버튼 색상 구성표"
-          }
-        },
-        "settings": {
-          "gallery": {
-            "name": "갤러리",
-            "add_borders": "미디어에 테두리 추가",
-            "borders_info": "테두리는 미디어 형태를 사용하지 않는 경우에만 추가됩니다.",
-            "parallax": "제품 슬라이더에 패럴랙스 효과 추가"
-          },
-          "content": {
-            "name": "콘텐츠",
-            "hide_inner_borders": "블록 사이 테두리 숨기기",
-            "hide_gallery_border": "갤러리와 콘텐츠 사이 테두리 숨기기"
-          }
-        }
-      },
-      "header": {
-        "settings": {
-          "logo": {
-            "name": "로고",
-            "desktop_image": "데스크탑 로고 이미지",
-            "desktop_image_height": "데스크탑 로고 이미지 최대 높이",
-            "mobile_image": "모바일 로고 이미지",
-            "mobile_image_height": "모바일 로고 이미지 최대 높이",
-            "mobile_image_info": "모바일 로고를 업로드하지 않으면 데스크탑 로고가 대신 사용됩니다."
-          },
-          "layout": {
-            "option_1": "한 줄",
-            "option_2": "두 줄"
-          },
-          "menu_style": {
-            "label": "데스크탑 메뉴 스타일",
-            "option_1": "클래식(텍스트)",
-            "option_2": "최소(드로어)",
-            "info": "데스크탑 레이아웃이 \"두 줄\"이거나 모바일 장치에서 또는 클래식 메뉴가 너무 넓은 경우 클래식 메뉴는 최소 드로어로 대체됩니다."
-          },
-          "content": {
-            "search": "검색 표시",
-            "account": "계정 표시",
-            "account_info": "고객 계정은 [고객 설정](/admin/settings/customer_accounts)에서 활성화해야 합니다.",
-            "mobile": "모바일에서 숨겨짐"
-          },
-          "content_design": {
-            "label": "머리글의 버튼이 다음과 같이 표시됩니다.",
-            "info": "모바일 장치에서는 버튼이 항상 아이콘으로 표시됩니다.",
-            "option_1": "아이콘",
-            "option_2": "라벨"
-          },
-          "icons_design": {
-            "label": "버튼 레이아웃",
-            "option_1": "소형",
-            "option_2": "일반"
-          },
-          "custom_padding": "머리글 여백을 정적으로 유지(내부 여백 값을 따르지 않음)",
-          "menu_design": {
-            "label_menu": "메뉴 디자인",
-            "label_submenu": "하위 메뉴 디자인",
-            "submenu_layout": {
-              "label": "클래식 하위 메뉴 레이아웃",
-              "option_1": "4열, 짧은 텍스트",
-              "option_2": "2열, 긴 텍스트"
-            },
-            "submenu_titles": {
-              "label": "메뉴 이름 강조(큰 텍스트)",
-              "option_1": "1단계 하위 메뉴",
-              "option_2": "2단계 하위 메뉴"
-            },
-            "arrow_links": "하위 메뉴 링크 마우스오버 시 화살표 표시"
-          },
-          "promotion_blocks_info": "이 블록을 메뉴 항목에 연결하여 그 안에 프로모션을 표시합니다. [자세히 알아보기](https://borders.helpscoutdocs.com/article/757-header#promotion-block)."
-        },
-        "promotion": {
-          "header_1": "프로모션 1",
-          "header_2": "프로모션 2",
-          "show": "프로모션 표시"
-        },
-        "promotion_block": {
-          "image_link": "이미지 링크"
-        }
-      },
-      "footer-bar": {
-        "name": "저작권 표시줄"
-      },
-      "promotion_blocks": {
-        "name": "프로모션 블록"
-      },
-      "rich_blocks": {
-        "name": "리치 블록",
-        "block": "블록"
-      },
-      "empty-space": {
-        "name": "빈 공간",
-        "option": "높이"
-      }
-    },
-    "drawers": {
-      "name": "드로어 그룹",
-      "navigation": {
-        "name": "내비게이션 드로어",
-        "info": "모바일 장치에 표시되는 메뉴의 콘텐츠를 구성하거나 그에 따라 설정하는 경우 구성합니다.",
-        "settings": {
-          "menu": "메뉴",
-          "title": "메뉴 제목",
-          "title_size": "메뉴 제목 크기",
-          "title_weight": "메뉴 제목 두께",
-          "show_social_links": "소셜 링크 표시"
-        }
-      },
-      "search": {
-        "name": "드로어 검색",
-        "settings": {
-          "menu_title": "추천 링크",
-          "menu_info_1": "이 메뉴에는 드롭다운 항목이 표시되지 않습니다.",
-          "menu_info_2": "메뉴 제목 표시"
-        }
-      },
-      "cart": {
-        "name": "장바구니 드로어",
-        "info_1": "장바구니 드로어는 테마 설정에서 장바구니 유형을 드로어로 설정한 경우에만 고객에게 표시됩니다."
-      }
-    },
-    "settings_schema": {
-      "options": {
-        "default": "기본형",
-        "extra_small": "초소형",
-        "small": "소형",
-        "regular": "일반형",
-        "medium": "중형",
-        "large": "대형",
-        "extra_large": "초대형",
-        "huge": "거대함",
-        "extra_huge": "매우 거대함",
-        "above": "초과",
-        "below": "미만",
-        "hide": "숨기기",
-        "list": "목록",
-        "three_quarters": "3/4"
-      },
-      "labels": {
-        "overlayg": "그룹 오버레이",
-        "newsletter": "뉴스레터",
-        "newsletter_info": "구독하는 고객의 이메일 주소는 \"마케팅 수락\" [고객 목록](/admin/customers?query=&amp;accepts_marketing=1)에 추가됩니다.",
-        "cookies": "쿠키",
-        "cookies_info": "쿠키 팝업창은 동의 후 고객 데이터가 수집되도록 설정된 경우에만 표시됩니다. [자세히 알아보기](https://borders.helpscoutdocs.com/article/755-popovers).",
-        "popovers": "팝업창",
-        "button": "버튼",
-        "button_url": "버튼 링크",
-        "button_text": "버튼 라벨",
-        "show_filters_as": "필터를 다음과 같이 표시",
-        "options": {
-          "option_1": "사이드바",
-          "option_2": "목록",
-          "option_8": "1/2",
-          "option_9": "2/3"
-        },
-        "spacing": "텍스트 간격",
-        "email": "이메일",
-        "collection_navigation": "컬렉션 탐색",
-        "show_collection_image": "컬렉션 이미지 표시",
-        "show_collection_image_info": "컬렉션에 이미지가 없는 경우 첫 번째 제품의 추천 이미지가 사용됩니다.",
-        "rotating_images": "이미지 회전",
-        "rotating_speed": "회전 속도",
-        "comment_size_limit": "댓글 크기 제한",
-        "article_meta": "메타 문서",
-        "text": "텍스트",
-        "tabs": "탭",
-        "tab_1": "탭 1",
-        "tab_2": "탭 2",
-        "tab_3": "탭 3",
-        "section_footer": "섹션 바닥글",
-        "image_text": "이미지 텍스트",
-        "image_alignment": "이미지 정렬",
-        "desktop_layout": "데스크탑 레이아웃",
-        "show_tags": "태그 표시",
-        "show_date": "날짜 표시",
-        "show_comments": "댓글 표시",
-        "show_author": "작성자 표시",
-        "show_excerpt": "Show excerpt",
-        "details": "세부 정보",
-        "number_of_posts": "게시글 수",
-        "content": "콘텐츠",
-        "content_alignment": "콘텐츠 정렬",
-        "content_width": "콘텐츠 폭",
-        "show_image": "이미지 표시",
-        "show_products_number": "제품 번호 표시",
-        "show_link_to_collections": "모든 컬렉션에 링크 표시",
-        "centered_content": "콘텐츠 중앙 배치",
-        "media_aspect_ratio": "미디어 화면 비율",
-        "media_position_on_desktop": "데스크탑 내 미디어 위치",
-        "media_position_on_mobile": "모바일 내 미디어 위치",
-        "media_shape": "미디어 형태",
-        "media_shape_options": {
-          "option_0": "없음",
-          "option_1": "상단이 둥근 형태",
-          "option_2": "오른쪽이 둥근 형태",
-          "option_3": "바닥이 둥근 형태",
-          "option_4": "왼쪽이 둥근 형태",
-          "option_5": "전체가 둥근 형태"
-        },
-        "image_overlay": "이미지 오버레이",
-        "media_overlay": "미디어 오버레이",
-        "media_overlay_opacity": "오버레이 투명도",
-        "fill_height_with_media": "전체 높이를 미디어로 채우기",
-        "overlap_media": "데스크탑에서 콘텐츠 겹치기",
-        "media": "미디어",
-        "container": "컨테이너",
-        "header": "머리글",
-        "grid": "그리드",
-        "hide_image_icon": "이미지/아이콘 숨기기",
-        "buttons": "버튼",
-        "breadcrumbs": "이동 경로",
-        "animations": "애니메이션",
-        "text_style": "텍스트 스타일",
-        "text_size": "텍스트 크기",
-        "content_text_size": "Content text size",
-        "settings": "설정",
-        "truncate_testimonial_words": "후기(단어) 잘라내기",
-        "image_cropped": "이미지가 전체 화면 높이에 맞게 잘립니다.",
-        "hide_section": "다이내믹 콘텐츠가 없는 경우 섹션 숨기기",
-        "show_cart": "장바구니 표시",
-        "center_logo_image_on_mobile": "모바일 중앙 로고 이미지",
-        "center_logo_image_on_mobile_info": "머리글 정렬을 중앙에 맞출 때만 작동합니다.",
-        "custom_image_info": "1200 x 1200px .jpg 권장."
-      },
-      "typography": {
-        "letter_spacing": {
-          "heading": "글자 간격"
-        }
-      },
-      "product_grid": {
-        "thumbnail": "미디어 썸네일",
-        "grid": "제품 그리드 디자인",
-        "quick_buy": "빠른 구매 카드",
-        "quick_buy_info": "즉시 \"장바구니에 담기\" 버튼을 추가합니다. 제품에 여러 버전이 있는 경우 \"빠른 구매\" 카드가 표시됩니다.",
-        "animations": {
-          "label": "애니메이션 위에 마우스 놓기",
-          "option_1": "없음",
-          "option_2a": "확대",
-          "option_2b": "축소",
-          "option_3": "보조 이미지",
-          "option_4": "반복(스타일 1)",
-          "option_5": "반복(스타일 2)"
-        },
-        "locations": {
-          "button": "빠른 구매 버튼 위치",
-          "badges": "배지 위치"
-        },
-        "extra_caption": {
-          "label": "다이내믹 캡션",
-          "info": "이 테마를 사용하면 다이내믹 콘텐츠로 캡션을 추가할 수 있습니다. [자세히 알아보기](https://borders.helpscoutdocs.com/article/758-product-grid).",
-          "position": {
-            "label": "위치",
-            "option_1": "제목 위",
-            "option_2": "제목 아래"
-          }
-        }
-      },
-      "product_card": {
-        "badges": {
-          "settings": {
-            "discount_badge_option__3": "저장된 수량"
-          }
-        }
-      },
-      "embellishments": {
-        "image_loading": {
-          "label": "이미지 로딩 시각 자료",
-          "option_2": "픽셀화",
-          "option_3": "단색",
-          "option_4": "없음"
-        },
-        "image_animations": {
-          "label": "애니메이션 위에 이미지 마우스 놓기",
-          "info": "링크가 있는 일부 이미지(제품 항목 제외)에 적용됩니다."
-        },
-        "text_links": {
-          "name": "텍스트 링크"
-        },
-        "text_underline": {
-          "label": "마우스오버 효과",
-          "option_1": "하이라이트(강조 색상)",
-          "option_2": "밑줄(텍스트 색상)",
-          "option_3": "이탤릭체"
-        },
-        "link_arrow": {
-          "label": "마우스오버 시 화살표 표시",
-          "info": "하위 메뉴, 드로어 및 기타 몇 가지 섹션의 링크용."
-        },
-        "card_hover": {
-          "label": "카드 마우스오버 효과",
-          "option_1": "없음",
-          "option_2": "강조 색상"
-        },
-        "parallax": {
-          "label": "스크롤 효과",
-          "option_1": "보기에 특정 섹션 애니메이션 적용",
-          "option_2": "이미지에 미세한 줌 기능 추가",
-          "mobile_info": "모바일 장치에서는 성능상의 이유로 효과가 작동하지 않습니다."
-        }
-      },
-      "info_messages": {
-        "fill_height_with_media": "데스크탑에 있는 카드의 전체 높이를 채우기 위해 미디어를 자릅니다. 모바일에서는 미디어가 항상 전체 화면으로 표시됩니다."
-      },
-      "borders": {
-        "name": "테두리",
-        "show": "테두리 표시",
-        "border_color": "테두리 색상",
-        "border_width": "테두리 폭",
-        "border_style": {
-          "label": "테두리 스타일",
-          "option_1": "실선",
-          "option_2": "파선",
-          "option_3": "점선"
-        },
-        "border_padding": "테두리에 여백 추가",
-        "remove": {
-          "hide_borders": "테두리 숨기기",
-          "hide_section_title_border": "머리글 테두리 숨기기",
-          "hide_section_bottom_border": "섹션 하단 테두리 숨기기",
-          "padding": "안쪽 여백 제거",
-          "radius": "테두리 반경 제거",
-          "padding_and_border": "안쪽 여백 및 테두리 반경 제거"
-        }
-      },
-      "colors": {
-        "header_section": "섹션 디자인",
-        "header_inner": "내부 콘텐츠 디자인",
-        "header_block": "블록 디자인",
-        "options": {
-          "body_background": "본문 배경",
-          "foreground": "전경"
-        }
-      },
-      "layout_labels": {
-        "mobile_layout": "모바일 레이아웃",
-        "style": "스타일",
-        "layout": "레이아웃",
-        "content": "콘텐츠",
-        "section_heading": {
-          "label": "섹션 머리글"
-        },
-        "section_heading_navigation": {
-          "label": "데스크탑에서 슬라이더 탐색 요소 내부에 표시",
-          "info": "모바일 장치에서 슬라이더 탐색은 항상 섹션 아래에 표시됩니다."
-        },
-        "none": "없음"
-      },
-      "icons": {
-        "no_icon": "아이콘 없음",
-        "value": "지구본",
-        "earth_globe": "지구본",
-        "flag": "깃발",
-        "helpline": "고객센터",
-        "like_hand": "좋아요",
-        "map_marker": "지도 표시",
-        "security_shield": "보안",
-        "star": "별",
-        "appointment": "일정",
-        "archive_box": "아카이브 박스",
-        "box": "박스",
-        "checkout_cart": "장바구니 결제",
-        "currency": "통화",
-        "delivery": "배송",
-        "delivery_time": "배송 시간",
-        "giftbox": "기프트박스",
-        "label": "라벨",
-        "open_24_hours": "24시간 영업",
-        "open_box": "박스 오픈",
-        "paper_bag": "페이퍼 백",
-        "shipping_truck": "배송 트럭",
-        "store": "스토어",
-        "time": "시간",
-        "time_limit": "시간 제한",
-        "wallet": "지갑",
-        "group": {
-          "commerce": "상업",
-          "business": "비즈니스"
-        }
-      },
-      "aspect_ratio": {
-        "label": "화면 비율",
-        "label_minimum": "최소 화면 비율",
-        "landscape": "풍경(16:9)",
-        "standard": "표준(3:2)",
-        "wide": "와이드(2:1)",
-        "ultra_wide": "울트라 와이드(21:9)"
-      },
-      "cart": {
-        "other_settings": "기능",
-        "cart_actions": {
-          "label": "드로어 장바구니 작업",
-          "option_1": "\"장바구니 보기\" 버튼 표시",
-          "option_2": "\"결제\" 버튼 표시",
-          "option_3": "모두 표시"
-        },
-        "checkout_buttons_info": "빠른 결제 버튼은 초기 페이지 로딩 시에만 실행되므로 장바구니 상호 작용 후에는 사라집니다.",
-        "recommendations": "장바구니 추천",
-        "recommendations_info": "제품 추천은 Shopify에서 자동으로 선별합니다. 목록을 자세히 보려면 검색 및 탐색 앱을 추가하세요. [자세히 알아보기](https://help.shopify.com/manual/online-store/search-and-discovery/product-recommendations)"
-      },
-      "buttons_forms": {
-        "name": "버튼 및 양식",
-        "border_radius": {
-          "label": "모서리 둥근 정도",
-          "option_1": "없음",
-          "option_2": "약간 둥근 형태",
-          "option_3": "둥근 형태",
-          "option_4": "전체가 둥근 형태"
-        },
-        "text_transform": "버튼에 대문자 라벨 사용"
-      }
-    }
-  },
-  "footer-menu-items": {
-    "open_links_in_new_window": "새 창에서 링크 열기",
-    "language_country_selector": {
-      "name": "언어 및 국가 선택기"
-    }
   }
 }

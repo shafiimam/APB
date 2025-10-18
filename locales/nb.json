@@ -13,10 +13,11 @@
       "title": "Side ikke funnet",
       "subtitle": "Kan ikke finne siden du leter etter",
       "search_placeholder": "Søk etter produkter …",
-      "continue_browsing": "Fortsett å bla"
+      "continue_browsing": "Fortsett å bla",
+      "search": "Søk i vår butikk"
     },
     "sharing": {
-      "title": "Del:",
+      "title": "Del",
       "facebook": "Facebook",
       "twitter": "X (Twitter)",
       "pinterest": "Pinterest",
@@ -26,8 +27,7 @@
     "newsletter": {
       "email_label": "Angi e-postadressen din",
       "submit_label": "Send inn",
-      "confirmation": "Takk for at du abonnerer!",
-      "title": "Nyhetsbrev"
+      "confirmation": "Takk for at du abonnerer!"
     },
     "contact_form": {
       "title": "Skriv noen ord til oss",
@@ -37,7 +37,10 @@
       "message_label": "Melding",
       "subject_label": "Emne",
       "submit_label": "Send inn",
-      "success_message": "Takk for at du kontakter oss! Vi svarer deg så snart som mulig."
+      "success_message": "Takk for at du kontakter oss! Vi svarer deg så snart som mulig.",
+      "map": {
+        "google_maps_link": "Åpne i Google Maps"
+      }
     },
     "password_page": {
       "login_form_heading": "Gå inn i butikken ved å skrive inn et passord",
@@ -62,24 +65,19 @@
       "logged_out": "Logg inn"
     },
     "breadcrumb": {
-      "404": "404",
       "homepage": "Hjem",
       "collections": "Samlinger",
-      "search": "Søk",
+      "search": "Søkeresultater for \"{{ terms }}\"",
       "blog": "Blogg",
-      "account": {
-        "title": "Konto",
-        "addresses": "Adresser",
-        "orders": "Bestillinger"
-      },
+      "account": "Konto",
       "cart": "Handlevogn"
     },
     "date_format": {
-      "month_day_year": "%b %d, %Y",
-      "days": "Dager",
-      "hours": "Timer",
-      "minutes": "Minutter",
-      "seconds": "Sekunder"
+      "month_day_year": "%m.%d.%Y",
+      "days": "Dage",
+      "hours": "timer",
+      "minutes": "minutter",
+      "seconds": "sekunder"
     },
     "copyright": "Opphavsrett",
     "meta": {
@@ -92,10 +90,10 @@
       "item_added": "Vare lagt i handlekurven",
       "increase_quantity": "Øk mengde",
       "decrease_quantity": "Reduser mengde",
-      "open_menu": "Meny",
+      "open_menu": "Åpne menyen",
       "open_filters": "Åpne filtre",
       "open_search": "Åpne søk",
-      "open_cart": "Handlevogn",
+      "open_cart": "Åpen kurven",
       "close_sidebar": "Lukk sidefeltet",
       "close_popup": "Lukk sprettopp",
       "skip_to_content": "Hopp over til innhold",
@@ -104,8 +102,8 @@
       "close": "Lukk",
       "back": "Tilbake",
       "play_video": "Spill av video",
-      "language_dropdown_label": "Velg språk",
-      "country_dropdown_label": "Velg valuta",
+      "language_dropdown_label": "Språk",
+      "country_dropdown_label": "Land/region",
       "quantity": "Antall",
       "price": {
         "regular": "Ordinær pris",
@@ -121,36 +119,58 @@
       "rating": "vurdering",
       "rating_info": "Rating: {{ rating_value }} out of {{ rating_max }}",
       "top": "Topp",
-      "go_to_top": "Gå til toppen",
+      "go_to_top": "Topp",
       "slide": "Vis lysbilde {{ count }}",
       "next_slide": "Neste lysbilde",
-      "previous_slide": "Forrige lysbilde",
-      "time_left": "Tid igjen",
-      "show_more": "Vis mer",
-      "show_less": "Vis mindre",
-      "read_less": "Les mindre",
-      "read_more": "Les mer",
-      "open_locales": "Velg språk / valuta"
+      "previous_slide": "Forrige lysbilde"
     },
     "cookies_popup": {
       "title": "Informasjonskapsler",
       "content": "Denne nettsiden bruker informasjonskapsler for å sikre at du får den beste opplevelsen på enheten vår.",
       "button_label": "Godta alle informasjonskapsler",
-      "button_label_decline": "Avvis alle informasjonskapsler",
-      "accept_button_label": "Aksepter",
-      "decline_button_label": "Avslå"
+      "button_label_decline": "Avvis alle informasjonskapsler"
     },
     "onboarding": {
       "product_title": "Produkttittel",
       "collection_title": "Samlingstittel",
       "author_name": "Forfatternavn",
       "article_title": "Artikkeltittel",
-      "seven_comments": "Syv kommentarer"
+      "seven_comments": "Syv kommentarer",
+      "vendor_name": "Forhandler"
     },
-    "form": {
-      "thank_you": "Tusen takk!",
-      "warning": "Advarsel!"
-    }
+    "navigation": {
+      "login": "Logg inn",
+      "logout": "Logg ut",
+      "account": "Konto",
+      "promotion": "Tilbud"
+    },
+    "search": {
+      "title": "Søk i vår butikk",
+      "search_page_title": "Søk",
+      "search_results_title": "Søk i resultater",
+      "placeholder": "Legg til et søkeord",
+      "collection_results_title": "Samlinger",
+      "page_results_title": "Sider",
+      "article_results_title": "Fra artikler",
+      "search_for_html": "Søk etter <strong>\"{{ terms }}\"</strong>",
+      "try_again": "Prøv igjen med et annet søkeord",
+      "search_button_label": "Søk",
+      "search_again_button_label": "Søk på nytt",
+      "results_for_html": {
+        "one": "{{ count }} resultat for \"{{ terms }}\"",
+        "other": "{{ count }} resultater for \"{{ terms }}\""
+      }
+    },
+    "paginate": {
+      "next_page": "Neste side",
+      "previous_page": "Forrige side"
+    },
+    "accept": "Aksepterer",
+    "time_left": "Tid igjen",
+    "shop_now": "Handle nå",
+    "share_label": "Dele:",
+    "payment_methods": "Støttede betalingsmåter",
+    "social_profiles": "Følg oss på sosiale medier"
   },
   "collections": {
     "title": "Samlinger",
@@ -168,24 +188,29 @@
     },
     "max_price_html": "Den høyeste prisen er {{ price }}",
     "product_count": {
-      "one": "Viser {{ product_count }} av {{ count }} produkter",
-      "other": "Viser {{ product_count }} av {{ count }} produkter"
+      "one": "{{ product_count }} av {{ count }} produkter",
+      "other": "{{ product_count }} av {{ count }} produkter"
     },
     "product_count_simple": {
-      "one": "Viser {{ count }} produkt",
-      "other": "Viser {{ count }} produkter"
+      "one": "{{ count }} produkt",
+      "other": "{{ count }} produkter"
     },
     "reset": "Tilbakestill",
     "sort_button": "Sorter",
-    "sort_by_label": "Sorter etter",
+    "sort_by_label": "Sorter etter:",
     "to": "Til",
     "use_fewer_filters_html": "Bruk færre filtre eller <a class=\"{{ class }}\" href=\"{{ link }}\">slett alle</a>",
     "view_all_products": "Se alle produkter",
     "no_collections": "Det finnes dessverre ingen tilgjengelige samlinger i denne butikken.",
     "match_all_label": "Match alle",
-    "refine": "Avgrens",
-    "view_all_collections": "Se alle samlinger",
-    "active_filters": "Aktive filtre:"
+    "navigation": {
+      "previous": "Tidligere",
+      "next": "Neste"
+    },
+    "results_with_count": {
+      "one": "{{ count }} resultat",
+      "other": "{{ count }} resultater"
+    }
   },
   "products": {
     "grid": {
@@ -199,13 +224,7 @@
       "save_amount_html": "Lagre {{ amount }}",
       "save_up_to_amount_html": "Spar opptil {{ amount }}",
       "save_percent": "Opptil {{ percent }}",
-      "choose_variant_first": "Velg alternativer",
-      "select_variant": "Velg {{ variant }}",
-      "color_variants_count": {
-        "one": "{{ count }} farge tilgjengelig",
-        "other": "{{ count }} farger tilgjengelig"
-      },
-      "loading": "Laster inn..."
+      "vendor_html": "av {{ vendor }}"
     },
     "page": {
       "sku": "Varenummer: ",
@@ -215,22 +234,20 @@
       "inventory": {
         "sold_out_variant": "Utsolgt",
         "unavailable_variant": "Utilgjengelig",
-        "one_product": "Bare et produkt igjen!",
-        "few_products": "Lav lagerbeholdning! Bare {{ count }} produkter igjen",
+        "one_product": "Kun ett produkt er igjen!",
+        "few_products": "Det er {{ count }} produkter igjen",
         "many_products": "Det er {{ count }} produkter igjen",
-        "enough_products": "Nok produkter på lager",
-        "no_products": "Midlertidig tomt på lager",
-        "preorder": "Dette produktet er ikke på lager, men du kan fremdeles bestille det.",
-        "preoder": "Dette produkter er ikke på lager, men du kan bestille det likevel."
+        "enough_products": "Dette produktet er på lager",
+        "no_products": "Ingen produkter er igjen",
+        "preorder": "Dette produktet er ikke på lager, men du kan fremdeles bestille det."
       },
       "add_to_cart_button": "Legg til handlevogn",
       "choose_options_button": "Velg alternativer",
       "preorder_button": "Forhåndsbestill",
       "share_link": "Del",
       "reviews_count": {
-        "one": "1 anmeldelse",
-        "other": "{{ count }} anmeldelse",
-        "none": "Ingen anmeldelser ennå"
+        "one": "{{ count }} anmeldelse",
+        "other": "{{ count }} anmeldelser"
       },
       "loading_reviews": "Laster flere anmeldelser",
       "include_taxes": "Avgifter er inkludert.",
@@ -238,29 +255,22 @@
       "required_line_item": "Dette feltet er påkrevd",
       "view_in_space": "Se i området ditt",
       "view_in_space_label": "Se i området ditt. Elementet lastes inn i utvidet virkelighet-vinduet",
-      "sales_amount_html": "du sparer {{ amount }}",
-      "variants": "Varianter"
+      "no_reviews": "Det er ingen anmeldelser for dette produktet. Vær den første til å forlate en!",
+      "select_variant": "Velg {{ variant }}"
     },
     "featured_product": {
       "mobile_title": "Utvalgt produkt",
-      "view_product_details": "Se produktdetaljer"
-    },
-    "bundles": {
-      "title": "Pakkeinnhold",
-      "add_product_to_bundle": "Legg i pakken",
-      "add_bundle_to_cart": "Legg i handlevogn",
-      "choose_products_first": "Velg produkter først",
-      "add_all_to_cart": "Legg alt i handlevogn"
+      "view_product_details": "Besøk produktsiden"
     }
   },
   "cart": {
-    "title": "Handlevogn",
-    "total": "Total",
-    "subtotal": "Delsum",
-    "discount": "Rabatt",
-    "discounts": "Rabatter",
-    "checkout": "Betal",
-    "note": "Bestillingsinstruksjoner",
+    "title": "Handlekurv",
+    "total": "Totalt:",
+    "subtotal": "Subtotal:",
+    "discount": "Rabatt:",
+    "discounts": "Rabatter:",
+    "checkout": "Kasse",
+    "note": "Skriv her hvis du har en beskjed til oss.",
     "policies": {
       "taxes_and_shipping_policy_at_checkout_html": "Avgifter og <a href=\"{{ link }}\">frakt</a> beregnes i kassen",
       "taxes_included_but_shipping_at_checkout": "Inkludert avgift og frakt beregnes i kassen",
@@ -299,12 +309,7 @@
       "quantity": "Mengde",
       "total": "Totalt"
     },
-    "discount_codes_label": "Rabattkoder",
-    "discount_code_error": "Rabattkoden kan ikke brukes på handlekurven din",
-    "remove_discount_code": "Fjern rabattkode: {{ code }}",
-    "continue_shopping": "Fortsett å handle",
-    "quick_buy_product": "Kjøp nå",
-    "quick_view_product": "Se produkt"
+    "quick_buy": "Kjøp raskt"
   },
   "blog": {
     "grid": {
@@ -312,7 +317,7 @@
         "one": "{{ count }} kommentar",
         "other": "{{ count }} kommentarer"
       },
-      "tags_label": "Emneknagger",
+      "tags_label": "Merket med:",
       "read_more_label": "Fortsett å lese",
       "no_articles_text": "Det er ingen artikler i denne bloggen for øyeblikket.",
       "tags_dropdown": {
@@ -320,7 +325,10 @@
       }
     },
     "article": {
-      "comments_list_title": "Kommentarer",
+      "comments_list_title": {
+        "one": "{{ count }} Kommentar",
+        "other": "{{ count }} Kommentarer"
+      },
       "comment_under_moderation": "Kommentaren din ble lagt ut. Vi vil publisere den om litt, ettersom bloggen vår er moderert.",
       "comment_posted": "Kommentaren din ble lagt ut! Takk!",
       "no_comments_message": "Det finnes ingen kommentarer for denne artikkelen. Vær den første til å legge igjen en melding!",
@@ -331,7 +339,9 @@
       "comments_form_submit_label": "Send inn kommentar",
       "comments_notice": "Vennligst merk: Kommentarer må godkjennes før de publiseres",
       "previous_article_link": "Forrige artikkel",
-      "next_article_link": "Neste artikkel"
+      "next_article_link": "Neste artikkel",
+      "author": "av {{ author }}",
+      "comment_meta_html": "{{ author }} {{ date }}"
     },
     "view_all_articles": "Besøkbloggen"
   },
@@ -362,29 +372,26 @@
       "search_button_label": "Søk",
       "search_again_button_label": "Søk på nytt",
       "continue_browsing": "Fortsett å bla"
-    },
-    "drawer": {
-      "title": "Søk",
-      "placeholder": "Skriv inn et nøkkelord"
     }
   },
   "customers": {
     "account_page": {
-      "title": "Konto",
+      "title": "Min konto",
       "subtitle": "Bestillingshistorikk",
       "orders_table": {
         "order": "Bestilling",
         "date": "Dato",
-        "payment_status": "Betaling",
-        "fulfillment_status": "Oppfyllelse",
+        "payment_status": "Betalingsstatus",
+        "fulfillment_status": "Fullførelsesstatus",
         "total": "Total",
-        "view_order": "Vis bestilling"
+        "view_order": "Vis bestilling",
+        "title": "Min konto"
       },
       "no_orders_message": "Du har ikke lagt inn noen bestillinger enda.",
       "account_details_title": "Kontodetaljer",
       "account_details_subtitle": "Adresser",
       "view_addresses_link": "Se adresser",
-      "view_order_button_label": "Se bestilling"
+      "return_link": "Komme tilbake"
     },
     "account_activation_page": {
       "title": "Aktiver konto",
@@ -401,7 +408,7 @@
       "form_login_button": "Logg inn",
       "form_logout_button": "Logge ut",
       "forgot_password_check": "Glemt passordet?",
-      "new_customer_button": "Ny kunde? Registrer deg!",
+      "new_customer_button": "Ny kunde?",
       "guest_check": "Fortsett som gjest",
       "guest_button": "La oss begynne",
       "password_reset": {
@@ -411,7 +418,8 @@
         "submit_button": "Send inn",
         "cancel_button": "Avbryt",
         "success_message": "Vi sender deg en e-post med en lenke for å oppdatere passordet ditt."
-      }
+      },
+      "sign_up_label": "Registrer deg"
     },
     "password_reset_page": {
       "title": "Tilbakestill passordet ditt",
@@ -432,7 +440,7 @@
       }
     },
     "addresses_page": {
-      "title": "Adresser",
+      "title": "Min konto",
       "subtitle": "Adressebok",
       "add_address_link": "Legg til ny adresse",
       "edit_address_link": "Rediger",
@@ -454,14 +462,15 @@
         "add_button": "Legg til adresse",
         "update_button": "Oppdater adresse",
         "set_as_default_check": "Gjøre til standardadresse?",
-        "delete_check": "Er du sikker på at du vil slette denne adressen?"
+        "delete_check": "Er du sikker på at du vil slette denne adressen?",
+        "cancel_button": "Avbryt"
       },
       "return": "Gå tilbake til kontosiden"
     },
     "orders_page": {
-      "title": "Bestillinger",
+      "title": "Ordrehistorikk",
       "subtitle": "Bestilling",
-      "placed_order": "Lagt inn den",
+      "placed_order": "Plassert på {{ date }}",
       "cancelled": "Bestilling kansellert den {{ date }}",
       "cancelled_reason": "Grunn: {{ reason }}",
       "orders_table": {
@@ -477,9 +486,9 @@
         "tax": "Avgift"
       },
       "billing_title": "Fakturainformasjon",
-      "billing_status": "Betalingsstatus:",
+      "billing_status": "Betalingsstatus",
       "shipping_title": "Fraktinformasjon",
-      "shipping_status": "Oppfyllelsesstatus:"
+      "shipping_status": "Oppfyllelsesstatus"
     }
   },
   "gift_card": {
@@ -500,16 +509,19 @@
     }
   },
   "store_availability": {
-    "view_store_info": "Butikkdetaljer",
-    "check_other_stores": "Sjekk tilgjengelighet i andre butikker",
+    "view_store_info": "Se butikkinformasjon",
+    "check_other_stores": "Se tilgjengelighet i andre butikker",
     "pick_up_available": "Henting er tilgjengelig",
     "pick_up_currently_unavailable": "Henting er for øyeblikket ikke tilgjengelig",
     "pick_up_available_at_html": "Henting tilgjengelig ved <strong>{{ location_name }}</strong>",
     "pick_up_unavailable_at_html": "Henting er for tiden utilgjengelig ved <strong>{{ location_name }}</strong>",
     "invalid_location_address": "Kontakt butikken for å bekrefte adressen",
-    "refresh": "Oppdater",
-    "available_for_pickup": "Tilgjengelig for henting",
-    "unavailable_for_pickup": "Dette produktet er ikke tilgjengelig for henting i butikk",
-    "checking_availability": "Sjekker for tilgjengelig henting lokalt"
+    "refresh": "Oppdater"
+  },
+  "sidebar": {
+    "menu_title": "Meny",
+    "search_title": "Søk",
+    "filtering_title": "Avgrens resultatene",
+    "cart_title": "Handlekurv"
   }
 }

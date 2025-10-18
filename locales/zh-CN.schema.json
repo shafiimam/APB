@@ -8,73 +8,6 @@
  * ------------------------------------------------------------
  */
 {
-  "sections-categories": {
-    "promotions": "促销",
-    "products": "产品",
-    "content": "内容",
-    "brand-trust": "品牌信任",
-    "media-galleries": "媒体和图库",
-    "storytelling": "故事讲述",
-    "custom": "自定义",
-    "forms": "表单",
-    "layout": "布局",
-    "collections": "集合",
-    "presets": {
-      "media_collage": "媒体拼贴",
-      "text_cards_collage": "文本卡拼贴",
-      "flex_promotion_cards": "灵活促销卡",
-      "promotion_slider": "促销滑块",
-      "search_bar": "搜索栏",
-      "rich_text_with_image": "带图丰富文本",
-      "fullwidth_text_banner": "全宽文本横幅",
-      "heading_text": "标题文本",
-      "logo_list": "Logo 列表",
-      "logo": "Logo",
-      "fullwidth_media_with_text": "带文本的全宽媒体",
-      "faq": "常见问题",
-      "events_calendar": "活动日历"
-    }
-  },
-  "sections-visibility": {
-    "label": "分区可见性",
-    "options": {
-      "always": "始终显示",
-      "mobile": "仅在移动端显示",
-      "desktop": "仅在桌面端显示"
-    }
-  },
-  "flex-cards": {
-    "header": "灵活卡片",
-    "settings": {
-      "height": {
-        "desktop": "桌面媒体高度",
-        "auto": "在移动端保留媒体高度",
-        "mobile": "移动端媒体高度"
-      },
-      "image_visibility": "不显示媒体",
-      "enhance_first_image": "增强第一张图片",
-      "star-rating": {
-        "name": "星级评分",
-        "color": "星星颜色"
-      }
-    }
-  },
-  "notes-discounts": {
-    "header": "备注和折扣",
-    "show_discount_code": {
-      "label": "启用购物车折扣",
-      "text": "折扣文本",
-      "placeholder": "折扣码",
-      "collapsible": "使备注和折扣字段可在购物车抽屉中折叠"
-    }
-  },
-  "back-in-stock-alert": {
-    "header": "补货提醒",
-    "content": "当客户填写此表单时，店主将收到电子邮件。店主必须在产品补货后手动通知客户。",
-    "info": "当产品缺货时，此补货提醒表单将显示。",
-    "succcess_message": "成功消息",
-    "email_message": "电子邮件内容"
-  },
   "theme_blocks": {
     "group": {
       "name": "内容组"
@@ -254,11 +187,10 @@
     "sticky_atc_style_floating": "Floating"
   },
   "performance": {
-    "header": "SEO及其他设置",
+    "header": "SEO与性能",
     "name": "性能",
     "label": "悬停时预加载链接",
-    "info": "提高页面加载的感知速度。",
-    "slider_pagination": "在滑块导航元素内显示分页"
+    "info": "提高页面加载的感知速度。"
   },
   "recently_viewed": {
     "enable_recently_viewed_products": "启用最近浏览过的产品",
@@ -357,7 +289,7 @@
           "label": "媒体纵横比"
         },
         "show_secondary_image": {
-          "label": "鼠标悬停时显示第二个产品媒体"
+          "label": "悬停时显示第二个产品媒体"
         },
         "enhance_featured_products": {
           "label": "突出特色产品",
@@ -411,7 +343,7 @@
       }
     },
     "cart-page": {
-      "name": "购物车",
+      "name": "Cart",
       "settings": {
         "cart_type": {
           "label": "购物车类型",
@@ -654,8 +586,7 @@
       "cart_upsell": {
         "name": "单个产品推荐",
         "product": "产品",
-        "info": "动态推荐根据的是您的购物车中的商品。它们会随着时间而发生改变和完善。[了解更多](https://help.shopify.com/en/manual/online-store/storefront-search/search-and-discovery-recommendations)",
-        "product_info": "仅具有单一变体的产品才会显示“快速购买”按钮。"
+        "info": "动态推荐根据的是您的购物车中的商品。它们会随着时间而发生改变和完善。[了解更多](https://help.shopify.com/en/themes/development/recommended-products)"
       },
       "gift_wrapping": {
         "name": "礼品包装",
@@ -895,7 +826,7 @@
           },
           "icons_list": "动态图标列表",
           "products-list": {
-            "name": "产品列表"
+            "name": "Products list"
           }
         },
         "embellishments": {
@@ -1638,6 +1569,10 @@
             "options__3": "始终可见",
             "show_on_mobile": "在移动端显示"
           }
+        },
+        "borders": {
+          "label": "Borders opacity",
+          "info": "The borders are designed as a divider between sections and they are taking the text color."
         }
       },
       "sections": {
@@ -1659,7 +1594,8 @@
                   "label": "显示集合图像",
                   "info": "仅适用父项是集合。"
                 }
-              }
+              },
+              "info_2": "This menu only supports one level of submenus."
             },
             "promotional_block": {
               "name": "促销版块",
@@ -1704,6 +1640,10 @@
               "name": "菜单",
               "label": "菜单"
             }
+          },
+          "custom-icon": {
+            "label": "自定义图标",
+            "info": "必须是128 x 128 像素的 .png 图像"
           }
         },
         "main-product": {
@@ -1746,7 +1686,261 @@
             "countdown_timezone": "时区",
             "size": "横幅高度"
           }
+        },
+        "testimonials": {
+          "custom_avatar": {
+            "label": "显示作者的头像",
+            "info": "必须是 140 x 140 的 .png 图像"
+          },
+          "mobile_layout": {
+            "header": "移动端布局",
+            "label": "在移动设备上变成水平滑块"
+          }
+        },
+        "collection-slider": {
+          "name": "精选集合滑块"
+        },
+        "rich-text": {
+          "overlay": "显示图像叠加",
+          "image_position": "图片位置"
+        },
+        "heading": {
+          "settings": {
+            "text_size": {
+              "label": "标题大小",
+              "options__1": {
+                "label": "正常"
+              },
+              "options__2": {
+                "label": "大"
+              },
+              "options__3": {
+                "label": "小"
+              }
+            },
+            "line": {
+              "name": "水平线"
+            }
+          }
+        },
+        "image-with-text": {
+          "settings": {
+            "image_height": {
+              "label": "图片高度",
+              "options__1": "一半",
+              "options__2": "全高"
+            },
+            "overlay": {
+              "label": "图像覆盖"
+            }
+          }
+        },
+        "apps": {
+          "settings": {
+            "padding": "无填充"
+          }
+        },
+        "video-background": {
+          "settings": {
+            "overlay": "视频叠加"
+          }
+        },
+        "popup": {
+          "settings": {
+            "image": {
+              "header": "图片",
+              "label": "图片",
+              "info": "推荐使用 960 x 1200 像素的 .jpg 图像",
+              "link": "图像链接",
+              "show_on_mobile": "在移动设备上显示图像"
+            }
+          }
+        },
+        "promotions": {
+          "names": {
+            "home": "主页促销横幅",
+            "product": "产品页面促销横幅",
+            "cart": "购物车页面促销横幅"
+          },
+          "settings": {
+            "show": "显示横幅",
+            "link": "链接",
+            "link_info": "如果链接指向产品或集合，则它将变为智能对象。",
+            "background": "背景颜色",
+            "text": "文本颜色",
+            "product_info": "此主题可以为各个产品页面显示唯一内容。 [Learn more](https://shopify-support.krownthemes.com/article/864-split-product-page#Setup-unique-promotions-for-product-pages-Sk1AS"
+          }
+        },
+        "main-collection-page": {
+          "name": "产品系列页面",
+          "settings": {
+            "banner": {
+              "name": "产品系列横幅",
+              "show": "显示集合横幅"
+            },
+            "product_grid": {
+              "name": "产品网格",
+              "products_per_row": "产品行"
+            },
+            "pagination_style": {
+              "label": "分页方式",
+              "options__1": "最小",
+              "options__2": "经典"
+            },
+            "desktop_layout": {
+              "label": "桌面布局",
+              "options__1": "分屏",
+              "options__2": "全宽",
+              "info": "在移动设备上，布局将始终为全宽"
+            },
+            "mobile_layout": {
+              "overlay_background": "图像覆盖背景",
+              "overlay_text": "图像覆盖文本",
+              "info": "当集合图像显示在文本后面时可选的颜色控件"
+            }
+          }
+        },
+        "main-collection-navigation": {
+          "name": "集合导航",
+          "settings": {
+            "style": {
+              "label": "布局",
+              "options__1": "分屏",
+              "options__2": "全宽",
+              "info": "相邻集合仅在存在时才显示"
+            },
+            "show_image": {
+              "label": "显示产品系列图片",
+              "info": "如果集合没有图像，将使用第一个产品的精选图像"
+            }
+          }
+        },
+        "main-page": {
+          "name": "主页"
+        },
+        "main-404": {
+          "name": "主 404"
+        },
+        "main-contact-page": {
+          "name": "联系页面"
+        },
+        "main-blog-page": {
+          "name": "博客页面"
+        },
+        "main-article-page": {
+          "settings": {
+            "layout": {
+              "label": "布局",
+              "options__1": "文本后面的图像",
+              "options__2": "不显示图像",
+              "options__3": "不带文本的图像",
+              "groups__1": "标题在左边",
+              "groups__2": "标题在右边",
+              "info": "在移动设备上，图像将位于全宽行中，但文本设置将保留。"
+            },
+            "information": {
+              "header": "文章信息"
+            }
+          }
+        },
+        "gift-card": {
+          "name": "礼品卡",
+          "logo_width": "徽标图片宽度"
+        },
+        "map": {
+          "name": "地图",
+          "settings": {
+            "address_label": "地址和小时",
+            "map": {
+              "enable": "启用地图",
+              "address": "地图地址",
+              "api": {
+                "label": "Google Maps API 密钥",
+                "info": "您需要注册一个[Google Maps API Key](http://shopify-support.krownthemes.com/article/385-generate-an-api-key-for-google-maps) 以显示地图。"
+              },
+              "image": {
+                "label": "图片",
+                "info": "如果地图无法加载，则显示。"
+              },
+              "style": {
+                "label": "地图样式",
+                "options__1": "浅色",
+                "options__2": "深色"
+              },
+              "marker": {
+                "label": "地图自定义图钉",
+                "info": "240 x 240 像素的透明 .png 图像"
+              }
+            }
+          }
+        },
+        "split-screen-slider": {
+          "name": "幻灯片放映",
+          "settings": {
+            "colors": {
+              "background": {
+                "label": "自定义背景颜色",
+                "info": "仅用于分屏布局"
+              },
+              "text": "自定义文本颜色",
+              "overlay": {
+                "label": "图像覆盖",
+                "info": "仅用于全宽布局"
+              }
+            },
+            "desktop_layout": {
+              "header": "桌面布局",
+              "label": "文本位置",
+              "options__1": "靠左",
+              "options__2": "靠右"
+            },
+            "mobile_layout": {
+              "header": "移动端布局",
+              "info": "在移动设备上，滚动滑块将变成水平滑动的滑块。",
+              "height": {
+                "label": "滑块高度",
+                "options__1": "完全",
+                "options__2": "大",
+                "options__3": "小"
+              }
+            },
+            "typography": {
+              "header": "排版",
+              "headings_size": "标题大小"
+            }
+          },
+          "blocks": {
+            "slide": {
+              "name": "幻灯片",
+              "settings": {
+                "tagline": "标语",
+                "video": {
+                  "label": "视频 URL（.mp4文件）",
+                  "info": "另外提供一个备用图像，用于在视频无法播放时显示"
+                },
+                "image": {
+                  "label": "图片",
+                  "info": "最好为分屏样式提供正方形图像，为全宽样式提供横向图像。"
+                },
+                "mobile_image": {
+                  "label": "移动端图像",
+                  "info": "将在移动设备上显示的替代图像"
+                }
+              }
+            }
+          }
+        },
+        "blog-posts": {
+          "settings": {
+            "mobile_layout": "将变成水平滑动的滑块",
+            "slider_colors": "在移动设备上，文本将在图像之上。在这种情况下，您可以选择自定义颜色，以获得更好的可见性。"
+          }
         }
+      },
+      "product-header-extra": {
+        "name": "移动设备上的位置",
+        "label": "产品图库上方",
+        "info": "在移动设备上，您可以选择在产品图库上方显示产品标题。"
       }
     },
     "main-cart-footer": {
@@ -1758,7 +1952,7 @@
       }
     },
     "main-cart-items": {
-      "name": "购物车项目"
+      "name": "购物车商品"
     },
     "main-list-collections": {
       "name": "产品系列列表页面",
@@ -1822,8 +2016,7 @@
           "options__6": {
             "label": "按产品数量从低到高"
           }
-        },
-        "items_per_row": "每行项目数"
+        }
       }
     },
     "sidebar": {
@@ -2229,9 +2422,7 @@
       }
     },
     "image": {
-      "name": "图片",
-      "mobile_image": "移动图像（可选）",
-      "fullwidth": "全宽"
+      "name": "图片"
     },
     "apps": {
       "name": "应用",
@@ -2599,6 +2790,9 @@
         },
         "blog_navigation": {
           "name": "显示相邻文章的链接"
+        },
+        "tags": {
+          "label": "文章标签"
         }
       }
     },
@@ -2731,7 +2925,7 @@
         },
         "header__1": {
           "content": "产品推荐",
-          "info": "动态推荐使用订单和产品信息，以便随时间变化和改进。 [了解更多](https://help.shopify.com/en/manual/online-store/storefront-search/search-and-discovery-recommendations)"
+          "info": "动态推荐使用订单和产品信息，以便随时间变化和改进。 [了解更多](https://help.shopify.com/en/themes/development/recommended-products)"
         }
       }
     },
@@ -3049,6 +3243,9 @@
           "name": "Text"
         }
       }
+    },
+    "cookies": {
+      "cookies_info": "The cookies popover will only be visible if it customer data is set to be collected after consent. [Learn more](https://shopify-support.krownthemes.com/article/790-cookies-popup)."
     }
   },
   "color-schemes": {
@@ -3058,677 +3255,5 @@
     "default_info": "Used to set colors for account pages, 404 pages, and other pages or sections without color scheme settings.",
     "drawers": "Modals/drawers",
     "other": "Other colors"
-  },
-  "1-2-0": {
-    "section_titles": {
-      "header": "内页",
-      "info": "内页的章节标题与首页的大小不同",
-      "label": "内页上的文字大小"
-    },
-    "sliders": {
-      "header": "Sliders",
-      "label": "Show scroll hint",
-      "info": "Show a small portion of the last item to indicate that the content is scrollable."
-    },
-    "content_toggles": {
-      "invert": "在选定的切换上反转颜色方案"
-    },
-    "mobile_text_size": {
-      "label": "移动设备上的文字大小"
-    },
-    "hide_image_on_mobile": {
-      "label": "在移动设备上隐藏图片"
-    },
-    "invert": "反转"
-  },
-  "raw-extra-words": {
-    "limit_inner_border": "Limit inner border width to 1px",
-    "go_to_top": "转至顶部",
-    "rotating-badges": {
-      "name": "旋转徽章",
-      "block": {
-        "name": "徽章",
-        "settings": {
-          "text_info": "文本将根据下面设置的最大字符数被截断。",
-          "max_characters": {
-            "label": "最大字符数",
-            "info": "徽章的大小由使用的字符数决定。"
-          },
-          "characters_spacing": "字符间距",
-          "border": {
-            "single": "单边",
-            "double": "双边"
-          },
-          "rotation_direction": "旋转方向",
-          "text_scale": "文字比例",
-          "badge_scale": "徽章比例"
-        }
-      }
-    },
-    "new_schema": {
-      "container_margins_horizontal": "水平边距",
-      "container_margins_vertical": "垂直边距",
-      "remove_margin_on_mobile": "删除移动设备上的边距",
-      "grid_inner_padding": {
-        "label": "内部填充"
-      },
-      "boxed_layout": {
-        "label": "居中固定宽度布局",
-        "info": "将容器的宽度限制为最大 1360px。"
-      },
-      "borders": {
-        "container": "主容器",
-        "sections": "节分隔线",
-        "header": "菜单项",
-        "drawers": "模态/抽屉",
-        "drawers_info": "禁用抽屉中的边框",
-        "grid": "网格项",
-        "primary": "主边框",
-        "primary_info": "用于各种网格内，以及作为抽屉/菜单内的内部分隔线。",
-        "primary_width_info": "主边框宽度不能超过次边框宽度。",
-        "secondary": "次边框",
-        "secondary_info": "用于将各节彼此分开，以及作为抽屉/菜单周围的主要边框。",
-        "border_padding": {
-          "horizontal": "向水平边框添加填充",
-          "vertical": "向垂直边框添加填充",
-          "custom_values": {
-            "option_1": "永不",
-            "option_2": "主要内容领域",
-            "option_3": "到处"
-          }
-        }
-      },
-      "border_radius": "边框半径",
-      "border_radius_info": "边框半径仅适用于具有背景的元素。",
-      "section_headings": "节标题",
-      "page_titles": "页面标题",
-      "bottom_padding": "底部填充",
-      "top_padding": "顶部填充",
-      "text_font": "文本字体",
-      "title_font": "标题字体",
-      "bold_text": "文本粗细（粗体）",
-      "bold_title": "Title weight (bold)",
-      "italic_text": "文本样式（斜体）",
-      "text_transform": "文本转换（大写）",
-      "heading_text_size": "Heading size",
-      "heading_text_weight": "Heading weight (bold)",
-      "behaviour": "行为",
-      "design": "设计",
-      "columns": "列",
-      "rows": "行",
-      "hide_icons": "隐藏图标",
-      "hide_media": "隐藏媒体",
-      "media_height_info": "媒体将进行裁剪以填充桌面上卡片的整个高度。 在移动设备上，媒体将采用给定的纵横比。",
-      "custom_border_radius": {
-        "name": "自定义边框半径",
-        "top_left": "左上角",
-        "top_right": "右上角",
-        "bottom_right": "右下角",
-        "bottom_left": "左下角"
-      },
-      "buttons_size": "按钮尺寸",
-      "buttons_border_width": "按钮边框大小",
-      "button_hover": {
-        "label": "按钮悬停",
-        "option_1": "箭头",
-        "option_2": "强调"
-      },
-      "alignment": "对齐"
-    },
-    "sections": {
-      "headings": {
-        "alignment": {
-          "option_1": "左",
-          "option_2": "居中",
-          "option_3": "右"
-        }
-      },
-      "main-product-page": {
-        "settings": {
-          "gallery": {
-            "header": "产品图库",
-            "layout": "样式和布局",
-            "layout_info": "在移动设备上默认为 1 列滑块",
-            "style_scroll": "滚动",
-            "style_slider": "滑块",
-            "mobile_width": "移动媒体宽度",
-            "desktop_width": "桌面媒体宽度",
-            "show_thumbnails": "显示缩略图",
-            "border_radius": "媒体边框半径",
-            "aspect_ratio": "媒体纵横比"
-          },
-          "reviews": {
-            "header": "评论",
-            "info": "此设置仅适用于 [Shopify 评论应用] (https://apps.shopify.com/product-reviews)。",
-            "label": "评论应用",
-            "default_option": "默认",
-            "color": "评级徽章颜色"
-          },
-          "functionality": {
-            "header": "功能"
-          }
-        }
-      },
-      "product_grid": {
-        "blocks": {
-          "quick_buy": {
-            "settings": {
-              "style": {
-                "label": "变体样式"
-              },
-              "color_swatches": {
-                "name": "色样",
-                "label": "显示色样",
-                "info": "此主题显示颜色变体的色样。 [了解更多] (https://borders.helpscoutdocs.com/article/756-color-swatches)"
-              },
-              "color_swatches_label": {
-                "label": "色样选项名称",
-                "info": "写入要成为色样的多个选项名称（小写，用逗号分隔）。"
-              },
-              "variant_default": {
-                "label": "默认选择第一个可用的变体",
-                "info": "如果未选中，用户必须先选择一个可用的变体，然后才能购买。"
-              },
-              "unavailable_variants": {
-                "label": "处理不可用的变体",
-                "option_1": "隐藏",
-                "option_2": "禁用",
-                "option_3": "显示"
-              }
-            }
-          }
-        }
-      },
-      "collections": {
-        "name": "集合页面",
-        "banner": {
-          "name": "集合图像横幅设计",
-          "info": "仅当集合有特色图像时，设置才会生效。",
-          "settings": {
-            "height": "横幅高度"
-          }
-        },
-        "description": {
-          "name": "集合描述",
-          "info": "仅当集合有描述时，才会显示此节。"
-        },
-        "promo": {
-          "name": "促销卡",
-          "settings": {
-            "position_in_results": "在结果中的位置",
-            "position_in_results_info": "在此位置的产品卡之前插入促销",
-            "show_on_first_page": "仅在第一页上显示",
-            "hide_on_mobile": "在移动设备上隐藏"
-          }
-        }
-      },
-      "rich-text": {
-        "separate_by_border": "用边框分隔图像和文本"
-      },
-      "vertical-slider": {
-        "name": "垂直滑块",
-        "block": "幻灯片",
-        "settings": {
-          "blending_modes": {
-            "label": "文本混合模式",
-            "option_1": "颜色减淡",
-            "option_2": "差异",
-            "option_3": "排除",
-            "option_4": "Plus lighter",
-            "option_5": "正常"
-          },
-          "aspect_ratio": {
-            "desktop_label": "桌面纵横比",
-            "mobile_label": "移动设备纵横比",
-            "info": "幻灯片的最大高度受屏幕高度限制。"
-          },
-          "text": {
-            "title": "标题样式",
-            "title_heading": "标题标题标签",
-            "subtitle": "副标题样式",
-            "caption": "字幕样式",
-            "subtitle_heading": "副标题标题标签",
-            "text_padding": "文本内容填充"
-          },
-          "animations": {
-            "disable_zoom": "禁用缩放效果",
-            "disable_prlx": "禁用所有效果",
-            "stack": "堆叠幻灯片"
-          },
-          "navigation": "显示滑块导航"
-        }
-      },
-      "main-product": {
-        "blocks": {
-          "tags": {
-            "name": "图标/标签列表"
-          },
-          "size_guide": {
-            "header": "尺寸指南",
-            "name": "尺寸指南选项名称",
-            "info": "在要显示尺寸指南的位置写入多个选项名称（小写，用逗号分隔）。",
-            "label": "尺寸指南标签"
-          },
-          "add_to_cart": {
-            "preorder": "显示 “预购”按钮标签",
-            "inventory": "显示库存通知",
-            "design": "按钮颜色方案"
-          }
-        },
-        "settings": {
-          "gallery": {
-            "name": "图库",
-            "add_borders": "为媒体添加边框",
-            "borders_info": "仅在未使用媒体形状时，才会添加边框。",
-            "parallax": "为产品滑块添加视差效果"
-          },
-          "content": {
-            "name": "内容",
-            "hide_inner_borders": "隐藏块之间的边框",
-            "hide_gallery_border": "隐藏图库和内容之间的边框"
-          }
-        }
-      },
-      "header": {
-        "settings": {
-          "logo": {
-            "name": "徽标",
-            "desktop_image": "桌面徽标图像",
-            "desktop_image_height": "桌面徽标图像最大高度",
-            "mobile_image": "移动徽标图像",
-            "mobile_image_height": "移动徽标图像最大高度",
-            "mobile_image_info": "如果您未上传移动徽标，则将使用桌面徽标。"
-          },
-          "layout": {
-            "option_1": "一行",
-            "option_2": "两行"
-          },
-          "menu_style": {
-            "label": "桌面菜单样式",
-            "option_1": "经典（文本）",
-            "option_2": "最小（抽屉）",
-            "info": "当桌面布局为 “两行” 或在移动设备上时，或者如果经典菜单太宽，经典菜单将回退到最小抽屉。"
-          },
-          "content": {
-            "search": "显示搜索",
-            "account": "显示账户",
-            "account_info": "需要在 [客户设置] 中启用客户账户。(/admin/settings/customer_accounts)",
-            "mobile": "在移动设备上隐藏"
-          },
-          "content_design": {
-            "label": "标头中的按钮显示为",
-            "info": "在移动设备上，按钮将始终显示为图标。",
-            "option_1": "图标",
-            "option_2": "标签"
-          },
-          "icons_design": {
-            "label": "按钮布局",
-            "option_1": "紧凑",
-            "option_2": "常规"
-          },
-          "custom_padding": "保持标头填充为静态（不遵循内部填充值）",
-          "menu_design": {
-            "label_menu": "菜单设计",
-            "label_submenu": "子菜单设计",
-            "submenu_layout": {
-              "label": "经典子菜单布局",
-              "option_1": "四列，小文本",
-              "option_2": "两列，大文本"
-            },
-            "submenu_titles": {
-              "label": "强调菜单名称（较大的文本）",
-              "option_1": "一级子菜单",
-              "option_2": "二级子菜单"
-            },
-            "arrow_links": "悬停时显示子菜单链接箭头"
-          },
-          "promotion_blocks_info": "将此块连接到菜单项以在其中显示促销。 [了解更多] (https://borders.helpscoutdocs.com/article/757-header#promotion-block)。"
-        },
-        "promotion": {
-          "header_1": "促销 1",
-          "header_2": "促销 2",
-          "show": "显示促销"
-        },
-        "promotion_block": {
-          "image_link": "图像链接"
-        }
-      },
-      "footer-bar": {
-        "name": "版权栏"
-      },
-      "promotion_blocks": {
-        "name": "促销块"
-      },
-      "rich_blocks": {
-        "name": "丰富的块",
-        "block": "块"
-      },
-      "empty-space": {
-        "name": "空白空间",
-        "option": "高度"
-      }
-    },
-    "drawers": {
-      "name": "抽屉组",
-      "navigation": {
-        "name": "导航抽屉",
-        "info": "配置显示在移动设备上的菜单内容或相应设置时的菜单内容。",
-        "settings": {
-          "menu": "菜单",
-          "title": "菜单标题",
-          "title_size": "菜单标题大小",
-          "title_weight": "菜单标题权重",
-          "show_social_links": "显示社交链接"
-        }
-      },
-      "search": {
-        "name": "搜索抽屉",
-        "settings": {
-          "menu_title": "特色链接",
-          "menu_info_1": "此菜单不会显示下拉项。",
-          "menu_info_2": "显示菜单标题"
-        }
-      },
-      "cart": {
-        "name": "购物车抽屉",
-        "info_1": "只有在主题设置中将购物车类型设置为抽屉时，才会向客户显示购物车抽屉。"
-      }
-    },
-    "settings_schema": {
-      "options": {
-        "default": "默认",
-        "extra_small": "超小",
-        "small": "小",
-        "regular": "常规",
-        "medium": "中等",
-        "large": "大",
-        "extra_large": "超大",
-        "huge": "巨大",
-        "extra_huge": "超巨大",
-        "above": "以上",
-        "below": "以下",
-        "hide": "隐藏",
-        "list": "列表",
-        "three_quarters": "四分之三"
-      },
-      "labels": {
-        "overlayg": "叠加组",
-        "newsletter": "时事通讯",
-        "newsletter_info": "订阅的客户的电子邮件地址将被添加到“接受营销”[客户列表] (/admin/customers?query=&amp;accepts_marketing=1)。",
-        "cookies": "Cookie",
-        "cookies_info": "仅在客户数据设置为在征得同意后收集时，cookie 弹出窗口才可见。 [了解更多] (https://borders.helpscoutdocs.com/article/755-popovers)。",
-        "popovers": "弹出窗口",
-        "button": "按钮",
-        "button_url": "按钮链接",
-        "button_text": "按钮标签",
-        "show_filters_as": "将筛选器显示为",
-        "options": {
-          "option_1": "侧栏",
-          "option_2": "列表",
-          "option_8": "一半",
-          "option_9": "三分之二"
-        },
-        "spacing": "文本间距",
-        "email": "电子邮件",
-        "collection_navigation": "集合导航",
-        "show_collection_image": "显示集合图像",
-        "show_collection_image_info": "如果集合无图像，将使用第一件产品的特色图像",
-        "rotating_images": "旋转图像",
-        "rotating_speed": "旋转速度",
-        "comment_size_limit": "评论大小限制",
-        "article_meta": "文章元",
-        "text": "文本",
-        "tabs": "选项卡",
-        "tab_1": "选项卡 1",
-        "tab_2": "选项卡 2",
-        "tab_3": "选项卡 3",
-        "section_footer": "节页脚",
-        "image_text": "图像文本",
-        "image_alignment": "图像对齐",
-        "desktop_layout": "桌面布局",
-        "show_tags": "显示标签",
-        "show_date": "显示日期",
-        "show_comments": "显示评论",
-        "show_author": "显示作者",
-        "show_excerpt": "Show excerpt",
-        "details": "详细信息",
-        "number_of_posts": "贴子数量",
-        "content": "内容",
-        "content_alignment": "内容对齐",
-        "content_width": "内容宽度",
-        "show_image": "显示图像",
-        "show_products_number": "显示产品编号",
-        "show_link_to_collections": "显示所有集合的链接",
-        "centered_content": "居中内容",
-        "media_aspect_ratio": "媒体纵横比",
-        "media_position_on_desktop": "桌面上的媒体位置",
-        "media_position_on_mobile": "移动设备上的媒体位置",
-        "media_shape": "媒体形状",
-        "media_shape_options": {
-          "option_0": "无",
-          "option_1": "顶部圆形",
-          "option_2": "右侧圆形",
-          "option_3": "底部圆形",
-          "option_4": "左侧圆形",
-          "option_5": "完全圆形"
-        },
-        "image_overlay": "图像叠加",
-        "media_overlay": "媒体叠加",
-        "media_overlay_opacity": "叠加不透明度",
-        "fill_height_with_media": "用媒体填充整个高度",
-        "overlap_media": "叠加桌面内容",
-        "media": "媒体",
-        "container": "容器",
-        "header": "标头",
-        "grid": "网格",
-        "hide_image_icon": "隐藏图像/图标",
-        "buttons": "按钮",
-        "breadcrumbs": "面包屑导航",
-        "animations": "动画",
-        "text_style": "文本样式",
-        "text_size": "文本大小",
-        "content_text_size": "Content text size",
-        "settings": "设置",
-        "truncate_testimonial_words": "截断推荐语（字数）",
-        "image_cropped": "图像将被裁剪以填充整个屏幕的高度。",
-        "hide_section": "如果动态内容不存在，则隐藏该节",
-        "show_cart": "显示购物车",
-        "center_logo_image_on_mobile": "在移动设备上居中徽标图像",
-        "center_logo_image_on_mobile_info": "仅适用于居中标头对齐",
-        "custom_image_info": "建议使用 1200 x 1200px .jpg。"
-      },
-      "typography": {
-        "letter_spacing": {
-          "heading": "字母间距"
-        }
-      },
-      "product_grid": {
-        "thumbnail": "媒体缩略图",
-        "grid": "产品网格设计",
-        "quick_buy": "快速购买卡",
-        "quick_buy_info": "添加即时“添加到购物车”按钮。 如果产品有变体，将会显示“快速购买”卡。",
-        "animations": {
-          "label": "鼠标悬停动画",
-          "option_1": "无",
-          "option_2a": "放大",
-          "option_2b": "缩小",
-          "option_3": "二次图像",
-          "option_4": "重复（样式 1）",
-          "option_5": "重复（样式 2）"
-        },
-        "locations": {
-          "button": "快速购买按钮位置",
-          "badges": "徽章位置"
-        },
-        "extra_caption": {
-          "label": "动态字幕",
-          "info": "此主题允许您添加带有动态内容的额外字幕。 [了解更多] (https://borders.helpscoutdocs.com/article/758-product-grid)。",
-          "position": {
-            "label": "位置",
-            "option_1": "标题上方",
-            "option_2": "标题下方"
-          }
-        }
-      },
-      "product_card": {
-        "badges": {
-          "settings": {
-            "discount_badge_option__3": "节省金额"
-          }
-        }
-      },
-      "embellishments": {
-        "image_loading": {
-          "label": "图像加载视觉效果",
-          "option_2": "像素化",
-          "option_3": "纯色",
-          "option_4": "无"
-        },
-        "image_animations": {
-          "label": "图像鼠标悬停动画",
-          "info": "适用于某些带有链接的图像（产品项目除外）。"
-        },
-        "text_links": {
-          "name": "文本链接"
-        },
-        "text_underline": {
-          "label": "鼠标悬停效果",
-          "option_1": "突出显示（强调色）",
-          "option_2": "下划线（文本颜色）",
-          "option_3": "斜体"
-        },
-        "link_arrow": {
-          "label": "悬停时显示箭头",
-          "info": "用于子菜单、抽屉和其他一些节中的链接。"
-        },
-        "card_hover": {
-          "label": "卡片悬停效果",
-          "option_1": "无",
-          "option_2": "强调色"
-        },
-        "parallax": {
-          "label": "滚动效果",
-          "option_1": "将特定节动画化到视图中",
-          "option_2": "为图像添加细微的缩放",
-          "mobile_info": "由于性能原因，效果在移动设备上不起作用。"
-        }
-      },
-      "info_messages": {
-        "fill_height_with_media": "媒体将进行裁剪以填充桌面上卡片的整个高度。 在移动设备上，媒体将始终完全显示。"
-      },
-      "borders": {
-        "name": "边框",
-        "show": "显示边框",
-        "border_color": "边框颜色",
-        "border_width": "边框宽度",
-        "border_style": {
-          "label": "边框样式",
-          "option_1": "实线",
-          "option_2": "短划线",
-          "option_3": "点虚线"
-        },
-        "border_padding": "向边框添加填充",
-        "remove": {
-          "hide_borders": "隐藏边框",
-          "hide_section_title_border": "隐藏标题边框",
-          "hide_section_bottom_border": "隐藏节底部边框",
-          "padding": "移除内部填充",
-          "radius": "移除边框半径",
-          "padding_and_border": "移除内部填充和边框半径"
-        }
-      },
-      "colors": {
-        "header_section": "节设计",
-        "header_inner": "内部内容设计",
-        "header_block": "块设计",
-        "options": {
-          "body_background": "正文背景",
-          "foreground": "前景"
-        }
-      },
-      "layout_labels": {
-        "mobile_layout": "移动布局",
-        "style": "样式",
-        "layout": "布局",
-        "content": "内容",
-        "section_heading": {
-          "label": "节标题"
-        },
-        "section_heading_navigation": {
-          "label": "在桌面上显示内部滑块导航元素",
-          "info": "在移动设备上，滑块导航将始终显示在节下方"
-        },
-        "none": "无"
-      },
-      "icons": {
-        "no_icon": "无图标",
-        "value": "地球仪",
-        "earth_globe": "地球仪",
-        "flag": "旗帜",
-        "helpline": "帮助热线",
-        "like_hand": "点赞手势",
-        "map_marker": "地图标记",
-        "security_shield": "安全盾牌",
-        "star": "星形",
-        "appointment": "预约",
-        "archive_box": "存档框",
-        "box": "框",
-        "checkout_cart": "结账购物车",
-        "currency": "货币",
-        "delivery": "送货",
-        "delivery_time": "送货时间",
-        "giftbox": "礼品盒",
-        "label": "标签",
-        "open_24_hours": "24 小时营业",
-        "open_box": "开箱",
-        "paper_bag": "纸袋",
-        "shipping_truck": "运输卡车",
-        "store": "商店",
-        "time": "时间",
-        "time_limit": "时限",
-        "wallet": "钱包",
-        "group": {
-          "commerce": "商务",
-          "business": "商业"
-        }
-      },
-      "aspect_ratio": {
-        "label": "纵横比",
-        "label_minimum": "最小纵横比",
-        "landscape": "横向 (16:9)",
-        "standard": "标准 (3:2)",
-        "wide": "宽 (2:1)",
-        "ultra_wide": "超宽 (21:9)"
-      },
-      "cart": {
-        "other_settings": "功能",
-        "cart_actions": {
-          "label": "抽屉购物车操作",
-          "option_1": "显示“查看购物车”按钮",
-          "option_2": "显示“结帐”按钮",
-          "option_3": "显示两者"
-        },
-        "checkout_buttons_info": "加速结帐按钮仅在初始页面加载时运行，因此它们将在任何购物车交互后消失。",
-        "recommendations": "购物车推荐",
-        "recommendations_info": "产品推荐由 Shopify 自动策划。 要完善列表，请添加“搜索和发现”应用。 [了解更多] (https://help.shopify.com/manual/online-store/search-and-discovery/product-recommendations)"
-      },
-      "buttons_forms": {
-        "name": "按钮和表单",
-        "border_radius": {
-          "label": "拐角圆度",
-          "option_1": "无",
-          "option_2": "略微圆形",
-          "option_3": "圆形",
-          "option_4": "完全圆形"
-        },
-        "text_transform": "对按钮使用大写标签"
-      }
-    }
-  },
-  "footer-menu-items": {
-    "open_links_in_new_window": "在新窗口中打开链接",
-    "language_country_selector": {
-      "name": "语言和国家选择器"
-    }
   }
 }

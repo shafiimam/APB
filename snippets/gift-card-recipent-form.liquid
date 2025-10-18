@@ -1,4 +1,4 @@
-<gift-card-recipient class="gift-card-recipient" style="display:block">
+<gift-card-recipient class="gift-card-recipient gutter-top--regular" style="display:block">
 
   <div class="contact__fields">
 
@@ -7,7 +7,7 @@
       <label for="shopify-send-gift-card-to-recipent-{{ section.id }}">{{ 'gift_card.recipient.checkbox' | t }}</label>
     </div>
 
-    <div class="gift-card-recipient__fields gutter-bottom--regular hide">
+    <div class="gift-card-recipient__fields hide">
 
       <div class="contact-form__row">
         <label class="visually-hidden" for="shopify-send-gift-card-to-recipent-email-{{ section.id }}">{{ 'gift_card.recipient.email_label' | t }}</label>
@@ -22,7 +22,7 @@
       <div class="contact-form__row">
         <label class="visually-hidden" for="shopify-send-gift-card-to-recipent-message-{{ section.id }}">{{ 'gift_card.recipient.message_label' | t }}</label>
         <textarea rows="3" placeholder="{{ 'gift_card.recipient.message_label' | t }}" name="properties[Message]" value="{{ form.message }}" maxlength="200" style="height:8rem" id="shopify-send-gift-card-to-recipent-message-{{ section.id }}"></textarea>
-        <span style="display:block;text-align:right;margin-top:.5em" class="text-size--16">{{ 'gift_card.recipient.max_characters' | t: max_chars: '200' }}</span>
+        <span style="display:block;text-align:right;margin-top:.5em" class="text-size--small">{{ 'gift_card.recipient.max_characters' | t: max_chars: '200' }}</span>
       </div>
 
     </div>

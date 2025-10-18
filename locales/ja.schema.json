@@ -8,73 +8,6 @@
  * ------------------------------------------------------------
  */
 {
-  "sections-categories": {
-    "promotions": "プロモーション",
-    "products": "商品",
-    "content": "コンテンツ",
-    "brand-trust": "ブランド信頼",
-    "media-galleries": "メディア・ギャラリー",
-    "storytelling": "ストーリーテリング",
-    "custom": "カスタム",
-    "forms": "フォーム",
-    "layout": "レイアウト",
-    "collections": "コレクション",
-    "presets": {
-      "media_collage": "メディアコラージュ",
-      "text_cards_collage": "テキストカードのコラージュ",
-      "flex_promotion_cards": "フレックスプロモーションカード",
-      "promotion_slider": "プロモーションスライダー",
-      "search_bar": "検索バー",
-      "rich_text_with_image": "画像付きリッチテキスト",
-      "fullwidth_text_banner": "全幅テキストバナー",
-      "heading_text": "見出しとテキスト",
-      "logo_list": "ロゴリスト",
-      "logo": "ロゴ",
-      "fullwidth_media_with_text": "テキスト付き全幅メディア",
-      "faq": "よくある質問",
-      "events_calendar": "イベントカレンダー"
-    }
-  },
-  "sections-visibility": {
-    "label": "セクションの表示設定",
-    "options": {
-      "always": "常に表示",
-      "mobile": "モバイルのみ表示",
-      "desktop": "デスクトップのみ表示"
-    }
-  },
-  "flex-cards": {
-    "header": "フレックスカード",
-    "settings": {
-      "height": {
-        "desktop": "デスクトップのメディアの高さ",
-        "auto": "モバイルでメディアの高さを維持",
-        "mobile": "モバイルのメディアの高さ"
-      },
-      "image_visibility": "メディアを表示しない",
-      "enhance_first_image": "最初の画像を強調",
-      "star-rating": {
-        "name": "星評価",
-        "color": "星の色"
-      }
-    }
-  },
-  "notes-discounts": {
-    "header": "メモと割引",
-    "show_discount_code": {
-      "label": "カート割引を有効にする",
-      "text": "割引テキスト",
-      "placeholder": "割引コード",
-      "collapsible": "カートのドロワー内でメモ＆割引フィールドを折りたたみ可能にする"
-    }
-  },
-  "back-in-stock-alert": {
-    "header": "再入荷のお知らせ",
-    "content": "お客様がこのフォームに記入すると、ストアオーナーにメールが送信されます。商品が再入荷した際は、ストアオーナーが手動でお客様に通知する必要があります。",
-    "info": "この再入荷通知フォームは、商品が在庫切れの場合に表示されます。",
-    "succcess_message": "送信が成功しました",
-    "email_message": "メールメッセージ"
-  },
   "theme_blocks": {
     "group": {
       "name": "コンテンツグループ"
@@ -254,11 +187,10 @@
     "sticky_atc_style_floating": "Floating"
   },
   "performance": {
-    "header": "SEO & その他の設定",
+    "header": "SEO & パフォーマンス",
     "name": "パフォーマンス",
     "label": "ホバー時にリンクをプリロード",
-    "info": "ページの perceived loading speed を向上させます。",
-    "slider_pagination": "スライダーのナビゲーション要素内にページネーションを表示"
+    "info": "ページの perceived loading speed を向上させます。"
   },
   "recently_viewed": {
     "enable_recently_viewed_products": "最近閲覧した商品を有効にする",
@@ -357,7 +289,7 @@
           "label": "メディアのアスペクト比"
         },
         "show_secondary_image": {
-          "label": "マウス オーバー時に 2 番目の商品メディアを表示"
+          "label": "ホバー時に2つ目の商品メディアを表示する"
         },
         "enhance_featured_products": {
           "label": "注目商品を強調する",
@@ -411,7 +343,7 @@
       }
     },
     "cart-page": {
-      "name": "カート",
+      "name": "Cart",
       "settings": {
         "cart_type": {
           "label": "カートタイプ",
@@ -654,8 +586,7 @@
       "cart_upsell": {
         "name": "個別商品の提案",
         "product": "商品",
-        "info": "ダイナミックレコメンデーションは、カートの中の商品に基づいて行われます。提案内容は時とともに変化し、改善されていきます。[詳しくはこちら](https://help.shopify.com/en/manual/online-store/storefront-search/search-and-discovery-recommendations)",
-        "product_info": "バリエーションが 1 つの商品のみに「クイック購入」ボタンが表示されます。"
+        "info": "ダイナミックレコメンデーションは、カートの中の商品に基づいて行われます。提案内容は時とともに変化し、改善されていきます。[詳しくはこちら](https://help.shopify.com/en/themes/development/recommended-products)"
       },
       "gift_wrapping": {
         "name": "ギフト包装",
@@ -895,7 +826,7 @@
           },
           "icons_list": "ダイナミックアイコンリスト",
           "products-list": {
-            "name": "商品リスト"
+            "name": "Products list"
           }
         },
         "embellishments": {
@@ -1638,6 +1569,10 @@
             "options__3": "常に表示",
             "show_on_mobile": "モバイルで表示"
           }
+        },
+        "borders": {
+          "label": "Borders opacity",
+          "info": "The borders are designed as a divider between sections and they are taking the text color."
         }
       },
       "sections": {
@@ -1659,7 +1594,8 @@
                   "label": "コレクションの画像を表示する",
                   "info": "親アイテムがコレクションである場合にのみ適用されます。"
                 }
-              }
+              },
+              "info_2": "This menu only supports one level of submenus."
             },
             "promotional_block": {
               "name": "プロモーションブロック",
@@ -1704,6 +1640,10 @@
               "name": "メニュー",
               "label": "メニュー"
             }
+          },
+          "custom-icon": {
+            "label": "カスタムアイコン",
+            "info": "128 x 128px.pngが必要"
           }
         },
         "main-product": {
@@ -1746,7 +1686,261 @@
             "countdown_timezone": "タイムゾーン",
             "size": "バナーの高さ"
           }
+        },
+        "testimonials": {
+          "custom_avatar": {
+            "label": "著者のアバターを表示する",
+            "info": "140 x 140.pngが必要"
+          },
+          "mobile_layout": {
+            "header": "モバイルレイアウト",
+            "label": "モバイルデバイスでは水平スライダーに変わる"
+          }
+        },
+        "collection-slider": {
+          "name": "おすすめコレクションのスライダー"
+        },
+        "rich-text": {
+          "overlay": "画像オーバーレイを表示する",
+          "image_position": "画像配置"
+        },
+        "heading": {
+          "settings": {
+            "text_size": {
+              "label": "見出しサイズ",
+              "options__1": {
+                "label": "中"
+              },
+              "options__2": {
+                "label": "大"
+              },
+              "options__3": {
+                "label": "小"
+              }
+            },
+            "line": {
+              "name": "横線"
+            }
+          }
+        },
+        "image-with-text": {
+          "settings": {
+            "image_height": {
+              "label": "画像の高さ",
+              "options__1": "ハーフ",
+              "options__2": "フルハイト"
+            },
+            "overlay": {
+              "label": "画像オーバーレイ"
+            }
+          }
+        },
+        "apps": {
+          "settings": {
+            "padding": "パディングなし"
+          }
+        },
+        "video-background": {
+          "settings": {
+            "overlay": "ビデオオーバーレイ"
+          }
+        },
+        "popup": {
+          "settings": {
+            "image": {
+              "header": "画像",
+              "label": "画像",
+              "info": "960 x 1200px.jpgを推奨",
+              "link": "画像リンク",
+              "show_on_mobile": "モバイルで画像を表示する"
+            }
+          }
+        },
+        "promotions": {
+          "names": {
+            "home": "ホームページのプロモーションバナー",
+            "product": "製品ページのプロモーションバナー",
+            "cart": "カートページのプロモーションバナー"
+          },
+          "settings": {
+            "show": "バナーを表示する",
+            "link": "リンク",
+            "link_info": "リンクが製品またはコレクションの場合、そのリンクはスマートオブジェクトに変わります。",
+            "background": "背景カラー",
+            "text": "テキストカラー",
+            "product_info": "このテーマは、個々の製品ページに固有のコンテンツを表示できます。[Learn more](https://shopify-support.krownthemes.com/article/864-split-product-page#Setup-unique-promotions-for-product-pages-Sk1AS)"
+          }
+        },
+        "main-collection-page": {
+          "name": "コレクションページ",
+          "settings": {
+            "banner": {
+              "name": "コレクションバナー",
+              "show": "コレクションバナーを表示する"
+            },
+            "product_grid": {
+              "name": "商品のグリッド",
+              "products_per_row": "製品の行"
+            },
+            "pagination_style": {
+              "label": "ページ付けスタイル",
+              "options__1": "ミニマル",
+              "options__2": "クラシック"
+            },
+            "desktop_layout": {
+              "label": "デスクトップレイアウト",
+              "options__1": "分割画面",
+              "options__2": "幅最大",
+              "info": "モバイルデバイスでは、レイアウトは常に全幅になります"
+            },
+            "mobile_layout": {
+              "overlay_background": "画像オーバーレイの背景",
+              "overlay_text": "画像オーバーレイテキスト",
+              "info": "コレクション画像がテキストの背後に表示される場合のオプションのカラーコントロール"
+            }
+          }
+        },
+        "main-collection-navigation": {
+          "name": "コレクションナビゲーション",
+          "settings": {
+            "style": {
+              "label": "レイアウト",
+              "options__1": "分割画面",
+              "options__2": "幅最大",
+              "info": "隣接するコレクションは、存在する場合にのみ表示されます"
+            },
+            "show_image": {
+              "label": "コレクションの画像を表示する",
+              "info": "コレクションに画像がない場合は、最初の製品のおすすめ画像が使用されます"
+            }
+          }
+        },
+        "main-page": {
+          "name": "メインページ"
+        },
+        "main-404": {
+          "name": "メイン404"
+        },
+        "main-contact-page": {
+          "name": "お問い合わせページ"
+        },
+        "main-blog-page": {
+          "name": "ブログページ"
+        },
+        "main-article-page": {
+          "settings": {
+            "layout": {
+              "label": "レイアウト",
+              "options__1": "テキストの背後にある画像",
+              "options__2": "画像を表示しない",
+              "options__3": "テキストなしの画像",
+              "groups__1": "左側にタイトル",
+              "groups__2": "右側にタイトル",
+              "info": "モバイルデバイスでは、画像は全幅の行になりますが、テキスト設定は保持されます。"
+            },
+            "information": {
+              "header": "記事情報"
+            }
+          }
+        },
+        "gift-card": {
+          "name": "ギフトカード",
+          "logo_width": "ロゴ画像の幅"
+        },
+        "map": {
+          "name": "マップ",
+          "settings": {
+            "address_label": "住所と時間",
+            "map": {
+              "enable": "マップを有効にする",
+              "address": "マップの住所",
+              "api": {
+                "label": "Google Maps API キー",
+                "info": "マップを表示するには、[Google Maps API Key](http://shopify-support.krownthemes.com/article/385-generate-an-api-key-for-google-maps) を登録する必要があります。"
+              },
+              "image": {
+                "label": "画像",
+                "info": "マップを読み込めない場合に表示されます。"
+              },
+              "style": {
+                "label": "マップのスタイル",
+                "options__1": "明るい",
+                "options__2": "暗い"
+              },
+              "marker": {
+                "label": "カスタムピンをマップする",
+                "info": "240 x240px透過.png"
+              }
+            }
+          }
+        },
+        "split-screen-slider": {
+          "name": "スライドショー",
+          "settings": {
+            "colors": {
+              "background": {
+                "label": "カスタム背景カラー",
+                "info": "分割画面レイアウトの場合のみ"
+              },
+              "text": "カスタムテキストカラー",
+              "overlay": {
+                "label": "画像オーバーレイ",
+                "info": "全幅レイアウトの場合のみ"
+              }
+            },
+            "desktop_layout": {
+              "header": "デスクトップレイアウト",
+              "label": "テキストの位置",
+              "options__1": "左",
+              "options__2": "右"
+            },
+            "mobile_layout": {
+              "header": "モバイルレイアウト",
+              "info": "モバイルデバイスでは、スクロールスライダーが水平スワイプスライダーに変わります。",
+              "height": {
+                "label": "スライダーの高さ",
+                "options__1": "フル",
+                "options__2": "大",
+                "options__3": "小"
+              }
+            },
+            "typography": {
+              "header": "タイポグラフィ",
+              "headings_size": "見出しのサイズ"
+            }
+          },
+          "blocks": {
+            "slide": {
+              "name": "スライド",
+              "settings": {
+                "tagline": "タグライン",
+                "video": {
+                  "label": "ビデオURL（.mp4ファイル）",
+                  "info": "また、ビデオを再生できない場合に表示されるフォールバック画像を提供します。"
+                },
+                "image": {
+                  "label": "画像",
+                  "info": "分割画面スタイルの場合は正方形の画像を、全幅スタイルの場合は横向きの画像を提供するのが最適です。"
+                },
+                "mobile_image": {
+                  "label": "モバイル画像",
+                  "info": "モバイルデバイスに表示される代替画像"
+                }
+              }
+            }
+          }
+        },
+        "blog-posts": {
+          "settings": {
+            "mobile_layout": "水平スワイプスライダーに変わります",
+            "slider_colors": "モバイルデバイスでは、テキストは画像の上に表示されます。この場合、視認性を高めるためにカスタムカラーを選択できます。"
+          }
         }
+      },
+      "product-header-extra": {
+        "name": "モバイルデバイス上の位置",
+        "label": "製品ギャラリーの上",
+        "info": "モバイルデバイスでは、商品ギャラリーの上に商品ヘッダーを表示するように選択できます。"
       }
     },
     "main-cart-footer": {
@@ -1758,7 +1952,7 @@
       }
     },
     "main-cart-items": {
-      "name": "カート アイテム"
+      "name": "カートの商品"
     },
     "main-list-collections": {
       "name": "コレクションリストページ",
@@ -1822,8 +2016,7 @@
           "options__6": {
             "label": "商品数量, 少ない順"
           }
-        },
-        "items_per_row": "行あたりのアイテム数"
+        }
       }
     },
     "sidebar": {
@@ -2229,9 +2422,7 @@
       }
     },
     "image": {
-      "name": "画像",
-      "mobile_image": "モバイル画像 (オプション)",
-      "fullwidth": "全幅"
+      "name": "画像"
     },
     "apps": {
       "name": "アプリ",
@@ -2599,6 +2790,9 @@
         },
         "blog_navigation": {
           "name": "隣接する記事のリンクを表示する"
+        },
+        "tags": {
+          "label": "記事のタグ"
         }
       }
     },
@@ -2731,7 +2925,7 @@
         },
         "header__1": {
           "content": "おすすめ商品",
-          "info": "ダイナミックレコメンデーションは、注文情報や商品情報を利用することで、時間とともに変化・改善していきます。 [詳細](https://help.shopify.com/en/manual/online-store/storefront-search/search-and-discovery-recommendations)"
+          "info": "ダイナミックレコメンデーションは、注文情報や商品情報を利用することで、時間とともに変化・改善していきます。 [詳細](https://help.shopify.com/en/themes/development/recommended-products)"
         }
       }
     },
@@ -3049,6 +3243,9 @@
           "name": "Text"
         }
       }
+    },
+    "cookies": {
+      "cookies_info": "The cookies popover will only be visible if it customer data is set to be collected after consent. [Learn more](https://shopify-support.krownthemes.com/article/790-cookies-popup)."
     }
   },
   "color-schemes": {
@@ -3058,677 +3255,5 @@
     "default_info": "Used to set colors for account pages, 404 pages, and other pages or sections without color scheme settings.",
     "drawers": "Modals/drawers",
     "other": "Other colors"
-  },
-  "1-2-0": {
-    "section_titles": {
-      "header": "内部ページ",
-      "info": "内部ページのセクションタイトルはホームページとは異なるサイズです",
-      "label": "内部ページのテキストサイズ"
-    },
-    "sliders": {
-      "header": "Sliders",
-      "label": "Show scroll hint",
-      "info": "Show a small portion of the last item to indicate that the content is scrollable."
-    },
-    "content_toggles": {
-      "invert": "選択したトグルの色の配色を反転"
-    },
-    "mobile_text_size": {
-      "label": "モバイルのテキストサイズ"
-    },
-    "hide_image_on_mobile": {
-      "label": "モバイルで画像を非表示にする"
-    },
-    "invert": "反転"
-  },
-  "raw-extra-words": {
-    "limit_inner_border": "Limit inner border width to 1px",
-    "go_to_top": "ページのトップへ",
-    "rotating-badges": {
-      "name": "回転バッジ",
-      "block": {
-        "name": "バッジ",
-        "settings": {
-          "text_info": "以下の最大文字数設定に基づいてテキストが切り捨てられます。",
-          "max_characters": {
-            "label": "最大文字数",
-            "info": "バッジのサイズは使用される文字数によって決まります。"
-          },
-          "characters_spacing": "文字間隔",
-          "border": {
-            "single": "シングル",
-            "double": "ダブル"
-          },
-          "rotation_direction": "回転方向",
-          "text_scale": "テキストスケール",
-          "badge_scale": "バッジスケール"
-        }
-      }
-    },
-    "new_schema": {
-      "container_margins_horizontal": "水平方向の余白",
-      "container_margins_vertical": "垂直方向の余白",
-      "remove_margin_on_mobile": "モバイルで余白を削除する",
-      "grid_inner_padding": {
-        "label": "内側のパディング"
-      },
-      "boxed_layout": {
-        "label": "中央揃えの固定幅レイアウト",
-        "info": "コンテナの幅を最大 1360px に制限します。"
-      },
-      "borders": {
-        "container": "メイン コンテナ",
-        "sections": "セクション ディバイダー",
-        "header": "メニュー項目",
-        "drawers": "モーダル/ドロワー",
-        "drawers_info": "ドロワーの罫線を無効にする",
-        "grid": "グリッド項目",
-        "primary": "第 1 罫線",
-        "primary_info": "あらゆる種類のグリッドの内側や、引き出し/メニュー内の内側の仕切りとして使用されます。",
-        "primary_width_info": "第 1 罫線の幅は、第 2 罫線の幅を超えることはできません。",
-        "secondary": "第 2 罫線",
-        "secondary_info": "セクションを互いに分離し、ドロワー/メニューの周りのメイン罫線として使用します。",
-        "border_padding": {
-          "horizontal": "横罫線にパディングを追加する",
-          "vertical": "縦罫線にパディングを追加する",
-          "custom_values": {
-            "option_1": "まったくない",
-            "option_2": "メイン コンテンツ領域",
-            "option_3": "どこでも"
-          }
-        }
-      },
-      "border_radius": "罫線の半径",
-      "border_radius_info": "境界線の半径は、背景付きの要素にのみ適用されます。",
-      "section_headings": "セクションの見出し",
-      "page_titles": "ページ タイトル",
-      "bottom_padding": "下部パディング",
-      "top_padding": "上部パディング",
-      "text_font": "テキスト フォント",
-      "title_font": "タイトル フォント",
-      "bold_text": "テキストの太さ (太字)",
-      "bold_title": "Title weight (bold)",
-      "italic_text": "テキストのスタイル (斜体)",
-      "text_transform": "テキスト変換 (大文字)",
-      "heading_text_size": "Heading size",
-      "heading_text_weight": "Heading weight (bold)",
-      "behaviour": "動作",
-      "design": "デザイン",
-      "columns": "列",
-      "rows": "行",
-      "hide_icons": "アイコンを隠す",
-      "hide_media": "非表示の領域",
-      "media_height_info": "メディアは、デスクトップ上でカードの高さに合わせてトリミングされます。モバイルでは、メディアは指定されたアスペクト比で表示されます。",
-      "custom_border_radius": {
-        "name": "カスタム罫線半径",
-        "top_left": "左上",
-        "top_right": "右上",
-        "bottom_right": "右下",
-        "bottom_left": "左下"
-      },
-      "buttons_size": "ボタン サイズ",
-      "buttons_border_width": "ボタンの罫線サイズ",
-      "button_hover": {
-        "label": "ボタンにホバー",
-        "option_1": "矢印",
-        "option_2": "アクセント"
-      },
-      "alignment": "整列"
-    },
-    "sections": {
-      "headings": {
-        "alignment": {
-          "option_1": "左",
-          "option_2": "中央",
-          "option_3": "右"
-        }
-      },
-      "main-product-page": {
-        "settings": {
-          "gallery": {
-            "header": "商品ギャラリー",
-            "layout": "スタイルとレイアウト",
-            "layout_info": "デフォルトは、モバイル デバイスの1列スライダーです",
-            "style_scroll": "スクロール",
-            "style_slider": "スライダー",
-            "mobile_width": "モバイル メディアの幅",
-            "desktop_width": "デスクトップ メディアの幅",
-            "show_thumbnails": "サムネイルを表示",
-            "border_radius": "メディア罫線の半径",
-            "aspect_ratio": "メディア アスペクト比"
-          },
-          "reviews": {
-            "header": "レビュー",
-            "info": "この設定は、[Shopify Reviews アプリ](https://apps.shopify.com/product-reviews)でのみ使用できます。",
-            "label": "レビュー アプリ",
-            "default_option": "デフォルト",
-            "color": "レーティング バッジの色"
-          },
-          "functionality": {
-            "header": "機能"
-          }
-        }
-      },
-      "product_grid": {
-        "blocks": {
-          "quick_buy": {
-            "settings": {
-              "style": {
-                "label": "バリエーションのスタイル"
-              },
-              "color_swatches": {
-                "name": "カラー スウォッチ",
-                "label": "カラー スウォッチを表示",
-                "info": "このテーマは、カラー バリエーションのカラー スウォッチを表示します。[詳細](https://borders.helpscoutdocs.com/article/756-color-swatches)"
-              },
-              "color_swatches_label": {
-                "label": "カラースウォッチのオプション名",
-                "info": "カラー スウォッチにする複数のオプション名を記載します (小文字、カンマ区切り)。"
-              },
-              "variant_default": {
-                "label": "デフォルトで使用可能な最初のバリエーションを選択します",
-                "info": "チェックを外すと、ユーザーは購入する前に利用可能なバリエーションを選択する必要があります。"
-              },
-              "unavailable_variants": {
-                "label": "使用できないバリエーションの処理",
-                "option_1": "非表示",
-                "option_2": "無効にする",
-                "option_3": "表示"
-              }
-            }
-          }
-        }
-      },
-      "collections": {
-        "name": "コレクション ページ",
-        "banner": {
-          "name": "コレクション画像バナー デザイン",
-          "info": "設定は、コレクションにアイキャッチ画像がある場合にのみ有効になります。",
-          "settings": {
-            "height": "バナーの高さ"
-          }
-        },
-        "description": {
-          "name": "コレクションの説明",
-          "info": "このセクションは、コレクションに説明がある場合にのみ表示されます。"
-        },
-        "promo": {
-          "name": "プロモーション カード",
-          "settings": {
-            "position_in_results": "結果内の位置",
-            "position_in_results_info": "プロモーションを商品カードの前のこの位置に挿入します。",
-            "show_on_first_page": "最初のページにのみ表示",
-            "hide_on_mobile": "モバイル デバイスで隠す"
-          }
-        }
-      },
-      "rich-text": {
-        "separate_by_border": "画像とテキストを罫線で区切る"
-      },
-      "vertical-slider": {
-        "name": "垂直スライダー",
-        "block": "スライド",
-        "settings": {
-          "blending_modes": {
-            "label": "テキスト ブレンド モード",
-            "option_1": "カラー ドッジ",
-            "option_2": "差分",
-            "option_3": "除外",
-            "option_4": "プラス ライター",
-            "option_5": "ノーマル"
-          },
-          "aspect_ratio": {
-            "desktop_label": "デスクトップのアスペクト比",
-            "mobile_label": "モバイル アスペクト比",
-            "info": "スライドの最大の高さは、画面の高さによって制限されます。"
-          },
-          "text": {
-            "title": "タイトル スタイル",
-            "title_heading": "タイトル見出しタグ",
-            "subtitle": "字幕スタイル",
-            "caption": "キャプション スタイル",
-            "subtitle_heading": "字幕見出しタグ",
-            "text_padding": "テキスト コンテンツのパディング"
-          },
-          "animations": {
-            "disable_zoom": "ズーム効果を無効にする",
-            "disable_prlx": "すべてのエフェクトを無効にする",
-            "stack": "スライドのスタック"
-          },
-          "navigation": "スライダーのナビゲーションを表示"
-        }
-      },
-      "main-product": {
-        "blocks": {
-          "tags": {
-            "name": "アイコン/タグ リスト"
-          },
-          "size_guide": {
-            "header": "サイズ ガイド",
-            "name": "サイズ ガイドのオプション名",
-            "info": "サイズ ガイドを表示する場所に複数のオプション名 (小文字、カンマ区切り) を記載します。",
-            "label": "サイズ ガイド ラベル"
-          },
-          "add_to_cart": {
-            "preorder": "「予約注文」ボタンのラベルを表示",
-            "inventory": "インベントリ通知を表示",
-            "design": "ボタンの配色"
-          }
-        },
-        "settings": {
-          "gallery": {
-            "name": "ギャラリー",
-            "add_borders": "メディアに罫線を追加する",
-            "borders_info": "罫線は、メディア図形が使用されていない場合にのみ追加されます。",
-            "parallax": "商品スライダーに視差効果を追加する"
-          },
-          "content": {
-            "name": "コンテンツ",
-            "hide_inner_borders": "ブロック間の罫線を隠す",
-            "hide_gallery_border": "ギャラリーとコンテンツの間の罫線を隠す"
-          }
-        }
-      },
-      "header": {
-        "settings": {
-          "logo": {
-            "name": "ロゴ",
-            "desktop_image": "デスクトップ ロゴ画像",
-            "desktop_image_height": "デスクトップ ロゴ画像の最大高さ",
-            "mobile_image": "モバイル ロゴ画像",
-            "mobile_image_height": "モバイル ロゴ画像の最大高さ",
-            "mobile_image_info": "モバイル ロゴをアップロードしない場合は、代わりにデスクトップ ロゴが使用されます。"
-          },
-          "layout": {
-            "option_1": "1 行",
-            "option_2": "2 行"
-          },
-          "menu_style": {
-            "label": "デスクトップ メニュー スタイル",
-            "option_1": "クラシック (テキスト)",
-            "option_2": "ミニマル (引き出し)",
-            "info": "デスクトップ レイアウトが「2 行」の場合、モバイル デバイスの場合、またはクラシックメニューが広すぎる場合、クラシック メニューは最小限のドロワーにフォールバックします。"
-          },
-          "content": {
-            "search": "検索を表示",
-            "account": "アカウントを表示",
-            "account_info": "顧客アカウントは [顧客設定](/admin/settings/customer_accounts) で有効にする必要があります。",
-            "mobile": "モバイルでは非表示"
-          },
-          "content_design": {
-            "label": "ヘッダーのボタンの表示は次のとおりです",
-            "info": "モバイル デバイスでは、ボタンは常にアイコンとして表示されます。",
-            "option_1": "アイコン",
-            "option_2": "ラベル"
-          },
-          "icons_design": {
-            "label": "ボタンのレイアウト",
-            "option_1": "コンパクト",
-            "option_2": "通常"
-          },
-          "custom_padding": "ヘッダーのパディングを静的に保つ (内側のパディング値に従わない)",
-          "menu_design": {
-            "label_menu": "メニュー デザイン",
-            "label_submenu": "サブメニューのデザイン",
-            "submenu_layout": {
-              "label": "クラシックなサブメニュー レイアウト",
-              "option_1": "4 列、小さなテキスト",
-              "option_2": "2 列、大きなテキスト"
-            },
-            "submenu_titles": {
-              "label": "メニュー名を強調する (大きなテキスト)",
-              "option_1": "第 1 レベルのサブメニュー",
-              "option_2": "第 2 レベルのサブメニュー"
-            },
-            "arrow_links": "サブメニュー リンクのホバー時に矢印を表示"
-          },
-          "promotion_blocks_info": "このブロックをメニュー項目に接続すると、その中にプロモーションが表示されます。[詳細](https://borders.helpscoutdocs.com/article/757-header#promotion-block)。"
-        },
-        "promotion": {
-          "header_1": "プロモーション 1",
-          "header_2": "プロモーション 2",
-          "show": "プロモーションを表示"
-        },
-        "promotion_block": {
-          "image_link": "画像リンク"
-        }
-      },
-      "footer-bar": {
-        "name": "著作権バー"
-      },
-      "promotion_blocks": {
-        "name": "プロモーション ブロック"
-      },
-      "rich_blocks": {
-        "name": "リッチ ブロック",
-        "block": "ブロック"
-      },
-      "empty-space": {
-        "name": "空のスペース",
-        "option": "高さ"
-      }
-    },
-    "drawers": {
-      "name": "ドロワー グループ",
-      "navigation": {
-        "name": "ナビゲーション ドロワー",
-        "info": "モバイル デバイスに表示されるメニューの内容、またはそれに応じて設定される場合のメニューの内容を設定します。",
-        "settings": {
-          "menu": "メニュー",
-          "title": "メニュー タイトル",
-          "title_size": "メニュー タイトルのサイズ",
-          "title_weight": "メニュー タイトルの重み付け",
-          "show_social_links": "ソーシャル リンクを表示"
-        }
-      },
-      "search": {
-        "name": "検索ドロワー",
-        "settings": {
-          "menu_title": "おすすめのリンク",
-          "menu_info_1": "このメニューにはドロップダウン項目は表示されません。",
-          "menu_info_2": "メニュー タイトルを表示"
-        }
-      },
-      "cart": {
-        "name": "カート ドロワー",
-        "info_1": "カート ドロワーは、テーマ設定でカート タイプを「ドロワー」に設定している場合にのみ表示されます。"
-      }
-    },
-    "settings_schema": {
-      "options": {
-        "default": "デフォルト",
-        "extra_small": "極小",
-        "small": "小",
-        "regular": "通常",
-        "medium": "中",
-        "large": "大",
-        "extra_large": "特大",
-        "huge": "巨大",
-        "extra_huge": "超巨大",
-        "above": "上",
-        "below": "下",
-        "hide": "非表示",
-        "list": "リスト",
-        "three_quarters": "4 分の 3"
-      },
-      "labels": {
-        "overlayg": "オーバーレイ グループ",
-        "newsletter": "ニュースレター",
-        "newsletter_info": "購読登録したお客様のメール アドレスは、「受信希望」[顧客リスト](/admin/customers?query=&amp;accepts_marketing=1)に追加されます。",
-        "cookies": "Cookie",
-        "cookies_info": "Cookie のポップオーバーは、同意後に顧客データが収集されるように設定されている場合にのみ表示されます。[詳細](https://borders.helpscoutdocs.com/article/755-popovers)。",
-        "popovers": "ポップオーバー",
-        "button": "ボタン",
-        "button_url": "ボタン リンク",
-        "button_text": "ボタン ラベル",
-        "show_filters_as": "フィルターの表示名",
-        "options": {
-          "option_1": "サイドバー",
-          "option_2": "リスト",
-          "option_8": "半分",
-          "option_9": "3 分の 2"
-        },
-        "spacing": "テキストの間隔",
-        "email": "メール アドレス",
-        "collection_navigation": "コレクション ナビゲーション",
-        "show_collection_image": "コレクション画像を表示",
-        "show_collection_image_info": "コレクションに画像がない場合は、最初の商品のアイキャッチ画像が使用されます",
-        "rotating_images": "画像の回転",
-        "rotating_speed": "回転速度",
-        "comment_size_limit": "コメント サイズの制限",
-        "article_meta": "記事のメタ",
-        "text": "テキスト",
-        "tabs": "タブ",
-        "tab_1": "タブ 1",
-        "tab_2": "タブ 2",
-        "tab_3": "タブ 3",
-        "section_footer": "セクション フッター",
-        "image_text": "画像テキスト",
-        "image_alignment": "画像の配置",
-        "desktop_layout": "デスクトップのレイアウト",
-        "show_tags": "タグを表示",
-        "show_date": "日付を表示",
-        "show_comments": "コメントを表示",
-        "show_author": "著者を表示",
-        "show_excerpt": "Show excerpt",
-        "details": "詳細",
-        "number_of_posts": "投稿数",
-        "content": "コンテンツ",
-        "content_alignment": "コンテンツの配置",
-        "content_width": "コンテンツの幅",
-        "show_image": "画像を表示",
-        "show_products_number": "商品番号を表示",
-        "show_link_to_collections": "すべてのコレクションへのリンクを表示",
-        "centered_content": "中央揃えのコンテンツ",
-        "media_aspect_ratio": "メディア アスペクト比",
-        "media_position_on_desktop": "デスクトップでのメディアの位置",
-        "media_position_on_mobile": "モバイルでのメディアの位置",
-        "media_shape": "メディアの形状",
-        "media_shape_options": {
-          "option_0": "なし",
-          "option_1": "上部円形",
-          "option_2": "右側円形",
-          "option_3": "下部円形",
-          "option_4": "左側円形",
-          "option_5": "完全に丸みを帯びた形状"
-        },
-        "image_overlay": "画像オーバーレイ",
-        "media_overlay": "メディア オーバーレイ",
-        "media_overlay_opacity": "オーバーレイの不透明度",
-        "fill_height_with_media": "高さ全体をメディアで埋める",
-        "overlap_media": "デスクトップ上のコンテンツのオーバーラップ",
-        "media": "メディア",
-        "container": "コンテナ",
-        "header": "ヘッダー",
-        "grid": "グリッド",
-        "hide_image_icon": "画像/アイコンを隠す",
-        "buttons": "ボタン",
-        "breadcrumbs": "ブレッドクラム",
-        "animations": "アニメーション",
-        "text_style": "文字スタイル",
-        "text_size": "文字サイズ",
-        "content_text_size": "Content text size",
-        "settings": "設定",
-        "truncate_testimonial_words": "お客様の声 (言葉) を短く切る",
-        "image_cropped": "画像が画面全体の高さに合わせてトリミングされます。",
-        "hide_section": "動的コンテンツが存在しない場合はセクションを隠す",
-        "show_cart": "カートを表示",
-        "center_logo_image_on_mobile": "モバイルでロゴ画像を中央に配置",
-        "center_logo_image_on_mobile_info": "中央揃えのヘッダー配置でのみ機能します",
-        "custom_image_info": "1200 x 1200px .jpg を推奨します。"
-      },
-      "typography": {
-        "letter_spacing": {
-          "heading": "文字間隔"
-        }
-      },
-      "product_grid": {
-        "thumbnail": "メディアのサムネイル",
-        "grid": "商品グリッドの設計",
-        "quick_buy": "クイック購入カード",
-        "quick_buy_info": "インスタント「カートに追加」ボタンが追加されます。商品にバリエーションがある場合は、「クイック購入」カードが表示されます。",
-        "animations": {
-          "label": "アニメーションの上にマウスを配置",
-          "option_1": "なし",
-          "option_2a": "ズームイン",
-          "option_2b": "ズームアウト",
-          "option_3": "セカンダリ画像",
-          "option_4": "繰り返し (スタイル 1)",
-          "option_5": "繰り返し (スタイル 2)"
-        },
-        "locations": {
-          "button": "クイック購入ボタンの位置",
-          "badges": "バッジの位置"
-        },
-        "extra_caption": {
-          "label": "動的キャプション",
-          "info": "このテーマでは、動的コンテンツでキャプションを追加できます。[詳細](https://borders.helpscoutdocs.com/article/758-product-grid)。",
-          "position": {
-            "label": "位置",
-            "option_1": "タイトルの上",
-            "option_2": "タイトルの下"
-          }
-        }
-      },
-      "product_card": {
-        "badges": {
-          "settings": {
-            "discount_badge_option__3": "削減額"
-          }
-        }
-      },
-      "embellishments": {
-        "image_loading": {
-          "label": "画像読み込みのビジュアル",
-          "option_2": "ピクセレート",
-          "option_3": "単色",
-          "option_4": "なし"
-        },
-        "image_animations": {
-          "label": "マウス オーバー アニメーションの画像",
-          "info": "リンクのある一部の画像 (商品アイテム以外) に適用されます。"
-        },
-        "text_links": {
-          "name": "テキスト リンク"
-        },
-        "text_underline": {
-          "label": "マウス オーバー効果",
-          "option_1": "ハイライト (アクセント カラー)",
-          "option_2": "下線 (テキストの色)",
-          "option_3": "イタリック"
-        },
-        "link_arrow": {
-          "label": "ホバー時に矢印を表示",
-          "info": "サブメニュー、ドロワー、その他のいくつかのセクションのリンクに使用します。"
-        },
-        "card_hover": {
-          "label": "カードのホバー時の効果",
-          "option_1": "なし",
-          "option_2": "アクセント カラー"
-        },
-        "parallax": {
-          "label": "スクロール時の効果",
-          "option_1": "特定のセクションをアニメーション化して表示",
-          "option_2": "画像に微妙なズームを追加",
-          "mobile_info": "パフォーマンス上の理由から、効果はモバイル デバイスでは表示されません。"
-        }
-      },
-      "info_messages": {
-        "fill_height_with_media": "メディアは、デスクトップ上でカードの高さに合わせてトリミングされます。モバイルでは、メディアは常に完全に表示されます。"
-      },
-      "borders": {
-        "name": "罫線",
-        "show": "罫線を表示",
-        "border_color": "罫線の色",
-        "border_width": "罫線の幅",
-        "border_style": {
-          "label": "罫線のスタイル",
-          "option_1": "実践",
-          "option_2": "破線",
-          "option_3": "点線"
-        },
-        "border_padding": "罫線にパディングを追加",
-        "remove": {
-          "hide_borders": "罫線を隠す",
-          "hide_section_title_border": "見出しの罫線を隠す",
-          "hide_section_bottom_border": "セクションの下罫線を隠す",
-          "padding": "内側のパディングを削除",
-          "radius": "罫線の半径を削除",
-          "padding_and_border": "内側のパディングと罫線の半径を削除"
-        }
-      },
-      "colors": {
-        "header_section": "セクションのデザイン",
-        "header_inner": "内部コンテンツ デザイン",
-        "header_block": "ブロック デザイン",
-        "options": {
-          "body_background": "ボディの背景",
-          "foreground": "前景"
-        }
-      },
-      "layout_labels": {
-        "mobile_layout": "モバイルのレイアウト",
-        "style": "スタイル",
-        "layout": "レイアウト",
-        "content": "コンテンツ",
-        "section_heading": {
-          "label": "セクションの見出し"
-        },
-        "section_heading_navigation": {
-          "label": "デスクトップの内部にスライダーのナビゲーション要素を表示",
-          "info": "モバイル デバイスでは、スライダー ナビゲーションを常にセクションの下に表示"
-        },
-        "none": "なし"
-      },
-      "icons": {
-        "no_icon": "アイコンなし",
-        "value": "地球儀",
-        "earth_globe": "地球儀",
-        "flag": "旗",
-        "helpline": "ヘルプライン",
-        "like_hand": "「いいね」の手",
-        "map_marker": "地図マーカー",
-        "security_shield": "セキュリティ シールド",
-        "star": "星",
-        "appointment": "アポイントメント",
-        "archive_box": "アーカイブ ボックス",
-        "box": "ボックス",
-        "checkout_cart": "チェックアウト カート",
-        "currency": "通貨",
-        "delivery": "配達",
-        "delivery_time": "配達時期",
-        "giftbox": "ギフトボックス",
-        "label": "ラベル",
-        "open_24_hours": "24 時間営業",
-        "open_box": "オープン ボックス",
-        "paper_bag": "紙袋",
-        "shipping_truck": "輸送用トラック",
-        "store": "店",
-        "time": "時間",
-        "time_limit": "期限",
-        "wallet": "財布",
-        "group": {
-          "commerce": "商業",
-          "business": "ビジネス"
-        }
-      },
-      "aspect_ratio": {
-        "label": "縦横比",
-        "label_minimum": "最小アスペクト比",
-        "landscape": "横長 (16:9)",
-        "standard": "標準 (3:2)",
-        "wide": "ワイド (2:1)",
-        "ultra_wide": "ウルトラワイド (21:9)"
-      },
-      "cart": {
-        "other_settings": "機能",
-        "cart_actions": {
-          "label": "ドロワー カートのアクション",
-          "option_1": "「カートの表示」ボタンを表示",
-          "option_2": "「チェックアウト」ボタンを表示",
-          "option_3": "両方を表示"
-        },
-        "checkout_buttons_info": "簡易チェックアウト ボタンは、最初のページ読み込み時にのみ実行され、カートを操作すると消えます。",
-        "recommendations": "カートの推奨",
-        "recommendations_info": "推奨商品は、Shopify によって自動的に厳選されます。リストを絞り込むには、Search & Discovery アプリを追加します。[詳細](https://help.shopify.com/manual/online-store/search-and-discovery/product-recommendations)"
-      },
-      "buttons_forms": {
-        "name": "ボタンとフォーム",
-        "border_radius": {
-          "label": "角の丸み",
-          "option_1": "なし",
-          "option_2": "わずかに丸みを帯びた形状",
-          "option_3": "丸みを帯びた形状",
-          "option_4": "完全に丸みを帯びた形状"
-        },
-        "text_transform": "ボタンに大文字のラベルを使用"
-      }
-    }
-  },
-  "footer-menu-items": {
-    "open_links_in_new_window": "リンクを新しいウィンドウで開く",
-    "language_country_selector": {
-      "name": "言語と国の選択"
-    }
   }
 }

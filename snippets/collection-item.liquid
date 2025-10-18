@@ -1,45 +1,52 @@
-<div class="card card--hover" {{ shopify_attributes }} data-js-prlx-parent>
+<a href="{{ collection.url | escape }}" title="{{ collection.title | escape }}"
+  id="block-{{ block.id }}" {{ block.shopify_attributes }} 
+  class="site-box box--column-flow {% if size == 1 %} box--bigger {% else %} box--small-fl {% endif %} lap--box--small-fl box__image-text {{ text_alignment }} hard-align list-collection-item"
+>
 
-	<div class="card__hover"></div>
+  <div class="site-box-content site-box-content-to-focus">
 
-	<a href="{{ collection.url | escape }}" title="{{ collection.title | escape }}">
-	
-		<div 
-			class="card__image"
-			style="padding-top:{{ 100 | divided_by: section.settings.image_aspect_ratio }}%"
-			data-js-prlx-children
-		>
-			{%- liquid
-				
-				unless image == blank
-					assign collection_image = image
-				else
-					assign collection_image = collection.featured_image
-				endunless
-	
-				unless collection_image == blank 
-					render 'lazy-image', image: collection_image, type: 'background', alt: collection.title, sizes: sizes, ratio: image_aspect_ratio, hover_animation: true, prlx: true
-				else
-					assign no = index | modulo: 4 | plus: 1
-					echo 'collection-apparel-X' | replace: 'X', no | placeholder_svg_tag
-				endunless 
-
-			-%}
-		</div>
-
-		<div class="card__text gutter-top--small text-align--{{ text_alignment }} remove-empty-space">
-      <span>
-			<span class="text-animation--underline text-line-height--small text-weight--bold text-size--{{ text_size }}">
-        {%- liquid
-          unless collection.title == blank
+    <div class="content"><span class="title h3" style="margin-bottom:0">
+      <span class="underline-animation underline-mobile">
+        {%- liquid  
+          if collection.title != blank
             echo collection.title | escape
           else
             echo 'general.onboarding.collection_title' | t
-          endunless
+          endif
         -%}
-			</span></span>
-		</div>
+      </span>
+    </span></div>
 
-	</a>
+  </div>
 
-</div>
+  <span class="site-box-background {% if custom_overlay == true %} with-image {% endif %} {% if text_alignment contains 'vertical-middle' %} no-preloader {% endif %}">
+
+      {%- liquid
+
+        if block.settings.image != blank
+          assign collection_image = block.settings.image
+        else
+          assign collection_image = collection.featured_image
+        endif
+
+        if section.index == 1 and index <= 2
+          assign preload = true
+        else
+          assign preload = false
+        endif
+        
+        if collection_image != blank
+          assign collection_id = id | append: '-' | append: collection.id
+          render 'lazy-image', image: collection_image, id: collection_id, sizes: '100vw', preload: preload
+        else
+          echo '<span class="onboarding-svg">'
+            assign no = index | modulo: 6 | plus: 1
+            echo 'collection-X' | replace: 'X', no | placeholder_svg_tag
+          echo '</span>'
+        endif
+
+      -%}
+
+  </span>
+
+</a>

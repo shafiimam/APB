@@ -1,0 +1,128 @@
+{% render 'perspective-slider',
+  blocks: section.blocks,
+  section_id: section.id,
+  title: section.settings.title,
+  auto_play: section.settings.auto_play,
+  background_color: section.settings.background_color,
+  slide_overlay_color: section.settings.slide_overlay_color,
+  text_color: section.settings.text_color,
+  text_color_card: section.settings.text_color_card,
+  path_color: section.settings.path_color,
+  text_alignment: section.settings.text_alignment
+%}
+
+{% schema %}
+{
+  "name": "Perspective Slider",
+  "tag": "section",
+  "class": "shopify-section--perspective-slider",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Title",
+      "default": "AMM Beach gallery"
+    },
+    {
+      "type": "checkbox",
+      "id": "auto_play",
+      "label": "Auto Play",
+      "default": false
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Background Color",
+      "default": "#121212"
+    },
+    {
+      "type": "color_background",
+      "id": "slide_overlay_color",
+      "label": "Slide Overlay Color",
+      "default": "linear-gradient(0deg, rgba(231, 126, 33, 0.68) 0%, rgba(231, 126, 33, 0.68) 100%)"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Section Text Color",
+      "default": "#fff"
+    },
+    {
+      "type": "color",
+      "id": "text_color_card",
+      "label": "Slide Card Text Color",
+      "default": "#fff"
+    },
+    {
+      "type": "color",
+      "id": "path_color",
+      "label": "Path Color",
+      "default": "#fff"
+    },
+    {
+      "type": "select",
+      "id": "text_alignment",
+      "label": "Text Alignment",
+      "default": "center",
+      "options": [
+        {
+          "value": "left",
+          "label": "Left"
+        },
+        {
+          "value": "center",
+          "label": "Center"
+        },
+        {
+          "value": "right",
+          "label": "Right"
+        }
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "slide_item",
+      "name": "Image Slide",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Slide Image"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Slide Title"
+        },
+        {
+          "type": "richtext",
+          "id": "description",
+          "label": "Slide Description"
+        },
+        {
+          "type": "text",
+          "id": "button_text",
+          "label": "Button Text"
+        },
+        {
+          "type": "url",
+          "id": "button_url",
+          "label": "Button URL"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Perspective Slider",
+      "category": "Custom",
+      "blocks": [
+        {
+          "type": "slide_item"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

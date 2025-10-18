@@ -2,50 +2,31 @@
 {% capture testimonial_content %}
   {% for block in section.blocks %}
     <div class="floating-testimonials-section__testimonial" {{ block.shopify_attributes }}>
-      <img  class="element--border-radius block-image" src="{{ block.settings.image | img_url: '500x500' }}" alt="{{ block.settings.image.alt }}" width="500" height="500">
       <div class="floating-testimonials-section__testimonial-header">
-        <div class="left-content">
-          {% if block.settings.avatar != blank %}
-            <img
-              src="{{ block.settings.avatar | img_url: '100x100' }}"
-              alt="{{ block.settings.name }}"
-              class="avatar-image"
-              width="50"
-              height="50"
-            >
-          {% endif %}
-          <span class="text-size--24 text-weight--bold">{{ block.settings.name }}</span>  
-        </div>
-        <span class="right-content text-size--24">{{ block.settings.content }}</span>
+        {% if block.settings.avatar != blank %}
+          <img
+            src="{{ block.settings.avatar | img_url: '100x100' }}"
+            alt="{{ block.settings.name }}"
+            class="w-10 h-10 rounded-full object-cover"
+            width="50"
+            height="50"
+          >
+        {% endif %}
+        <span class="">{{ block.settings.name }}</span>  
       </div>
-    
-    </div>
-  {% endfor %}
-  {% for block in section.blocks %}
-    <div class="floating-testimonials-section__testimonial" {{ block.shopify_attributes }}>
-      <img  class="element--border-radius block-image" src="{{ block.settings.image | img_url: '500x500' }}" alt="{{ block.settings.image.alt }}" width="500" height="500">
-      <div class="floating-testimonials-section__testimonial-header">
-        <div class="left-content">
-          {% if block.settings.avatar != blank %}
-            <img
-              src="{{ block.settings.avatar | img_url: '100x100' }}"
-              alt="{{ block.settings.name }}"
-              class="avatar-image"
-              width="50"
-              height="50"
-            >
-          {% endif %}
-          <span class="text-size--24 text-weight--bold">{{ block.settings.name }}</span>  
-        </div>
-        <span class="right-content text-size--24">{{ block.settings.content }}</span>
-      </div>
-    
+      <p class="">{{ block.settings.quote }}</p>
     </div>
   {% endfor %}
 {% endcapture %}
 <section class="floating-testimonials-section">
   <div class="floating-testimonials-section__inner">
+    <div class="floating-testimonials-section__header">
+      <h1 class="h1 heading text-center">{{ section.settings.section_title }}</h1>
+    </div>
+
     <div class="floating-testimonials-section__testimonial-container">
+      <div class="floating-testimonials-section__right-overlay"></div>
+      <div class="floating-testimonials-section__left-overlay"></div>
       <div
         class="floating-testimonials-section__testimonial-track"
         data-flickity='
@@ -85,39 +66,15 @@
     </div>
   </div>
 </section>
-<style>
-  .floating-testimonials-section{
-    padding-top: {{ section.settings.padding_top }}px;
-    padding-bottom: {{ section.settings.padding_bottom }}px;
-  }
-</style>
 {% schema %}
 {
   "name": "Floating Testimonials",
   "settings": [
     {
-      "type": "header",
-      "content": "Layout Settings"
-    },
-    {
-      "type": "range",
-      "id": "padding_top",
-      "label": "Padding Top",
-      "min": 0,
-      "max": 100,
-      "step": 1,
-      "unit": "px",
-      "default": 20
-    },
-    {
-      "type": "range",
-      "id": "padding_bottom",
-      "label": "Padding Bottom",
-      "min": 0,
-      "max": 100,
-      "step": 1,
-      "unit": "px",
-      "default": 20
+      "type": "text",
+      "id": "section_title",
+      "label": "Section Title",
+      "default": "Testimonials"
     }
   ],
   "blocks": [
@@ -125,11 +82,6 @@
       "type": "testimonial",
       "name": "Testimonial",
       "settings": [
-        {
-          "type": "image_picker",
-          "id": "image",
-          "label": "Image"
-        },
         {
           "type": "image_picker",
           "id": "avatar",
@@ -141,9 +93,9 @@
           "label": "Name"
         },
         {
-          "type": "text",
-          "id": "content",
-          "label": "Content"
+          "type": "textarea",
+          "id": "quote",
+          "label": "Quote"
         }
       ]
     }

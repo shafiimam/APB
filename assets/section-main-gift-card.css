@@ -5,13 +5,19 @@
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  background: var(--color-scheme-background);
-  border: 1px solid var(--color-scheme-text);
 }
 
 .gift-card {
   width: 100%;
   max-width: 620px;
+}
+
+.gift-card-title {
+  font-size: 22px;
+}
+
+.gift-card-value {
+  font-size: 32px;
 }
 
 .gift-card-logo {
@@ -20,7 +26,7 @@
 }
 
 .gift-card-content {
-  border: 1px solid var(--color-scheme-text);
+  border: 1px solid var(--main-borders);
   padding: 50px;
   position: relative;
 }
@@ -30,13 +36,13 @@
   width: 64px;
   height: 64px;
   top: -55px;
-  background: var(--color-scheme-background);
+  background: var(--main-background);
 }
 html[dir=rtl] .gift-card__icon {
-  left: 1.25rem;
+  left: 20px;
 }
 html[dir=ltr] .gift-card__icon {
-  right: 1.25rem;
+  right: 20px;
 }
 
 .gift-card__code {
@@ -45,13 +51,13 @@ html[dir=ltr] .gift-card__icon {
 
 .gift-card-qr {
   display: block;
-  background: var(--color-scheme-background);
+  background: #fff;
   margin: 0;
   margin-top: 20px;
 }
 .gift-card-qr #QrCode {
   padding: 10px;
-  border: 1px solid var(--color-scheme-text);
+  border: 1px solid rgba(0, 0, 0, 0.16);
   width: 142px;
 }
 
@@ -60,7 +66,7 @@ html[dir=ltr] .gift-card__icon {
   vertical-align: bottom;
 }
 
-@media screen and (max-width: 474px) {
+@media screen and (max-width: 480px) {
   .gift-card-content {
     padding: 25px;
   }
